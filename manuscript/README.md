@@ -4,7 +4,7 @@ R3 · 13 December 2026 · Applied Sciences · applsci-4725951
 
 Open main.tex with pdfLaTeX. The local build sequence is pdfLaTeX, BibTeX, pdfLaTeX, pdfLaTeX. The supplied MDPI class and bibliography style are unchanged. The source includes the preconverted publisher logo, nine figure PDFs and all typeset tables. The class supplies draft publication fields.
 
-The journal source dated 10 December is the comparison baseline. R3 retains five main tables and 35 appendix tables. For the current mapping use [the file index](docs/FILE_INDEX.md). The historical inventory under supplementary/ is superseded. Verified aggregates in results/round2c/ take precedence for all conformal analyses. See the [versioned companion](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.1) for draw files and the full verification workflow.
+The journal source dated 10 December is the comparison baseline. R3 contains five main tables and 29 appendix tables. Compile supplementary_tables.tex with pdfLaTeX until references resolve to produce Supplementary_Tables_R3.pdf, containing Tables S1–S6. Both documents use the same generated table fragments. The [numbering map](docs/TABLE_MAP.md) lists every location in both versions. For the current mapping use [the file index](docs/FILE_INDEX.md). The historical inventory under supplementary/ is superseded. Verified aggregates in results/round2c/ take precedence for all conformal analyses. See the [versioned companion](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.2) for draw files and the full verification workflow.
 
 ## Optional regeneration
 
@@ -23,4 +23,4 @@ cd ..
 python tools/round2_figures.py --manuscript manuscript
 ```
 
-Compile main.tex again. From manuscript/ run `python tools/build_file_index.py main.aux` to refresh the index labels. The last plotting command depends on the full companion. Historical scripts are preserved for the original submission. The manuscript directory contains every file required for Overleaf compilation.
+Recompile main.tex and supplementary_tables.tex. From manuscript/ run `python tools/build_file_index.py main.aux supplementary_tables.aux` to refresh the index labels. The last plotting command depends on the full companion. Historical scripts are preserved for the original submission. The manuscript directory contains every file required for Overleaf compilation.

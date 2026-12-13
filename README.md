@@ -2,11 +2,11 @@
 
 Fahad AlGhamdi · R3 · 13 December 2026
 
-[Revision archive v2.0.1](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.1) · [Original submission v1.0](https://github.com/FahadGhamdi/arabic-dialect-abstention/tree/v1.0)
+[Revision archive v2.0.2](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.2) · [Original submission v1.0](https://github.com/FahadGhamdi/arabic-dialect-abstention/tree/v1.0)
 
-Release v2.0.1 clarifies two timing entries in Table 1. The underlying numerical outputs are identical to those in v2.0.
+Release v2.0.2 places six detailed tables in [Supplementary Tables S1–S6](Supplementary_Tables_R3.pdf). The [numbering map](docs/TABLE_MAP.md) connects the previous and current manuscript locations. The scores, numerical outputs and figure files are unchanged from v2.0.1.
 
-For the journal deposit, download **Supplementary_Reproducibility_R3.zip** from the release. Compare its SHA-256 with the adjacent checksum and unpack it. The current typesetting source is in [manuscript](manuscript/README.md). The [file index](manuscript/docs/FILE_INDEX.md) identifies the inputs for each table and figure.
+For the journal deposit, download **Supplementary_Materials_R3.zip** from the release. Compare its SHA-256 with the adjacent checksum and unpack it. The current typesetting source is in [manuscript](manuscript/README.md). The [file index](manuscript/docs/FILE_INDEX.md) identifies the inputs for each table and figure.
 
 ## Verification
 
@@ -14,6 +14,7 @@ From the unpacked archive root, run the read-only integrity and numerical checks
 
 ```sh
 python3 -B tools/verify_revision.py
+python3 -B tools/verify_supplement.py
 ```
 
 The full stored-score replay uses Python 3.11.16 with the packages in requirements-revision.txt on a POSIX system. The reference machine ran macOS with AC power and at least 8 GiB of available RAM and 10 GiB of free disk. Use the recorded environment for strict comparisons. In that environment run

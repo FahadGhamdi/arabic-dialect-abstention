@@ -1,0 +1,47 @@
+%% Minor revision, 13 December 2026. Based on the journal source of 10 December. Official MDPI Definitions unchanged.
+\documentclass[applsci,supfile,submit,pdftex,oneauthor]{Definitions/mdpi}
+\usepackage{needspace,longtable,booktabs,array,calc,etoolbox,placeins,float}
+\emergencystretch=2em
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\firstpage{1}
+\makeatletter\setcounter{page}{\@firstpage}\makeatother
+\pubvolume{1}\issuenum{1}\articlenumber{0}\pubyear{2026}\copyrightyear{2026}
+\datereceived{ }\daterevised{ }\dateaccepted{ }\datepublished{ }
+
+\Title{Risk and Coverage in Selective Question Answering across Published Arabic Benchmark Versions}
+\newcommand{\orcidauthorA}{0000-0002-4161-2658}
+\Author{Fahad AlGhamdi}
+\AuthorNames{Fahad AlGhamdi}
+\address{$^{1}$ \quad Computer Science Department, Al-Baha University, Albaha 65779, Saudi Arabia; fghamdi@bu.edu.sa}
+\corres{Correspondence: fghamdi@bu.edu.sa}
+
+\input{layout_pagination}
+\begin{document}
+\begingroup
+\let\small\footnotesize
+\renewcommand{\arraystretch}{1.03}
+\noindent\textbf{Option order and answer selection}\par
+The order-sensitivity rate is the fraction of questions for which the selected answer changes at least once across four rotations. Differences are relative to Modern Standard Arabic (MSA). P1 is the answerable fraction at the MSA risk reference.
+
+\noindent\smallskip{\small MAG = Moroccan, SYR = Syrian, EGY = Egyptian, KSA = Saudi, UAE = Emirati, ENG = English.}\par
+\input{generated/ordersensitivity.tex}
+\input{generated/rotationgaps.tex}
+\clearpage
+\renewcommand{\arraystretch}{1.19}
+\noindent\textbf{Generated answers and letter scores}\par
+G1 uses the original prompt (up to eight tokens). G2 uses the ALLaM chat template (up to 32 tokens). Agreement compares the extracted answer with the highest-scoring letter. Selective risk is the error rate among accepted answers, measured against the published keys. The columns labelled Logit risk and Gen.\ risk use the same accepted items.\par\smallskip
+\input{generated/g1.tex}
+\input{generated/g2.tex}
+\endgroup
+\clearpage
+\noindent\textbf{Accuracy by discipline}\par
+Each row compares accuracy on two versions of the same questions within a discipline, using all questions regardless of confidence. A negative value indicates lower accuracy on the indicated version than on MSA. STEM denotes science, technology, engineering and mathematics.
+\input{generated/revision_domain_accuracy.tex}
+\clearpage
+\noindent\textbf{Answered fraction by discipline}\par
+Each model uses its MSA threshold at the 20\% risk target across all four disciplines. A negative difference indicates that the policy answers a smaller fraction of questions on the indicated version than on MSA.
+\input{generated/revision_domain_answered_fraction.tex}
+\end{document}

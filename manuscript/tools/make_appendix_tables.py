@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate A2--A21 from archived aggregates; no model calls or score reanalysis.
+"""Generate the original table series from archived aggregates, including S1 through S4.
 Run from any directory. --check verifies the generated files.
 Layout metadata contains captions/headers/widths only, never observations.
 """
