@@ -1,4 +1,4 @@
-"""Read-only verification of the v2.0 deposit and the principal R3 claims."""
+"""Read-only verification of the v2.0.1 deposit and the principal R3 claims."""
 import csv, hashlib, json, re
 from pathlib import Path
 
@@ -94,7 +94,8 @@ def main():
     assert len(diag)==28 and [int(x['covered']) for x in diag if keys(x)==('allam','MAG')]==[933]
     doc=(S/'main.tex').read_text()
     assert len(re.findall('confirmatory',doc,re.I))==1 and r'confirmatory\_splits.json' in doc
-    assert doc.count('releases/tag/v2.0')==2
+    assert 'conflicting timestamps in Addendum 4' in doc and ' & same ' not in doc
+    assert doc.count('releases/tag/v2.0.1')==2
     assert '1.11--1.18 for Egyptian' in doc
     for part in [next(line for line in doc.splitlines() if line.startswith(r'\abstract{')),doc.split(r'\label{conclusions}')[1].split(r'\supplementary{')[0]]:
         for x in ('For the Moroccan and Syrian versions',r'17--33\%',r'65.7--71.5\%'):

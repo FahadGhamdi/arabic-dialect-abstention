@@ -102,8 +102,8 @@ Specified
 Locally specified before the primary analysis & P1, P2, P3, S1, S2, S3 & plan v1 and code v1 written during score collection (ALLaM about half scored), code frozen by sha256; no score file had been read \\
 Locally specified before the primary analysis, added during collection & S4 & added to the frozen code with ALLaM complete and Qwen3 partly scored; no primary score file opened for analysis \\
 Exploratory, specified after primary results & screen sensitivity analyses & after the main results; frozen before computation \\
-Exploratory, specified after primary results & validity layers L1, L2, L4 & same \\
-Exploratory, specified after primary results & diagnostic views (accuracy, discrimination, D4) & same \\
+Exploratory, specified after primary results & validity layers L1, L2, L4 & conflicting timestamps in Addendum 4 (Table~\ref{tab:history}) \\
+Exploratory, specified after primary results & diagnostic views (accuracy, discrimination, D4) & before diagnostic calculations \\
 Exploratory, specified after primary results & robustness protocol (rotations, generation, re-scoring) & before the robustness scoring \\
 Exploratory, specified after primary results & verification package (double resampling, paired rotation comparison, independent check) & before the new computations, except the post-hoc D4 counts \\
 Exploratory, specified after primary results & risk-difference and generated-answer supplements & before the additional calculations \\
@@ -353,12 +353,12 @@ This study measures differences among published Arabic benchmark versions under 
 The evaluation procedure is relevant to comparable 7--9B multiple-choice systems, but the numerical findings concern the checkpoints, prompts and item versions tested here. No human equivalence audit was added, and the automated screening leaves substantial uncertainty about meaning preservation. Moroccan findings rely on DAMM alone; AraDiCE supplies additional Egyptian and Levantine evidence only.
 
 \vspace{6pt}
-\supplementary{The revision archive (version \texttt{v2.0}) is available at \url{https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0} (accessed on 13 December 2026). It contains the analysis plan and dated protocols, stored scores, split keys, text-free screening ratings, analysis and plotting code, and a table and figure index. The index identifies the corrected conformal results and the historical values retained for comparison.}
+\supplementary{The revision archive (version \texttt{v2.0.1}) is available at \url{https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.1} (accessed on 13 December 2026). It contains the analysis plan and dated protocols, stored scores, split keys, text-free screening ratings, analysis and plotting code, and a table and figure index. The index identifies the corrected conformal results and the historical values retained for comparison.}
 
 \funding{This research received no external funding.}
 \institutionalreview{Not applicable: the study used published datasets and model outputs only and involved no human participants.}
 \informedconsent{Not applicable.}
-\dataavailability{The data and code supporting this revision are archived in GitHub release \texttt{v2.0} at \url{https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0} (accessed on 13 December 2026). The corrected conformal results are in \nolinkurl{results/round2c/}. Version \texttt{v1.0} preserves the original submission. Question texts are available from the dataset publishers \cite{altakrori2026dialectalarabicmmlu, mousi2025aradice, koto2024arabicmmlu}. Re-running the text router and mapping generated answers require those texts. Repeating inference also requires model weights. The original weight revisions and full inference environment were not pinned.}
+\dataavailability{The data and code supporting this revision are archived in GitHub release \texttt{v2.0.1} at \url{https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.1} (accessed on 13 December 2026). The corrected conformal results are in \nolinkurl{results/round2c/}. Version \texttt{v1.0} preserves the original submission. Question texts are available from the dataset publishers \cite{altakrori2026dialectalarabicmmlu, mousi2025aradice, koto2024arabicmmlu}. Re-running the text router and mapping generated answers require those texts. Repeating inference also requires model weights. The original weight revisions and full inference environment were not pinned.}
 \acknowledgments{During preparation of the study and manuscript, the author used Claude Fable 5.1 (Anthropic; \nolinkurl{claude-fable-5-1}) through Claude Code for programming, local scoring, plotting, record keeping and drafting, and OpenAI tools (ChatGPT and Codex; GPT-6 Astra where recorded) for methodological review, numerical checks and revision. GPT-6 Astra Extra High was used for the equivalence screen. Versions were not recorded for every earlier session. The author reviewed and edited the outputs and takes full responsibility for the publication.}
 \conflictsofinterest{The author declares no conflicts of interest.}
 

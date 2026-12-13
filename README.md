@@ -2,7 +2,9 @@
 
 Fahad AlGhamdi · R3 · 13 December 2026
 
-[Revision archive v2.0](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0) · [Original submission v1.0](https://github.com/FahadGhamdi/arabic-dialect-abstention/tree/v1.0)
+[Revision archive v2.0.1](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.1) · [Original submission v1.0](https://github.com/FahadGhamdi/arabic-dialect-abstention/tree/v1.0)
+
+Release v2.0.1 clarifies two timing entries in Table 1. The underlying numerical outputs are identical to those in v2.0.
 
 For the journal deposit, download **Supplementary_Reproducibility_R3.zip** from the release. Compare its SHA-256 with the adjacent checksum and unpack it. The current typesetting source is in [manuscript](manuscript/README.md). The [file index](manuscript/docs/FILE_INDEX.md) identifies the inputs for each table and figure.
 

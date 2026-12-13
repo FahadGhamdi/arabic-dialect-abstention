@@ -4,7 +4,7 @@ R3 · 13 December 2026 · Applied Sciences · applsci-4725951
 
 Open main.tex with pdfLaTeX. The local build sequence is pdfLaTeX, BibTeX, pdfLaTeX, pdfLaTeX. The supplied MDPI class and bibliography style are unchanged. The source includes the preconverted publisher logo, nine figure PDFs and all typeset tables. The class supplies draft publication fields.
 
-The journal source dated 10 December is the comparison baseline. R3 retains five main tables and 35 appendix tables. For the current mapping use [the file index](docs/FILE_INDEX.md). The historical inventory under supplementary/ is superseded. Verified aggregates in results/round2c/ take precedence for all conformal analyses. See the [versioned companion](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0) for draw files and the full verification workflow.
+The journal source dated 10 December is the comparison baseline. R3 retains five main tables and 35 appendix tables. For the current mapping use [the file index](docs/FILE_INDEX.md). The historical inventory under supplementary/ is superseded. Verified aggregates in results/round2c/ take precedence for all conformal analyses. See the [versioned companion](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.1) for draw files and the full verification workflow.
 
 ## Optional regeneration
 

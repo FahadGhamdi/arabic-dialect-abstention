@@ -1,4 +1,4 @@
-# File index — revision R3 (v2.0)
+# File index — revision R3 (v2.0.1)
 
 All paths in this index are relative to the Overleaf source directory (manuscript/ in the full reproducibility archive). Table/figure numbers follow the compiled clean revision.
 
@@ -72,4 +72,4 @@ results/round2 and generated/round2_*_provenance.json link the new reporting tab
 
 ## Revision R3
 
-The versioned archive is https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0. Its top-level docs/ directory contains REVISION_PROTOCOL_11.txt, FINAL_AUDIT_PROTOCOL.txt, ROUND2_PROTOCOL.txt, TIE_RECONCILIATION_PROTOCOL.txt and CONFORMAL_CONSISTENCY_CORRECTION.txt. Table A1 also uses the dated author erratum in ANALYSIS_PLAN.md, PILOT_NOTES.md and the submission audit. See docs/R3_VERIFICATION.md in the full archive for the numerical audit and the distinction between historical and corrected displays.
+The versioned archive is https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.1. Its top-level docs/ directory contains REVISION_PROTOCOL_11.txt, FINAL_AUDIT_PROTOCOL.txt, ROUND2_PROTOCOL.txt, TIE_RECONCILIATION_PROTOCOL.txt and CONFORMAL_CONSISTENCY_CORRECTION.txt. Table A1 also uses the dated author erratum in ANALYSIS_PLAN.md, PILOT_NOTES.md and the submission audit. See docs/R3_VERIFICATION.md in the full archive for the numerical audit and the distinction between historical and corrected displays.
