@@ -1,0 +1,17 @@
+{
+  "checked_files_sha256": {
+    "ANALYSIS_PLAN.md": "e0154d6fc3a3f985b2de464f6c93e4262fb70b07aab599eef59aa329472e6e3d",
+    "PILOT_NOTES.md": "786899b99a2f6303361fe9ac763ca46861d44fd955f68910bc6a8775a5a02bff",
+    "PILOT_NOTES_addendum_2026-11-05_07.md": "7823b67ece7cddd2435a75ed3329768cce0152405d58fd83b8df9c06e08dd9a4",
+    "scripts/s9_score_confirm.py": "44dbf0046c9c55d3850cba7ff4fd80875d3ec761dd3144211c7315e08acd78bf",
+    "scripts/s3_score.py": "94aac92522af3b96704f5e1e70b28e814d60333c30a748cb49f7c70b1764144b",
+    "scripts/run_confirm.sh": "a074b2d87492ff6739fbc2228881c907474e89cf45b1eb2591f1a32633b875c9",
+    "docs/SUBMISSION_ENVIRONMENT.json": "30ef5ca28ea32f6d9967f172048144d117f2196f1a237293725e8bd12afe7189",
+    "requirements-analysis.txt": "2d4b75639ea7dac16906a71a4a48f793e71bb8e5b9f617ea1a1fbd3c330ced1a"
+  },
+  "timing_author_erratum_found": true,
+  "independent_timestamp_recovered": false,
+  "model_revision_pins_recovered": false,
+  "original_dependency_versions_recovered": false,
+  "full_precision_scores_recovered": false
+}

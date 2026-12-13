@@ -1,3 +1,7 @@
+# Historical input inventory
+
+For current sources, use [the R3 file index](../docs/FILE_INDEX.md). The earlier inventory below describes the retained aggregates only. Corrected conformal outputs take precedence throughout R3.
+
 # Appendix file index — manuscript v1.0
 
 Paths below are relative to this source archive. The historical score archive is identified by commit `8e103a0`. This index maps the additional files supplied with manuscript v1.0.

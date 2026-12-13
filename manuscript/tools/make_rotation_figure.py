@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parents[1]
 data=ROOT/'supplementary/frozen/results/robust/R2_gap_stability.csv'
 rows=list(csv.DictReader(data.open()))
 models=[('ALLaM','ALLaM-7B-Instruct-preview'),('Fanar','Fanar-1-9B'),
-        ('Qwen3','Qwen3-8B-Base'),('Gemma','gemma-2-9b')]
+        ('Qwen3','Qwen3-8B-Base'),('Gemma-2-9B','gemma-2-9b')]
 dialects=['MAG','SYR','EGY','KSA','UAE']
 colors=['F24A46','FD743C','2878D7','258B24','6B52CE']
 tex=[r'\documentclass[border=3pt]{standalone}',r'\usepackage{pgfplots}',

@@ -1,0 +1,418 @@
+REFERENCE METADATA AUDIT — 4 December 2026
+69 entries checked; 2 author records corrected in R1c. No nonexistent reference identified.
+This is an identity/metadata audit. It is not a certificate of zero error, universal peer review, or full-text support for every citing sentence. Publisher metadata can itself conflict; noted cases retain their evidence.
+The historical 8 November verification note is preserved as history.
+
+1. elyaniv2010foundations | no_required_metadata_correction_identified
+On the Foundations of Noise-free Selective Classification
+Official publisher/conference/arXiv metadata
+https://jmlr.org/papers/v11/el-yaniv10a.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+2. geifman2017selective | no_required_metadata_correction_identified
+Selective Classification for Deep Neural Networks
+Primary paper/proceedings or edition-registration follow-up
+https://papers.neurips.cc/paper_files/paper/2017/file/4a8423d5e91fda00bb7e46540e2b0cf1-Metadata.json
+Official metadata explicitly confirms pages 4878-4887; retained.
+
+3. jones2021selective | no_required_metadata_correction_identified
+Selective Classification Can Magnify Disparities Across Groups
+Primary paper/proceedings or edition-registration follow-up
+https://openreview.net/pdf?id=N0M_4BkQ05i
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+4. kamath2020selective | no_required_metadata_correction_identified
+Selective Question Answering under Domain Shift
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2020.acl-main.503/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+5. traub2024overcoming | no_required_metadata_correction_identified
+Overcoming Common Flaws in the Evaluation of Selective Classification Systems
+DOI registration plus publisher page where accessible
+https://proceedings.neurips.cc/paper_files/paper/2024/hash/047c84ec50bd8ea29349b996fc64af4b-Abstract.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+6. vovk2005algorithmic | no_required_metadata_correction_identified
+Algorithmic Learning in a Random World
+DOI registration plus publisher page where accessible
+https://link.springer.com/book/10.1007/b106715?error=cookies_not_supported&code=f9b4ec79-f0ff-4fe8-803a-dd60727bbfd3
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+7. vovk2012conditional | no_required_metadata_correction_identified
+Conditional Validity of Inductive Conformal Predictors
+Official publisher/conference/arXiv metadata
+https://proceedings.mlr.press/v25/vovk12.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+8. angelopoulos2023conformal | no_required_metadata_correction_identified
+Conformal Prediction: A Gentle Introduction
+DOI registration plus publisher page where accessible
+https://api.crossref.org/works/10.1561/2200000101
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+9. guo2017calibration | no_required_metadata_correction_identified
+On Calibration of Modern Neural Networks
+Official publisher/conference/arXiv metadata
+https://proceedings.mlr.press/v70/guo17a.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+10. zheng2024robust | no_required_metadata_correction_identified
+Large Language Models Are Not Robust Multiple Choice Selectors
+Official publisher/conference/arXiv metadata
+https://proceedings.iclr.cc/paper_files/paper/2024/hash/54dd9e0cff6d9214e20d97eb2a3bae49-Abstract-Conference.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+11. pezeshkpour2024sensitivity | no_required_metadata_correction_identified
+Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2024.findings-naacl.130/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+12. wang2024myanswer | no_required_metadata_correction_identified
+``{M}y Answer is {C}'': First-Token Probabilities Do Not Match Text Answers in Instruction-Tuned Language Models
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2024.findings-acl.441/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+13. robinson2023leveraging | no_required_metadata_correction_identified
+Leveraging Large Language Models for Multiple Choice Question Answering
+Official ICLR event page and structured metadata
+https://iclr.cc/virtual/2023/poster/10737
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+14. zheng2023judging | no_required_metadata_correction_identified
+Judging {LLM}-as-a-Judge with {MT}-Bench and Chatbot Arena
+Official publisher/conference/arXiv metadata
+https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+15. altakrori2026dialectalarabicmmlu | no_required_metadata_correction_identified
+{DialectalArabicMMLU}: Benchmarking Dialectal Capabilities in {A}rabic and Multilingual Language Models
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2026.lrec-1.251/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+16. mousi2025aradice | no_required_metadata_correction_identified
+{AraDiCE}: Benchmarks for Dialectal and Cultural Capabilities in {LLM}s
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2025.coling-main.283/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+17. koto2024arabicmmlu | no_required_metadata_correction_identified
+{ArabicMMLU}: Assessing Massive Multitask Language Understanding in {A}rabic
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2024.findings-acl.334/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+18. gema2025mmluredux | no_required_metadata_correction_identified
+Are We Done with {MMLU}?
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2025.naacl-long.262/
+Listed initial five authors match the official list; others is an intentional bibliography abbreviation.
+
+19. hendrycks2021mmlu | no_required_metadata_correction_identified
+Measuring Massive Multitask Language Understanding
+Primary paper/proceedings or edition-registration follow-up
+https://openreview.net/pdf?id=d7KBjmI3GmQ
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+20. allaith2025calibration | no_required_metadata_correction_identified
+Evaluating Calibration of {A}rabic Pre-trained Language Models on Dialectal Text
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2025.wacl-1.8/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+21. ifm2026verified | no_required_metadata_correction_identified
+{Discarded Samples}: Exclusion Records for {Dialectal-Arabic-MMLU\_verified}
+Official dataset documentation card only
+https://huggingface.co/datasets/IFM/discarded_samples/blob/main/README.md?code=true
+Verified the resource card and exclusion description, not its row bodies or semantic correctness. Accessed 2026-11-08 remains a historical manuscript statement; this recheck is dated separately.
+
+22. bari2025allam | corrected_author_list
+{ALLaM}: Large Language Models for {A}rabic and {E}nglish
+Primary paper/proceedings or edition-registration follow-up
+https://proceedings.iclr.cc/paper_files/paper/2025/file/54c15a3033686e7999aecd2740c5a7c4-Paper-Conference.pdf
+Matched the final ICLR PDF title-page author list (25 authors). Removed Saad Hassan, present in the prior preprint-derived list but absent from this published PDF; restored listed initials. The proceedings export itself duplicates AlRashed in the given-name field, so the PDF controls.
+
+23. fanar2025 | no_required_metadata_correction_identified
+Fanar: An {A}rabic-Centric Multimodal Generative {AI} Platform
+Official publisher/conference/arXiv metadata
+https://arxiv.org/abs/2501.13944
+Fanar Team is present as a corporate author in the official arXiv record; technical-report status retained.
+
+24. qwen3 | corrected_author_list
+Qwen3 Technical Report
+Official publisher/conference/arXiv metadata
+https://arxiv.org/abs/2505.09388
+Corrected corporate shorthand Qwen Team to the 60 named authors in the arXiv record. The official MDPI style controls display truncation.
+
+25. gemma2 | no_required_metadata_correction_identified
+Gemma 2: Improving Open Language Models at a Practical Size
+Official publisher/conference/arXiv metadata
+https://arxiv.org/abs/2408.00118
+Gemma Team is present as a corporate author in the official arXiv record; technical-report status retained.
+
+26. wang2024multilinguale5 | no_required_metadata_correction_identified
+Multilingual {E5} Text Embeddings: A Technical Report
+Official publisher/conference/arXiv metadata
+https://www.microsoft.com/en-us/research/publication/multilingual-e5-text-embeddings-a-technical-report/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+27. nosek2018preregistration | no_required_metadata_correction_identified
+The Preregistration Revolution
+DOI registration plus publisher page where accessible
+https://api.crossref.org/works/10.1073/pnas.1708274114
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+28. efron1993bootstrap | no_required_metadata_correction_identified
+An Introduction to the Bootstrap
+Primary paper/proceedings or edition-registration follow-up
+https://api.crossref.org/works/10.1007%2F978-1-4899-4541-9
+Original 1993 publication confirmed in DOI registration. The current Taylor & Francis page describes a 1994 edition; those are distinct edition records, not grounds to change the cited original year.
+
+29. cohen1960kappa | no_required_metadata_correction_identified
+A Coefficient of Agreement for Nominal Scales
+DOI registration plus publisher page where accessible
+https://api.crossref.org/works/10.1177/001316446002000104
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+30. ahuja2022calibration | no_required_metadata_correction_identified
+On the Calibration of Massively Multilingual Language Models
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2022.emnlp-main.290/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+31. tibshirani2019conformal | no_required_metadata_correction_identified
+Conformal Prediction Under Covariate Shift
+Primary paper/proceedings or edition-registration follow-up
+https://papers.neurips.cc/paper_files/paper/2019/file/8fb21ee7a2207526da55a679f0332de2-Metadata.json
+Official metadata explicitly confirms pages 2530-2540; retained.
+
+32. barber2023conformal | no_required_metadata_correction_identified
+Conformal Prediction Beyond Exchangeability
+DOI registration plus publisher page where accessible
+https://projecteuclid.org/journals/annals-of-statistics/volume-51/issue-2/Conformal-prediction-beyond-exchangeability/10.1214/23-AOS2276.full
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+33. romano2020malice | no_required_metadata_correction_identified
+With Malice Toward None: Assessing Uncertainty via Equalized Coverage
+DOI registration plus publisher page where accessible
+https://api.crossref.org/works/10.1162/99608f92.03f00592
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+34. kadavath2022language | no_required_metadata_correction_identified
+Language Models (Mostly) Know What They Know
+Official publisher/conference/arXiv metadata
+https://arxiv.org/abs/2207.05221
+Existence and author/title/year matched to arXiv; not represented as a peer-reviewed conference or journal article.
+
+35. xiong2024can | no_required_metadata_correction_identified
+Can {LLMs} Express Their Uncertainty? {An} Empirical Evaluation of Confidence Elicitation in {LLMs}
+Official publisher/conference/arXiv metadata
+https://proceedings.iclr.cc/paper_files/paper/2024/hash/6733cf15e10e2cd1d59af033c3bb8507-Abstract-Conference.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+36. kuhn2023semantic | no_required_metadata_correction_identified
+Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation
+Official ICLR event page and structured metadata
+https://iclr.cc/virtual/2023/poster/11013
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+37. varshney2022investigating | no_required_metadata_correction_identified
+Investigating Selective Prediction Approaches Across Several Tasks in {IID}, {OOD}, and Adversarial Settings
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2022.findings-acl.158/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+38. chen2023adaptation | no_required_metadata_correction_identified
+Adaptation with Self-Evaluation to Improve Selective Prediction in {LLMs}
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2023.findings-emnlp.345/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+39. wen2025know | no_required_metadata_correction_identified
+Know Your Limits: A Survey of Abstention in Large Language Models
+DOI registration plus publisher page where accessible
+https://api.crossref.org/works/10.1162/tacl_a_00754
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+40. lee2021fair | no_required_metadata_correction_identified
+Fair Selective Classification via Sufficiency
+Official publisher/conference/arXiv metadata
+https://proceedings.mlr.press/v139/lee21b.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+41. shah2022selective | no_required_metadata_correction_identified
+Selective Regression under Fairness Criteria
+Official publisher/conference/arXiv metadata
+https://proceedings.mlr.press/v162/shah22a.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+42. kumar2023conformal | no_required_metadata_correction_identified
+Conformal Prediction with Large Language Models for Multi-Choice Question Answering
+Primary paper/proceedings or edition-registration follow-up
+https://sites.google.com/view/teach-icml-23/accepted-papers
+Workshop status confirmed by its accepted-paper list and paper footer. The workshop/arXiv metadata use Bhawesh, while the PDF spells the first name Bhavesh. Retained Bhawesh from the author metadata; the rendered citation is Kumar, B. This source discrepancy is recorded, not silently declared error-free.
+
+43. ye2024benchmarking | no_required_metadata_correction_identified
+Benchmarking {LLMs} via Uncertainty Quantification
+Official publisher/conference/arXiv metadata
+https://papers.neurips.cc/paper_files/paper/2024/hash/1bdcb065d40203a00bd39831153338bb-Abstract-Datasets_and_Benchmarks_Track.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+44. quach2024conformal | no_required_metadata_correction_identified
+Conformal Language Modeling
+Official publisher/conference/arXiv metadata
+https://proceedings.iclr.cc/paper_files/paper/2024/hash/31421b112e5f7faf4fc577b74e45dab2-Abstract-Conference.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+45. mohri2024conformal | no_required_metadata_correction_identified
+Language Models with Conformal Factuality Guarantees
+Official publisher/conference/arXiv metadata
+https://proceedings.mlr.press/v235/mohri24a.html
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+46. su2024api | no_required_metadata_correction_identified
+{API} Is Enough: Conformal Prediction for Large Language Models Without Logit-Access
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2024.findings-emnlp.54/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+47. campos2024conformal | no_required_metadata_correction_identified
+Conformal Prediction for Natural Language Processing: A Survey
+DOI registration plus publisher page where accessible
+https://api.crossref.org/works/10.1162/tacl_a_00715
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+48. ziems2022value | no_required_metadata_correction_identified
+{VALUE}: Understanding Dialect Disparity in {NLU}
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2022.acl-long.258/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+49. ziems2023multivalue | no_required_metadata_correction_identified
+Multi-{VALUE}: A Framework for Cross-Dialectal {English} {NLP}
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2023.acl-long.44/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+50. kantharuban2023quantifying | no_required_metadata_correction_identified
+Quantifying the Dialect Gap and its Correlates Across Languages
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2023.findings-emnlp.481/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+51. faisal2024dialectbench | no_required_metadata_correction_identified
+{DIALECTBENCH}: An {NLP} Benchmark for Dialects, Varieties, and Closely-Related Languages
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2024.acl-long.777/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+52. hofmann2024dialect | no_required_metadata_correction_identified
+{AI} generates covertly racist decisions about people based on their dialect
+DOI registration plus publisher page where accessible
+https://www.nature.com/articles/s41586-024-07856-5?error=cookies_not_supported&code=1a0ce6ba-c7d8-493f-b182-7e5065ae1c83
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+53. bouamor2018madar | no_required_metadata_correction_identified
+The {MADAR} {Arabic} Dialect Corpus and Lexicon
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/L18-1535/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+54. abdulmageed2021nadi | no_required_metadata_correction_identified
+{NADI} 2021: The Second Nuanced {Arabic} Dialect Identification Shared Task
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2021.wanlp-1.28/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+55. keleg2023aldi | no_required_metadata_correction_identified
+{ALDi}: Quantifying the {Arabic} Level of Dialectness of Text
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2023.emnlp-main.655/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+56. huang2024acegpt | no_required_metadata_correction_identified
+{AceGPT}, Localizing Large Language Models in {Arabic}
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2024.naacl-long.450/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+57. abdelali2024larabench | no_required_metadata_correction_identified
+{LAraBench}: Benchmarking {Arabic} {AI} with Large Language Models
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2024.eacl-long.30/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+58. robinson2025alqasida | no_required_metadata_correction_identified
+{AL-QASIDA}: Analyzing {LLM} Quality and Accuracy Systematically in Dialectal {Arabic}
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2025.findings-acl.1137/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+59. holtzman2021surface | no_required_metadata_correction_identified
+Surface Form Competition: Why the Highest Probability Answer Isn't Always Right
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2021.emnlp-main.564/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+60. alzahrani2024benchmarks | no_required_metadata_correction_identified
+When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2024.acl-long.744/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+61. lyu2024beyond | no_required_metadata_correction_identified
+Beyond Probabilities: Unveiling the Misalignment in Evaluating Large Language Models
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2024.knowllm-1.10/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+62. balepur2024artifacts | no_required_metadata_correction_identified
+Artifacts or Abduction: How Do {LLMs} Answer Multiple-Choice Questions Without the Question?
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2024.acl-long.555/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+63. artetxe2020translation | no_required_metadata_correction_identified
+Translation Artifacts in Cross-lingual Transfer Learning
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2020.emnlp-main.618/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+64. singh2024global | no_required_metadata_correction_identified
+Global {MMLU}: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2025.acl-long.919/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+65. chiang2023can | no_required_metadata_correction_identified
+Can Large Language Models Be an Alternative to Human Evaluations?
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2023.acl-long.870/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+66. koehn2004statistical | no_required_metadata_correction_identified
+Statistical Significance Tests for Machine Translation Evaluation
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/W04-3250/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+67. dror2018hitchhiker | no_required_metadata_correction_identified
+The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/P18-1128/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+68. vanmiltenburg2021preregistering | no_required_metadata_correction_identified
+Preregistering {NLP} Research
+Official ACL Anthology BibTeX and page
+https://aclanthology.org/2021.naacl-main.51/
+No required correction identified. Omitted optional page fields are not treated as erroneous metadata.
+
+69. holm1979simple | no_required_metadata_correction_identified
+A Simple Sequentially Rejective Multiple Test Procedure
+Primary paper/proceedings or edition-registration follow-up
+https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf
+JSTOR URL and original article scan confirm title, author, journal 6(2), 65-70, 1979. Direct download was blocked; indexed primary scan supplied the record.

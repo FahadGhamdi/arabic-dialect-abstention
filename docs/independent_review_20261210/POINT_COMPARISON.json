@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-10",
+  "scope": "Comparison of supplied point-estimate CSV with archived corrected output; no rerun of reviewer code or independent endpoint verification in this editorial round.",
+  "rows": 224,
+  "values_compared": 1792,
+  "columns": [
+    "cov_msathr",
+    "d_cov",
+    "size_msathr",
+    "cov_ownthr",
+    "size_ownthr",
+    "size_ratio",
+    "q_msa",
+    "q_own"
+  ],
+  "input_sha256": "cc68a27b6f05f3443e42ccb50a7dda43aa9eec124ffc927a193b41fac4df0455",
+  "reference_sha256": "69f115801f4275c5f91c4ece9dca0fe27bd85d430e71f9be2eec86ca4dae2b12",
+  "maximum_absolute_differences": {
+    "cov_msathr": 0.0,
+    "d_cov": 1.0148132334464322e-16,
+    "size_msathr": 0.0,
+    "cov_ownthr": 0.0,
+    "size_ownthr": 0.0007042253521127861,
+    "size_ratio": 0.0005948839976204212,
+    "q_msa": 1.1102230246251565e-16,
+    "q_own": 1.1102230246251565e-16
+  },
+  "differences_above_1e_12": [
+    {
+      "model": "Qwen3-8B-Base",
+      "alpha": 0.3,
+      "variety": "UAE",
+      "metric": "size_ownthr",
+      "reference": 1.3253521126760563,
+      "independent": 1.3246478873239436,
+      "absolute_difference": 0.0007042253521127861
+    },
+    {
+      "model": "Qwen3-8B-Base",
+      "alpha": 0.3,
+      "variety": "UAE",
+      "metric": "size_ratio",
+      "reference": 1.119571683521713,
+      "independent": 1.1189767995240927,
+      "absolute_difference": 0.0005948839976204212
+    }
+  ],
+  "cause_status": "The complete independent executable and per-item boundary traces were not supplied; the exact cause of the one-option difference is not independently isolated. No epsilon adjustment is introduced.",
+  "numerical_reference": "Archived results/round2c and recorded execution environment; these outputs remain unchanged."
+}

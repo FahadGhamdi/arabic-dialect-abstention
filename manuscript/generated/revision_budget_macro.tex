@@ -1,0 +1,23 @@
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.15909090909090912\textwidth-4.8pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.20454545454545453\textwidth-4.8pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.06818181818181818\textwidth-4.8pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2840909090909091\textwidth-4.8pt\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2840909090909091\textwidth-4.8pt\relax}@{}}
+\caption{Exploratory analysis added in revision: equally weighted mean across the five dialect versions at nominal coverage 0.70. The row budgets and 1,000-draw interpretation match Table~\ref{tab:revision_budget}. 1,420 fixed test keys per version; 1,000 calibration draws at each stated budget. Ranges are calibration-draw percentiles, not sampling confidence intervals; no hypothesis tests or multiplicity adjustment.}\label{tab:revision_budget_macro}\\
+\toprule Model & Policy / distinct keys & Rows & Coverage [draw range] & Size [draw range] \\ \midrule\endfirsthead
+\multicolumn{5}{l}{Table~\thetable\ (continued)}\\\toprule Model & Policy / distinct keys & Rows & Coverage [draw range] & Size [draw range] \\ \midrule\endhead
+\bottomrule\endlastfoot
+ALLaM & MSA, 700 keys & 700 & $0.627\;[0.616, 0.639]$ & $1.316\;[1.279, 1.356]$ \\*
+ALLaM & MSA, 100 keys & 100 & $0.631\;[0.548, 0.743]$ & $1.333\;[1.045, 1.742]$ \\*
+ALLaM & Pooled, 100 keys & 700 & $0.656\;[0.584, 0.735]$ & $1.420\;[1.167, 1.707]$ \\
+ALLaM & True label, 100 keys & 700 & $0.680\;[0.601, 0.751]$ & $1.507\;[1.229, 1.784]$ \\
+Fanar & MSA, 700 keys & 700 & $0.630\;[0.620, 0.636]$ & $1.204\;[1.170, 1.227]$ \\
+Fanar & MSA, 100 keys & 100 & $0.629\;[0.539, 0.712]$ & $1.206\;[0.905, 1.508]$ \\
+Fanar & Pooled, 100 keys & 700 & $0.665\;[0.600, 0.725]$ & $1.336\;[1.096, 1.572]$ \\
+Fanar & True label, 100 keys & 700 & $0.694\;[0.632, 0.750]$ & $1.449\;[1.209, 1.684]$ \\
+Qwen3 & MSA, 700 keys & 700 & $0.643\;[0.625, 0.659]$ & $1.182\;[1.119, 1.239]$ \\
+Qwen3 & MSA, 100 keys & 100 & $0.642\;[0.538, 0.741]$ & $1.189\;[0.852, 1.551]$ \\
+Qwen3 & Pooled, 100 keys & 700 & $0.679\;[0.604, 0.745]$ & $1.317\;[1.048, 1.565]$ \\
+Qwen3 & True label, 100 keys & 700 & $0.712\;[0.647, 0.772]$ & $1.442\;[1.203, 1.696]$ \\
+Gemma-2-9B & MSA, 700 keys & 700 & $0.646\;[0.634, 0.656]$ & $1.417\;[1.371, 1.457]$ \\
+Gemma-2-9B & MSA, 100 keys & 100 & $0.650\;[0.555, 0.735]$ & $1.435\;[1.068, 1.783]$ \\
+Gemma-2-9B & Pooled, 100 keys & 700 & $0.670\;[0.603, 0.732]$ & $1.515\;[1.245, 1.766]$ \\*
+Gemma-2-9B & True label, 100 keys & 700 & $0.699\;[0.633, 0.754]$ & $1.636\;[1.363, 1.868]$ \\
+\end{longtable}\endgroup

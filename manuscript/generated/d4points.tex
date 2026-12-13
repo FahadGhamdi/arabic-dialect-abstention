@@ -4,7 +4,7 @@
 \setlength{\LTleft}{0pt plus 1fill}\setlength{\LTright}{0pt plus 1fill}\setlength{\LTcapwidth}{\linewidth}
 \setlength{\LTpre}{8pt}\setlength{\LTpost}{8pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.1393400\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.0901600\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.1311500\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.1311500\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.1311500\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.1311500\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2459000\linewidth-1.7142857\tabcolsep\relax}@{}}
-\caption{D4 at target 0.20: answered fractions and risks before (MSA threshold) and after (own threshold) adaptation. The final interval is fixed-calibration uncertainty for adapted risk.}\label{tab:d4points}\\
+\caption{Exploratory analysis. D4 at target 0.20: answered fractions and risks before (MSA threshold) and after (own threshold) adaptation. The final interval is fixed-calibration uncertainty for adapted risk. 1,420 test keys per version; pointwise 95\% paired key-bootstrap intervals (2,000 replicates), calibration fixed; no multiplicity adjustment.}\label{tab:d4points}\\
 \toprule
 Model & Var. & $A_{\rm before}$ & $A_{\rm after}$ & $R_{\rm before}$ & $R_{\rm after}$ & After-risk CI \\
 \midrule
@@ -31,10 +31,10 @@ Qwen3 & SYR & $0.465$ & $0.391$ & $0.231$ & $0.198$ & $[0.167,\,0.229]$ \\
 Qwen3 & EGY & $0.527$ & $0.417$ & $0.219$ & $0.166$ & $[0.136,\,0.196]$ \\
 Qwen3 & KSA & $0.520$ & $0.512$ & $0.200$ & $0.194$ & $[0.166,\,0.222]$ \\
 Qwen3 & UAE & $0.532$ & $0.501$ & $0.208$ & $0.191$ & $[0.163,\,0.219]$ \\
-Gemma & MAG & $0.287$ & $0.279$ & $0.174$ & $0.164$ & $[0.129,\,0.202]$ \\
-Gemma & SYR & $0.346$ & $0.267$ & $0.218$ & $0.164$ & $[0.128,\,0.202]$ \\
-Gemma & EGY & $0.399$ & $0.390$ & $0.222$ & $0.222$ & $[0.189,\,0.258]$ \\
-Gemma & KSA & $0.395$ & $0.397$ & $0.212$ & $0.215$ & $[0.181,\,0.251]$ \\*
-Gemma & UAE & $0.435$ & $0.459$ & $0.193$ & $0.209$ & $[0.178,\,0.241]$ \\
+Gemma-2-9B & MAG & $0.287$ & $0.279$ & $0.174$ & $0.164$ & $[0.129,\,0.202]$ \\
+Gemma-2-9B & SYR & $0.346$ & $0.267$ & $0.218$ & $0.164$ & $[0.128,\,0.202]$ \\
+Gemma-2-9B & EGY & $0.399$ & $0.390$ & $0.222$ & $0.222$ & $[0.189,\,0.258]$ \\
+Gemma-2-9B & KSA & $0.395$ & $0.397$ & $0.212$ & $0.215$ & $[0.181,\,0.251]$ \\*
+Gemma-2-9B & UAE & $0.435$ & $0.459$ & $0.193$ & $0.209$ & $[0.178,\,0.241]$ \\
 \end{longtable}
 \endgroup

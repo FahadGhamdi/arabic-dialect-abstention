@@ -1,0 +1,700 @@
+{
+  "date": "2026-12-04",
+  "references": 69,
+  "corrected_author_records": 2,
+  "fabricated_reference_identified": false,
+  "all_references_guaranteed_error_free": false,
+  "full_text_claim_audit_performed": false,
+  "items": [
+    {
+      "key": "elyaniv2010foundations",
+      "title": "On the Foundations of Noise-free Selective Classification",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://jmlr.org/papers/v11/el-yaniv10a.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "geifman2017selective",
+      "title": "Selective Classification for Deep Neural Networks",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Primary paper/proceedings or edition-registration follow-up",
+      "source": "https://papers.neurips.cc/paper_files/paper/2017/file/4a8423d5e91fda00bb7e46540e2b0cf1-Metadata.json",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Official metadata explicitly confirms pages 4878-4887; retained.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "jones2021selective",
+      "title": "Selective Classification Can Magnify Disparities Across Groups",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Primary paper/proceedings or edition-registration follow-up",
+      "source": "https://openreview.net/pdf?id=N0M_4BkQ05i",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "kamath2020selective",
+      "title": "Selective Question Answering under Domain Shift",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2020.acl-main.503/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "traub2024overcoming",
+      "title": "Overcoming Common Flaws in the Evaluation of Selective Classification Systems",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "DOI registration plus publisher page where accessible",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/047c84ec50bd8ea29349b996fc64af4b-Abstract.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "vovk2005algorithmic",
+      "title": "Algorithmic Learning in a Random World",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "DOI registration plus publisher page where accessible",
+      "source": "https://link.springer.com/book/10.1007/b106715?error=cookies_not_supported&code=f9b4ec79-f0ff-4fe8-803a-dd60727bbfd3",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "vovk2012conditional",
+      "title": "Conditional Validity of Inductive Conformal Predictors",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://proceedings.mlr.press/v25/vovk12.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "angelopoulos2023conformal",
+      "title": "Conformal Prediction: A Gentle Introduction",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "DOI registration plus publisher page where accessible",
+      "source": "https://api.crossref.org/works/10.1561/2200000101",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "guo2017calibration",
+      "title": "On Calibration of Modern Neural Networks",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://proceedings.mlr.press/v70/guo17a.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "zheng2024robust",
+      "title": "Large Language Models Are Not Robust Multiple Choice Selectors",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/54dd9e0cff6d9214e20d97eb2a3bae49-Abstract-Conference.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "pezeshkpour2024sensitivity",
+      "title": "Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2024.findings-naacl.130/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "wang2024myanswer",
+      "title": "``{M}y Answer is {C}'': First-Token Probabilities Do Not Match Text Answers in Instruction-Tuned Language Models",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2024.findings-acl.441/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "robinson2023leveraging",
+      "title": "Leveraging Large Language Models for Multiple Choice Question Answering",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ICLR event page and structured metadata",
+      "source": "https://iclr.cc/virtual/2023/poster/10737",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "zheng2023judging",
+      "title": "Judging {LLM}-as-a-Judge with {MT}-Bench and Chatbot Arena",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "altakrori2026dialectalarabicmmlu",
+      "title": "{DialectalArabicMMLU}: Benchmarking Dialectal Capabilities in {A}rabic and Multilingual Language Models",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2026.lrec-1.251/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "mousi2025aradice",
+      "title": "{AraDiCE}: Benchmarks for Dialectal and Cultural Capabilities in {LLM}s",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2025.coling-main.283/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "koto2024arabicmmlu",
+      "title": "{ArabicMMLU}: Assessing Massive Multitask Language Understanding in {A}rabic",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2024.findings-acl.334/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "gema2025mmluredux",
+      "title": "Are We Done with {MMLU}?",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2025.naacl-long.262/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Listed initial five authors match the official list; others is an intentional bibliography abbreviation.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "hendrycks2021mmlu",
+      "title": "Measuring Massive Multitask Language Understanding",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Primary paper/proceedings or edition-registration follow-up",
+      "source": "https://openreview.net/pdf?id=d7KBjmI3GmQ",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "allaith2025calibration",
+      "title": "Evaluating Calibration of {A}rabic Pre-trained Language Models on Dialectal Text",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2025.wacl-1.8/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "ifm2026verified",
+      "title": "{Discarded Samples}: Exclusion Records for {Dialectal-Arabic-MMLU\\_verified}",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official dataset documentation card only",
+      "source": "https://huggingface.co/datasets/IFM/discarded_samples/blob/main/README.md?code=true",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Verified the resource card and exclusion description, not its row bodies or semantic correctness. Accessed 2026-11-08 remains a historical manuscript statement; this recheck is dated separately.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "bari2025allam",
+      "title": "{ALLaM}: Large Language Models for {A}rabic and {E}nglish",
+      "result": "corrected_author_list",
+      "verification_route": "Primary paper/proceedings or edition-registration follow-up",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/54c15a3033686e7999aecd2740c5a7c4-Paper-Conference.pdf",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Matched the final ICLR PDF title-page author list (25 authors). Removed Saad Hassan, present in the prior preprint-derived list but absent from this published PDF; restored listed initials. The proceedings export itself duplicates AlRashed in the given-name field, so the PDF controls.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "fanar2025",
+      "title": "Fanar: An {A}rabic-Centric Multimodal Generative {AI} Platform",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://arxiv.org/abs/2501.13944",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Fanar Team is present as a corporate author in the official arXiv record; technical-report status retained.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "qwen3",
+      "title": "Qwen3 Technical Report",
+      "result": "corrected_author_list",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://arxiv.org/abs/2505.09388",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Corrected corporate shorthand Qwen Team to the 60 named authors in the arXiv record. The official MDPI style controls display truncation.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "gemma2",
+      "title": "Gemma 2: Improving Open Language Models at a Practical Size",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://arxiv.org/abs/2408.00118",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Gemma Team is present as a corporate author in the official arXiv record; technical-report status retained.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "wang2024multilinguale5",
+      "title": "Multilingual {E5} Text Embeddings: A Technical Report",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://www.microsoft.com/en-us/research/publication/multilingual-e5-text-embeddings-a-technical-report/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "nosek2018preregistration",
+      "title": "The Preregistration Revolution",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "DOI registration plus publisher page where accessible",
+      "source": "https://api.crossref.org/works/10.1073/pnas.1708274114",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "efron1993bootstrap",
+      "title": "An Introduction to the Bootstrap",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Primary paper/proceedings or edition-registration follow-up",
+      "source": "https://api.crossref.org/works/10.1007%2F978-1-4899-4541-9",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Original 1993 publication confirmed in DOI registration. The current Taylor & Francis page describes a 1994 edition; those are distinct edition records, not grounds to change the cited original year.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "cohen1960kappa",
+      "title": "A Coefficient of Agreement for Nominal Scales",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "DOI registration plus publisher page where accessible",
+      "source": "https://api.crossref.org/works/10.1177/001316446002000104",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "ahuja2022calibration",
+      "title": "On the Calibration of Massively Multilingual Language Models",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2022.emnlp-main.290/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "tibshirani2019conformal",
+      "title": "Conformal Prediction Under Covariate Shift",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Primary paper/proceedings or edition-registration follow-up",
+      "source": "https://papers.neurips.cc/paper_files/paper/2019/file/8fb21ee7a2207526da55a679f0332de2-Metadata.json",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Official metadata explicitly confirms pages 2530-2540; retained.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "barber2023conformal",
+      "title": "Conformal Prediction Beyond Exchangeability",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "DOI registration plus publisher page where accessible",
+      "source": "https://projecteuclid.org/journals/annals-of-statistics/volume-51/issue-2/Conformal-prediction-beyond-exchangeability/10.1214/23-AOS2276.full",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "romano2020malice",
+      "title": "With Malice Toward None: Assessing Uncertainty via Equalized Coverage",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "DOI registration plus publisher page where accessible",
+      "source": "https://api.crossref.org/works/10.1162/99608f92.03f00592",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "kadavath2022language",
+      "title": "Language Models (Mostly) Know What They Know",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://arxiv.org/abs/2207.05221",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Existence and author/title/year matched to arXiv; not represented as a peer-reviewed conference or journal article.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "xiong2024can",
+      "title": "Can {LLMs} Express Their Uncertainty? {An} Empirical Evaluation of Confidence Elicitation in {LLMs}",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/6733cf15e10e2cd1d59af033c3bb8507-Abstract-Conference.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "kuhn2023semantic",
+      "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ICLR event page and structured metadata",
+      "source": "https://iclr.cc/virtual/2023/poster/11013",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "varshney2022investigating",
+      "title": "Investigating Selective Prediction Approaches Across Several Tasks in {IID}, {OOD}, and Adversarial Settings",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2022.findings-acl.158/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "chen2023adaptation",
+      "title": "Adaptation with Self-Evaluation to Improve Selective Prediction in {LLMs}",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2023.findings-emnlp.345/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "wen2025know",
+      "title": "Know Your Limits: A Survey of Abstention in Large Language Models",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "DOI registration plus publisher page where accessible",
+      "source": "https://api.crossref.org/works/10.1162/tacl_a_00754",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "lee2021fair",
+      "title": "Fair Selective Classification via Sufficiency",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://proceedings.mlr.press/v139/lee21b.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "shah2022selective",
+      "title": "Selective Regression under Fairness Criteria",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://proceedings.mlr.press/v162/shah22a.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "kumar2023conformal",
+      "title": "Conformal Prediction with Large Language Models for Multi-Choice Question Answering",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Primary paper/proceedings or edition-registration follow-up",
+      "source": "https://sites.google.com/view/teach-icml-23/accepted-papers",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "Workshop status confirmed by its accepted-paper list and paper footer. The workshop/arXiv metadata use Bhawesh, while the PDF spells the first name Bhavesh. Retained Bhawesh from the author metadata; the rendered citation is Kumar, B. This source discrepancy is recorded, not silently declared error-free.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "ye2024benchmarking",
+      "title": "Benchmarking {LLMs} via Uncertainty Quantification",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://papers.neurips.cc/paper_files/paper/2024/hash/1bdcb065d40203a00bd39831153338bb-Abstract-Datasets_and_Benchmarks_Track.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "quach2024conformal",
+      "title": "Conformal Language Modeling",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/31421b112e5f7faf4fc577b74e45dab2-Abstract-Conference.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "mohri2024conformal",
+      "title": "Language Models with Conformal Factuality Guarantees",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official publisher/conference/arXiv metadata",
+      "source": "https://proceedings.mlr.press/v235/mohri24a.html",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "su2024api",
+      "title": "{API} Is Enough: Conformal Prediction for Large Language Models Without Logit-Access",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2024.findings-emnlp.54/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "campos2024conformal",
+      "title": "Conformal Prediction for Natural Language Processing: A Survey",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "DOI registration plus publisher page where accessible",
+      "source": "https://api.crossref.org/works/10.1162/tacl_a_00715",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "ziems2022value",
+      "title": "{VALUE}: Understanding Dialect Disparity in {NLU}",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2022.acl-long.258/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "ziems2023multivalue",
+      "title": "Multi-{VALUE}: A Framework for Cross-Dialectal {English} {NLP}",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2023.acl-long.44/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "kantharuban2023quantifying",
+      "title": "Quantifying the Dialect Gap and its Correlates Across Languages",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2023.findings-emnlp.481/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "faisal2024dialectbench",
+      "title": "{DIALECTBENCH}: An {NLP} Benchmark for Dialects, Varieties, and Closely-Related Languages",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2024.acl-long.777/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "hofmann2024dialect",
+      "title": "{AI} generates covertly racist decisions about people based on their dialect",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "DOI registration plus publisher page where accessible",
+      "source": "https://www.nature.com/articles/s41586-024-07856-5?error=cookies_not_supported&code=1a0ce6ba-c7d8-493f-b182-7e5065ae1c83",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "bouamor2018madar",
+      "title": "The {MADAR} {Arabic} Dialect Corpus and Lexicon",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/L18-1535/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "abdulmageed2021nadi",
+      "title": "{NADI} 2021: The Second Nuanced {Arabic} Dialect Identification Shared Task",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2021.wanlp-1.28/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "keleg2023aldi",
+      "title": "{ALDi}: Quantifying the {Arabic} Level of Dialectness of Text",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2023.emnlp-main.655/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "huang2024acegpt",
+      "title": "{AceGPT}, Localizing Large Language Models in {Arabic}",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2024.naacl-long.450/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "abdelali2024larabench",
+      "title": "{LAraBench}: Benchmarking {Arabic} {AI} with Large Language Models",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2024.eacl-long.30/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "robinson2025alqasida",
+      "title": "{AL-QASIDA}: Analyzing {LLM} Quality and Accuracy Systematically in Dialectal {Arabic}",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2025.findings-acl.1137/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "holtzman2021surface",
+      "title": "Surface Form Competition: Why the Highest Probability Answer Isn't Always Right",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2021.emnlp-main.564/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "alzahrani2024benchmarks",
+      "title": "When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2024.acl-long.744/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "lyu2024beyond",
+      "title": "Beyond Probabilities: Unveiling the Misalignment in Evaluating Large Language Models",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2024.knowllm-1.10/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "balepur2024artifacts",
+      "title": "Artifacts or Abduction: How Do {LLMs} Answer Multiple-Choice Questions Without the Question?",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2024.acl-long.555/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "artetxe2020translation",
+      "title": "Translation Artifacts in Cross-lingual Transfer Learning",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2020.emnlp-main.618/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "singh2024global",
+      "title": "Global {MMLU}: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2025.acl-long.919/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "chiang2023can",
+      "title": "Can Large Language Models Be an Alternative to Human Evaluations?",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2023.acl-long.870/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "koehn2004statistical",
+      "title": "Statistical Significance Tests for Machine Translation Evaluation",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/W04-3250/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "dror2018hitchhiker",
+      "title": "The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/P18-1128/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "vanmiltenburg2021preregistering",
+      "title": "Preregistering {NLP} Research",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Official ACL Anthology BibTeX and page",
+      "source": "https://aclanthology.org/2021.naacl-main.51/",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "No required correction identified. Omitted optional page fields are not treated as erroneous metadata.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    },
+    {
+      "key": "holm1979simple",
+      "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+      "result": "no_required_metadata_correction_identified",
+      "verification_route": "Primary paper/proceedings or edition-registration follow-up",
+      "source": "https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf",
+      "fields_reviewed": "title, author attribution/order, year, venue/status, available volume/issue/pages and identifier/URL",
+      "note": "JSTOR URL and original article scan confirm title, author, journal 6(2), 65-70, 1979. Direct download was blocked; indexed primary scan supplied the record.",
+      "scope": "Bibliographic identity/metadata, not certification of every citing sentence or all full-text claims."
+    }
+  ]
+}

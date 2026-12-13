@@ -1,0 +1,27 @@
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{lrr}
+\caption{Exploratory analysis added in revision: English minus MSA on the same 1,420 keys, with pointwise paired bootstrap intervals. The MSA threshold/quantile is fixed; prompt language differs between English and Arabic. 1,420 test keys per version; pointwise 95\% paired key-bootstrap intervals (2,000 replicates), calibration fixed; no multiplicity adjustment.}\label{tab:revision_english}\\
+\toprule Model & Measure & ENG minus MSA [95\% interval] \\ \midrule\endfirsthead
+\multicolumn{3}{l}{Table~\thetable\ (continued)}\\\toprule Model & Measure & ENG minus MSA [95\% interval] \\ \midrule\endhead
+\bottomrule\endlastfoot
+ALLaM & Accuracy & $0.046\;[0.023, 0.070]$ \\*
+ALLaM & AUROC & $0.031\;[0.004, 0.060]$ \\*
+ALLaM & Answered & $0.068\;[0.042, 0.095]$ \\
+ALLaM & Risk & $-0.031\;[-0.059, -0.004]$ \\
+ALLaM & Coverage & $0.045\;[0.021, 0.069]$ \\
+Fanar & Accuracy & $0.094\;[0.071, 0.117]$ \\
+Fanar & AUROC & $0.038\;[0.015, 0.061]$ \\
+Fanar & Answered & $0.152\;[0.129, 0.176]$ \\
+Fanar & Risk & $-0.032\;[-0.058, -0.005]$ \\
+Fanar & Coverage & $0.066\;[0.044, 0.087]$ \\
+Qwen3 & Accuracy & $0.142\;[0.117, 0.165]$ \\
+Qwen3 & AUROC & $0.039\;[0.013, 0.066]$ \\
+Qwen3 & Answered & $0.158\;[0.131, 0.185]$ \\
+Qwen3 & Risk & $-0.081\;[-0.108, -0.056]$ \\
+Qwen3 & Coverage & $0.114\;[0.092, 0.136]$ \\
+Gemma-2-9B & Accuracy & $0.118\;[0.094, 0.142]$ \\
+Gemma-2-9B & AUROC & $0.065\;[0.041, 0.090]$ \\
+Gemma-2-9B & Answered & $0.229\;[0.205, 0.252]$ \\
+Gemma-2-9B & Risk & $-0.020\;[-0.048, 0.006]$ \\*
+Gemma-2-9B & Coverage & $0.090\;[0.070, 0.112]$ \\
+\end{longtable}\endgroup

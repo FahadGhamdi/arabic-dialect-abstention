@@ -1,7 +1,7 @@
 {
   "source": "supplementary/frozen/results/robust/R2_gap_stability.csv",
   "source_sha256": "583649d5d7dcc5d6e293f68ae083fbd26565db3d746f77af93f92f2d269ebcc8",
-  "figure_sha256": "5f6df45e83c7134d1cab70b386f3df19644816fdeae53e93de60b847e7770d67",
+  "figure_sha256": "717a6f8ad41c5e7a7ae44acaf2b5fec99d052966b51b09d64ffe73bc86b7bebe",
   "displayed_values": [
     {
       "model": "ALLaM-7B-Instruct-preview",

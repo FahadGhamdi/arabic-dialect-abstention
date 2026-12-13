@@ -1,0 +1,22 @@
+Correcting P2/S1 ALLaM-7B-Instruct-preview
+Correcting P2/S1 Fanar-1-9B
+Correcting P2/S1 Qwen3-8B-Base
+Correcting P2/S1 gemma-2-9b
+{
+  "stage": "core",
+  "seconds": 9.390132082626224,
+  "membership_indicators_checked": 223769280,
+  "input_manifest_sha256": "fb99188cada10aea5d6be67dbf969973d25995afc84421d664e4a9ae5c858816",
+  "peak_rss_bytes": 321355776,
+  "python": "3.11.16 (main, Sep  1 2026, 14:08:22) [Clang 22.1.3 ]",
+  "numpy": "2.4.6",
+  "pandas": "3.1.0",
+  "new_model_inference": false,
+  "new_human_ratings": false,
+  "P2_rows": 224,
+  "S1_rows": 196,
+  "original_membership_mismatch_cells": 23,
+  "original_primary_mismatch_cells": 9,
+  "original_max_mismatching_items": 2,
+  "corrected_membership_invariant": true
+}

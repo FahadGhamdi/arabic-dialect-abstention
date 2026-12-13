@@ -1,0 +1,6 @@
+model,variety,target,original_tau,accepted_n,errors,calibration_risk,correct_first_prefix_n,errors_first_prefix_n
+ALLaM-7B-Instruct-preview,ENG,0.3,0.46042,731,220,0.3009575923392613,730,730
+Qwen3-8B-Base,MAG,0.2,0.63271,204,41,0.20098039215686275,203,202
+Qwen3-8B-Base,SYR,0.15,0.626,248,38,0.1532258064516129,247,231
+Qwen3-8B-Base,UAE,0.3,0.41291,606,182,0.30033003300330036,605,604
+Qwen3-8B-Base,ENG,0.2,0.33312,786,158,0.2010178117048346,785,785

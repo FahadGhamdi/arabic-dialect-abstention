@@ -1,0 +1,24 @@
+CONFORMAL MEMBERSHIP CORRECTION — R2c — 9 December 2026
+
+Status: protocol prepared after the inconsistency was identified and before the corrected resampling runs. This is a disclosed implementation correction, not a new preregistration or restoration of unavailable full-precision scores.
+
+Issue: the historical implementation used the stored, five-decimal p_true for calibration and coverage, while forming option sets and their sizes from the four stored letter log scores. Fixed-threshold inspection found discordant membership indicators in 23 of 448 model/version/alpha/policy configurations (nine at alpha=.30), at most two test keys in one configuration. Configurations are not independent samples.
+
+Single representation: reconstruct all four option probabilities together in float64 as exp(L - logaddexp.reduce(L)), using the stored lA,lB,lC,lD values. Do not edit an individual option probability using the answer key. Obtain calibration nonconformity by indexing this vector at the published key. Construct every prediction set by the inclusive rule 1-P <= q. Compute test coverage by indexing the resulting Boolean set at the key, and size by summing that identical Boolean set. Assert membership equals the same-vector nonconformity comparison for every evaluated item. Retain original prediction/correctness/p_max fields for non-conformal analyses. No LLM inference, new model weights, human ratings or dataset changes.
+
+Scope of recomputation:
+1. P2: all eight original alpha levels, fixed-calibration paired test bootstrap (2,000 draws), observed contrasts, sizes and ratios.
+2. P2 calibration uncertainty: 1,000 independent calibration/test resamples; update P2 fields only in the combined sensitivity table.
+3. S1: original calibration-size grid, 500 subsamples, coverage, size and reported within-target frequencies. Evaluate the stated inclusive 0.65--0.75 band by integer covered counts (13*n <= 20*k <= 15*n), avoiding floating-point exclusion of an exact upper-bound value. This is an explicit numerical-boundary clarification, not a changed tolerance.
+4. S2: all five original strategies and both alpha levels. Replay the original deterministic hashed-character linear router on the existing local text snapshot only if saved assignments are unavailable; export text-free assignments and probabilities for independent reuse. This replays the existing auxiliary classifier, not a new checkpoint or study arm. Validate unchanged routing against archived aggregate outputs before using corrected quantiles.
+5. Revision analyses: conformal English/version contrasts and intervals; all equal-budget draws and summaries; the complete 40-test Holm family; all 28 conditional own-coverage diagnostics and intervals.
+6. Validity: affected conformal fields and intervals in the IFM-filter, fidelity-stratum, AraDiCE and 80-key sensitivity analyses. Retain non-conformal fields byte/numerically unchanged. No additional screening judgments.
+7. Presentation: update all dependent tables, plots, numerical prose, abstract, conclusions, responses, file index and reproducibility instructions. The recorded scoring-token totals do not change. The historical numerical comparison tables stay labelled historical; add a distinct correction comparison rather than silently changing their meaning.
+
+Randomness: preserve the original resampling sequence where recoverable from code or saved indices. Record the actual indices or their reproducible seeds and ordered input keys. Recompute every interval paired with a changed statistic; never attach an old interval to a corrected point estimate without recomputation. Use original replicate counts and percentile method. Report any intentional seed/index reconstruction difference explicitly.
+
+Artifacts: write new outputs only under results/round2c and new correction tools. Original results, scripts, frozen plans, logs and R2b remain unchanged. Presentation selects corrected outputs explicitly; original archives remain historical. Preserve all increases/decreases and negative/mixed results. Do not choose a representation or threshold by performance on test outcomes.
+
+Execution: existing local environment, one CPU worker, AC required for recalculation, 8 GiB available RAM and 10 GiB free disk, STOP and project locks respected, no sleep inhibition. Each stage is bounded and resumable; record elapsed time, peak RSS, inputs and output hashes. No automatic background launch while waiting for AC.
+
+Acceptance: itemwise set/coverage identity; original-input integrity; independent all-cell point recomputation; corrected bootstrap provenance; explicit before/after deltas; unchanged non-conformal outputs; source/PDF/text/ZIP agreement and official-template checks. These checks do not establish semantic equivalence or a population-level coverage guarantee.

@@ -1,0 +1,38 @@
+REVIEW-TRIGGERED EXPLORATORY CHECK — 9 December 2026
+
+This check was requested after the reviewer-supplied tables and a preliminary
+inspection had already identified three original/revision threshold differences
+and five original calibration-risk exceedances. It is not pre-specified unseen-
+data evidence. The code formalises that comparison over all 112 checkpoint /
+version / target cells (four checkpoints, seven versions, four risk targets).
+
+Inputs: the unchanged 808-key calibration and 1,420-key test split, stored
+five-decimal p_max values and benchmark-key correctness, original D4 thresholds,
+and the archived revision threshold reconstruction. All inputs are hashed.
+No model is invoked, no question text is consumed and no bootstrap is rerun.
+
+1. Apply each ORIGINAL threshold using p_max >= tau, count accepted calibration
+   keys and errors, and reproduce its archived test fraction and risk.
+2. Compare ORIGINAL thresholds with the REVISION reconstruction. Reproduce the
+   current default-sort rule and record its environment. This current run is not
+   evidence of the exact original ordering of tied scores.
+3. Diagnose sensitivity by ordering correct cases before errors, and then errors
+   before correct cases, only within equal-score blocks. These controlled orders
+   use calibration labels; they are diagnostic counterfactuals, not policies to
+   be selected using test results.
+4. Evaluate a separate COMPLETE-BLOCK rule: group exactly equal stored scores,
+   traverse the groups in descending score order, and choose the lowest score
+   whose entire accepted prefix has calibration error <= the nominal target.
+   Equivalently, choose the largest qualifying complete-block prefix. If none
+   qualifies, use tau=1.01 and accept nothing; selective risk is undefined for an
+   empty accepted set. The rule is independent of order within score ties.
+5. Apply that threshold to the unchanged test scores. Report all 112 cells and
+   show every changed cell, including worsened test risk. No intervals, tests,
+   multiplicity adjustments or claims of improved generalisation are made.
+
+Decimal arithmetic compares calibration errors with target * accepted count;
+scores are used at their stored precision. Full-precision inference is not
+recovered. The block rule removes this within-tie calibration issue but gives no
+test-risk guarantee. The original rule, thresholds, result CSVs and scientific
+primary estimates remain unchanged. The separate sensitivity is explicitly
+labelled exploratory in the manuscript and reviewer responses.

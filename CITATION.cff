@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this code or these results, please cite the manuscript (preprint/journal reference to be added) and this repository."
-title: "Risk and Coverage across Arabic Dialects in Selective Question Answering — code, scores and results"
+message: "If you use these results, please cite the study and this version of its reproducibility archive."
+title: "Risk and Coverage in Selective Question Answering across Published Arabic Benchmark Versions — code, stored scores and results"
 authors:
   - family-names: AlGhamdi
     given-names: Fahad
     affiliation: "Computer Science Department, Al-Baha University, Albaha, Saudi Arabia"
     orcid: "https://orcid.org/0000-0002-4161-2658"
     email: fghamdi@bu.edu.sa
-version: "1.0"
-date-released: "2026-11-09"
+version: "2.0"
+date-released: "2026-12-13"
 repository-code: "https://github.com/FahadGhamdi/arabic-dialect-abstention"
 license: MIT
 keywords:

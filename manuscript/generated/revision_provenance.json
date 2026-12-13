@@ -1,0 +1,29 @@
+{
+  "generator": "tools/revision_present.py",
+  "source_csv_sha256": {
+    "results/confirm/S4_operational_selective.csv": "abb770eef6961b51e2c0561319aab298717c45381460f248081f8d192446c50b",
+    "results/diag/D1_D2_discrimination.csv": "0a0aa3a03daf40034a0addcbd988566ee5a34ba0457e8a2c870e6de1c51e5b1d",
+    "results/diag/D4_variety_threshold.csv": "3b48274b57f27d2eb7729cca998720e99467c6932090a476be7940de24505576",
+    "results/revision/compute_accounting.csv": "84353f0f2dec70e7bd49984f95a11252e0b43b8eeba9a8288718cfc8b520b1a1",
+    "results/revision/discipline.csv": "a2acb8474beedc2c3432331833826ecf8e9fe3384adf0f23c5dffc326f82926e",
+    "results/revision/sharpness.csv": "afe122bc87d5c26f6b22a41c722140ce79f5120208aa62480013224d6d55af7f",
+    "results/revision/threshold_details.csv": "7bfc709fd4c5eaadd79491375ff2e5bc57bf5ea6f84109354b82421c66ac7b3d",
+    "results/round2c/confirm/P2_conformal.csv": "69f115801f4275c5f91c4ece9dca0fe27bd85d430e71f9be2eec86ca4dae2b12",
+    "results/round2c/revision/english_contrasts.csv": "ebafed200790eaed9a3fbcb80060d94c84592d2ea73c736ddc55b94ff1384973",
+    "results/round2c/revision/equal_budget.csv": "d4b74eb7bb6d858f4de004e9f84a37bc666e3a6dd36e4f8d21fcc5c97d0722a3",
+    "results/round2c/revision/multiplicity.csv": "cc31be3914925f75df13fa11349be5d1c0a4752fdc10ae5a1e6382f9d128822b",
+    "results/round2c/revision/version_operating_points.csv": "53b0566ad98d90d5d22495b28b00916b62be8cfa65c368e05dbd2c7a437b14e1",
+    "results/round2c/sens/S91_calibration_sensitivity.csv": "0b51d82cded55ae47c8a1b6e8627e6a492f7074d9ece28e83ab359b534f1f047"
+  },
+  "generated_tex_sha256": {
+    "revision_sharpness.tex": "2d9c6747b9c1e45a0c5d8a1df9c4f12899dfd9df88eda413c08f298920c2b2cc",
+    "revision_budget.tex": "892d88b24d1f7cdf767fea86b32e197b476f47a66274b264d273837bfcd52822",
+    "revision_budget_macro.tex": "50831e2ec98e390d8ec1a16e9fde12b41acb557bcbde845e4ed134392cef694b",
+    "revision_domain_answered_fraction.tex": "286ca304962ec044a22f244c981cea09fd0a3ae91f1e6e1e74e1b02588698820",
+    "revision_multiplicity.tex": "7c4b14b85703865310c539f44b5b96a8f19a4641432322f8b30c5bcb9fdae887",
+    "revision_english.tex": "aeeaf163d7b1caee4e7ad608c19fc613afebfcfd20ee5a7af07a3d8c53d581c6",
+    "revision_domain_accuracy.tex": "5243cde7b161af6f01d10a228fae1e62f71f6b7e5efe3479db24dbc796de234c",
+    "revision_tokens.tex": "98174eb62455fbd2d04e9df774477e347c9120a6ef40f0d3a4fa80af2902fdc5",
+    "revision_ties.tex": "3a2ed1c83fc49adf9b3fb862b9b42e4a6fa87e078f80244d863587ecda0448e6"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "all_passed": true,
+  "files": {
+    "router_historical_replay_checks.csv": "65b0f25087b93f156f66c9ba079d2d225bc1139151f62ba69eb9becfe883fef2",
+    "INPUT_MANIFEST.json": "fb99188cada10aea5d6be67dbf969973d25995afc84421d664e4a9ae5c858816",
+    "P2_before_after.csv": "661925e7a9190bffc86c7bf8518e5160f253db29bde9e552c7613b192675fabe",
+    "ROUTER_PROVENANCE.json": "cc0b2efadce14698f24e8e626f12265f308aa41b0bff73a1a07222cab8dc0e1b",
+    "VERIFICATION_CHECKS.json": "f6e8dfcf5f8680041491e9c281a91a0fb5176f2be695fce061b5e769c3fe7003",
+    "membership_original_448.csv": "8f29c35c2580c01960fcb6e5f544244a8ce7c963170e10449519e274a6785898",
+    "CORE_RESAMPLING.json": "b5ad29daa435cc300433c436ee9d7e5cf62c14ba6b564c8ce157947f32936b63",
+    "router_assignments.csv": "f893d3234c986bbad91867f395ec4f7a741eb774d1cc330c209fb6ed65c85b7a",
+    "audit_recomputed/sensitivity_recomputed.csv": "ed9e1e022112d3ddaf771124985ff4fef551358d93a4bb1fb96ad766c9582222",
+    "run_reports/validity.json": "7788fca33d7863d00c20c85cb983e26ea0e1eb12f4dae40693121642bdc6acf5",
+    "run_reports/core.json": "22040818be4dcb6f8c021a01c94890f6b8a12750d7c4da6dad514650a8d09cd1",
+    "run_reports/revision.json": "198691c71eda4c905aad5e59bbf32be7033ed393883d583c5544181ef72318ac",
+    "run_reports/router.json": "d56ee9da4ec2778fb01eb9e43bf4d9202b27a6c8ab1916a2eab9e21f13412a36",
+    "confirm/S1_draws.csv.gz": "41e46ab1521c391bc41f81f50a5b11d78c72cdd73a3db350ee3f1e9c138df115",
+    "confirm/S1_calib_efficiency.csv": "9a0d26f4b5b139dff8215daf4b0a367b8b151d753fcf0ff7e95a3f7168590a73",
+    "confirm/S2_variety_aware.csv": "67e4974469db6248bc3ba71482314067e8e9f4bc9642f20403b5dfbd04b2c7c5",
+    "confirm/P2_conformal.csv": "69f115801f4275c5f91c4ece9dca0fe27bd85d430e71f9be2eec86ca4dae2b12",
+    "sens/S91_calibration_sensitivity.csv": "0b51d82cded55ae47c8a1b6e8627e6a492f7074d9ece28e83ab359b534f1f047",
+    "validity/L2_fidelity.csv": "2bbaedcdf3ba6b74bb6d37acf622c2171639cfe1b7a77c80f5d711e2a77d367f",
+    "validity/L1_ifm_filter.csv": "e554c754947d949e04779401c124b2db5a0e6baec7fede21285c74af6730db40",
+    "validity/L4_aradice.csv": "196c5494dee2ea28059fc07b76a959ca8039ab13ddcaf326a740d2102b2cb747",
+    "final_audit/own_coverage_diagnostic.csv": "005188739496365127427100767f0627284c62827e5a6ed09bf52ffa7380ec31",
+    "revision/equal_budget.csv": "d4b74eb7bb6d858f4de004e9f84a37bc666e3a6dd36e4f8d21fcc5c97d0722a3",
+    "revision/version_operating_points.csv": "53b0566ad98d90d5d22495b28b00916b62be8cfa65c368e05dbd2c7a437b14e1",
+    "revision/equal_budget_draws.csv.gz": "06cfc185bc990831b2e13e929348da65a7467a4e9d01420b804d7f2f7d854090",
+    "revision/english_contrasts.csv": "ebafed200790eaed9a3fbcb80060d94c84592d2ea73c736ddc55b94ff1384973",
+    "revision/multiplicity.csv": "cc31be3914925f75df13fa11349be5d1c0a4752fdc10ae5a1e6382f9d128822b"
+  }
+}

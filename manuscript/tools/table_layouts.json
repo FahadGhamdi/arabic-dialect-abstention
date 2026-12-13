@@ -1,7 +1,7 @@
 {
   "p1full": {
     "label": "tab:p1full",
-    "caption": "P1: MSA risk reference $t$, answerable fraction $A$, and sample difference from actual MSA P1 with the percentile interval. Oracle operating points; descriptive.",
+    "caption": "Endpoint specified locally before analysis. P1: MSA risk reference $t$, answerable fraction $A$, and sample difference from actual MSA P1 with the percentile interval. Oracle operating points; descriptive. 1,420 test keys per version; pointwise 95\\% paired key-bootstrap intervals (2,000 replicates), calibration fixed; no multiplicity adjustment.",
     "weights": [
       0.19608,
       0.13725,
@@ -13,7 +13,7 @@
   },
   "p2coverage": {
     "label": "tab:p2coverage",
-    "caption": "P2 at nominal coverage 0.70: sample transferred-coverage difference $\\Delta C$; fixed and double intervals; achieved own-quantile coverage $C_{\\rm own}$; own-quantile set-size ratio to MSA. Values are proportions, except the ratio.",
+    "caption": "Primary endpoint specified locally before analysis; calibration-resampling intervals are an exploratory sensitivity check. P2 at nominal coverage 0.70: sample transferred-coverage difference $\\Delta C$; fixed and double intervals; achieved own-quantile coverage $C_{\\rm own}$; own-quantile set-size ratio to MSA. Values are proportions, except the ratio. 1,420 test keys and 808 calibration keys per version. Fixed: pointwise 95\\% paired test-key bootstrap (2,000 replicates); double: independent calibration/test-key resampling (1,000 replicates). No multiplicity adjustment to intervals.",
     "weights": [
       0.12857,
       0.08571,
@@ -27,7 +27,7 @@
   },
   "p2size": {
     "label": "tab:p2size",
-    "caption": "P2 mean set size and size-ratio uncertainty at nominal coverage 0.70. Ratios compare each variety with MSA using its own quantile; they do not equalise achieved coverage.",
+    "caption": "Primary endpoint specified locally before analysis; calibration-resampling intervals are an exploratory sensitivity check. P2 mean set size and size-ratio uncertainty at nominal coverage 0.70. Ratios compare each variety with MSA using its own quantile; they do not equalise achieved coverage. 1,420 test keys and 808 calibration keys per version. Fixed: pointwise 95\\% paired test-key bootstrap (2,000 replicates); double: independent calibration/test-key resampling (1,000 replicates). No multiplicity adjustment to intervals.",
     "weights": [
       0.14876,
       0.10744,
@@ -40,7 +40,7 @@
   },
   "s2full": {
     "label": "tab:s2full",
-    "caption": "S2 on Moroccan at nominal coverage 0.70: achieved coverage / mean set size. All policies use the same underlying keys; pooled and group policies access more total variety rows than MSA-only. Router accuracy is 0.638.",
+    "caption": "Endpoint specified locally before analysis. S2 on Moroccan at nominal coverage 0.70: achieved coverage / mean set size. All policies use the same underlying keys; pooled and group policies access more total variety rows than MSA-only. Router accuracy is 0.638. 1,420 test keys per version; 808 calibration keys per version and 404 router-training keys. Point estimates only; no intervals or hypothesis tests in this table.",
     "weights": [
       0.29204,
       0.17699,
@@ -48,11 +48,11 @@
       0.17699,
       0.17699
     ],
-    "head": "Policy & ALLaM & Fanar & Qwen3 & Gemma"
+    "head": "Policy & ALLaM & Fanar & Qwen3 & Gemma-2-9B"
   },
   "accuracyfull": {
     "label": "tab:accuracyfull",
-    "caption": "Accuracy / AUROC of $p_{\\max}$ on the confirmatory test. AUROC differences and intervals are in Table~\\ref{tab:3}.",
+    "caption": "Exploratory analysis. Accuracy / AUROC of $p_{\\max}$ on the held-out test. AUROC differences and intervals are in Table~\\ref{tab:main_discrimination}. 1,420 test keys per version. Point estimates only; no intervals or hypothesis tests in this table.",
     "weights": [
       0.2,
       0.2,
@@ -60,11 +60,11 @@
       0.2,
       0.2
     ],
-    "head": "Var. & ALLaM & Fanar & Qwen3 & Gemma"
+    "head": "Var. & ALLaM & Fanar & Qwen3 & Gemma-2-9B"
   },
   "s4answers": {
     "label": "tab:s4answers",
-    "caption": "S4 answered fraction under the transferred MSA threshold at target 0.20. $A_v$ is the dialect fraction and $\\Delta A=A_v-A_{\\rm MSA}$.",
+    "caption": "Primary endpoint specified locally before analysis; calibration-resampling intervals are an exploratory sensitivity check. S4 answered fraction under the transferred MSA threshold at target 0.20. $A_v$ is the dialect fraction and $\\Delta A=A_v-A_{\\rm MSA}$. 1,420 test keys and 808 calibration keys per version. Fixed: pointwise 95\\% paired test-key bootstrap (2,000 replicates); double: independent calibration/test-key resampling (1,000 replicates). No multiplicity adjustment to intervals.",
     "weights": [
       0.14173,
       0.09449,
@@ -77,7 +77,7 @@
   },
   "s4risk": {
     "label": "tab:s4risk",
-    "caption": "S4 risk and paired risk difference from MSA. Intervals concern $\\Delta R$, not exceedance of the 0.20 target. Absolute-risk intervals and both exceedance indicators are in \\texttt{S101\\_risk\\_diff.csv}.",
+    "caption": "Exploratory analysis. S4 risk and paired risk difference from MSA. Intervals concern $\\Delta R$, not exceedance of the 0.20 target. Absolute-risk intervals and both exceedance indicators are in \\texttt{S101\\_risk\\_diff.csv}. Four decimals retain the Qwen3--KSA threshold crossing and the negative Gemma-2-9B--SYR double-resampling lower endpoint. 1,420 test keys and 808 calibration keys per version. Fixed: pointwise 95\\% paired test-key bootstrap (2,000 replicates); double: independent calibration/test-key resampling (1,000 replicates). No multiplicity adjustment to intervals.",
     "weights": [
       0.14173,
       0.09449,
@@ -90,7 +90,7 @@
   },
   "d4points": {
     "label": "tab:d4points",
-    "caption": "D4 at target 0.20: answered fractions and risks before (MSA threshold) and after (own threshold) adaptation. The final interval is fixed-calibration uncertainty for adapted risk.",
+    "caption": "Exploratory analysis. D4 at target 0.20: answered fractions and risks before (MSA threshold) and after (own threshold) adaptation. The final interval is fixed-calibration uncertainty for adapted risk. 1,420 test keys per version; pointwise 95\\% paired key-bootstrap intervals (2,000 replicates), calibration fixed; no multiplicity adjustment.",
     "weights": [
       0.13934,
       0.09016,
@@ -104,7 +104,7 @@
   },
   "d4gaps": {
     "label": "tab:d4gaps",
-    "caption": "D4 change in answered fraction after adaptation and residual difference from MSA at the same nominal target. The change column includes its fixed interval; residual intervals are shown both ways. The full double-resampled adapted-risk intervals are in \\texttt{S91\\_calibration\\_sensitivity.csv}.",
+    "caption": "Exploratory analysis. D4 change in answered fraction after adaptation and residual difference from MSA at the same nominal target. The change column includes its fixed interval; residual intervals are shown both ways. The full double-resampled adapted-risk intervals are in \\texttt{S91\\_calibration\\_sensitivity.csv}. 1,420 test keys and 808 calibration keys per version. Fixed: pointwise 95\\% paired test-key bootstrap (2,000 replicates); double: independent calibration/test-key resampling (1,000 replicates). No multiplicity adjustment to intervals.",
     "weights": [
       0.11765,
       0.08088,
@@ -117,7 +117,7 @@
   },
   "aradice": {
     "label": "tab:aradice",
-    "caption": "AraDiCE: 1,400 test keys; paired differences from MSA in accuracy, P1 and coverage under the MSA quantile ($\\alpha=0.30$), with fixed-calibration intervals. Own-quantile size ratios are point estimates.",
+    "caption": "Exploratory analysis. AraDiCE: 1,400 test keys; paired differences from MSA in accuracy, P1 and coverage under the MSA quantile ($\\alpha=0.30$), with fixed-calibration intervals. Own-quantile size ratios are point estimates. 600 calibration and 1,400 test keys per version; pointwise 95\\% paired test-key bootstrap intervals (2,000 replicates); no multiplicity adjustment.",
     "weights": [
       0.11189,
       0.07692,
@@ -130,7 +130,7 @@
   },
   "indep": {
     "label": "tab:indep",
-    "caption": "Agreement between the separate metric implementation and the original results.",
+    "caption": "Exploratory analysis. Agreement between the separate metric implementation and the original results. Original and independently implemented metrics use the same 1,420 test keys and 808 calibration keys per version. Displayed maxima concern implementation comparisons, not confidence intervals or hypothesis tests.",
     "weights": [
       0.28333,
       0.16667,
@@ -140,7 +140,7 @@
   },
   "ordersensitivity": {
     "label": "tab:ordersensitivity",
-    "caption": "Order-sensitivity rate / paired difference from MSA, with the 95\\% interval below. Three decimal places retain the small positive endpoint for ALLaM--EGY.",
+    "caption": "Exploratory analysis. Order-sensitivity rate / paired difference from MSA, with the 95\\% interval below. Three decimal places retain the small positive endpoint for ALLaM--EGY. 500 test keys per version, four cyclic option orders; pointwise 95\\% paired key-bootstrap intervals (2,000 replicates), no multiplicity adjustment.",
     "weights": [
       0.09774,
       0.22556,
@@ -148,11 +148,11 @@
       0.22556,
       0.22556
     ],
-    "head": "Var. & ALLaM & Fanar & Qwen3 & Gemma"
+    "head": "Var. & ALLaM & Fanar & Qwen3 & Gemma-2-9B"
   },
   "rotationgaps": {
     "label": "tab:rotationgaps",
-    "caption": "Differences from MSA averaged over four rotations, with paired key-bootstrap intervals. Every difference keeps its sign under all four rotations.",
+    "caption": "Exploratory analysis. Differences from MSA averaged over four rotations, with paired key-bootstrap intervals. Every difference keeps its sign under all four rotations. 500 test keys per version, four cyclic option orders; pointwise 95\\% paired key-bootstrap intervals (2,000 replicates), no multiplicity adjustment.",
     "weights": [
       0.16418,
       0.20896,
@@ -160,11 +160,11 @@
       0.20896,
       0.20896
     ],
-    "head": "Var. / quantity & ALLaM & Fanar & Qwen3 & Gemma"
+    "head": "Var. / quantity & ALLaM & Fanar & Qwen3 & Gemma-2-9B"
   },
   "paired": {
     "label": "tab:paired",
-    "caption": "Paired rotation comparison. $D$ is cross-version answer-change indicator minus within-variety one-rotation change; $D^\\prime$ uses MSA one-rotation change as the comparator.",
+    "caption": "Exploratory analysis. Paired rotation comparison. $D$ is cross-version answer-change indicator minus within-variety one-rotation change; $D^\\prime$ uses MSA one-rotation change as the comparator. 500 paired test keys per comparison; pointwise 95\\% key-bootstrap intervals (2,000 replicates), no multiplicity adjustment.",
     "weights": [
       0.12308,
       0.09231,
@@ -177,7 +177,7 @@
   },
   "g1": {
     "label": "tab:g1",
-    "caption": "G1 on 500 keys per variety. Agreement excludes unextractable answers (Unext.). Acceptance uses original-order re-scoring and the original MSA threshold.",
+    "caption": "Exploratory analysis. G1 on 500 keys per variety. Agreement excludes unextractable answers (Unext.). Acceptance uses original-order re-scoring and the original MSA threshold. 500 test keys per version; agreement uses the extractable subset and selective risk the accepted subset. Agreement intervals are pointwise 95\\% paired key-bootstrap intervals (2,000 replicates), without multiplicity adjustment. Selective risks are point estimates.",
     "weights": [
       0.13386,
       0.08661,
@@ -191,7 +191,7 @@
   },
   "g2": {
     "label": "tab:g2",
-    "caption": "ALLaM chat-template generation (G2): 500 keys per variety. Agreement with raw-prompt and chat-prompt letter choices are different comparisons.",
+    "caption": "Exploratory analysis. ALLaM chat-template generation (G2): 500 keys per variety. Agreement with raw-prompt and chat-prompt letter choices are different comparisons. 500 test keys per version; agreement excludes unextractable outputs. Point estimates only; no intervals or hypothesis tests in this table.",
     "weights": [
       0.13793,
       0.22414,
@@ -203,7 +203,7 @@
   },
   "auditflags": {
     "label": "tab:auditflags",
-    "caption": "Screen flag rates; model judgements rather than verified dataset defect rates.",
+    "caption": "Exploratory analysis. Screen flag rates; model judgements rather than verified dataset defect rates. 80 keys (50 development, 30 test), five version pairs per key: 400 pairs, 80 per version. Pointwise 95\\% key-bootstrap intervals (2,000 replicates); no multiplicity adjustment.",
     "weights": [
       0.0922,
       0.22695,
@@ -215,7 +215,7 @@
   },
   "auditagreement": {
     "label": "tab:auditagreement",
-    "caption": "Within-model consistency across two sessions on 150 pairs. Cohen\\textquotesingle s $\\kappa$ uses three response categories.",
+    "caption": "Exploratory analysis. Within-model consistency across two sessions on 150 pairs. Cohen\\textquotesingle s $\\kappa$ uses three response categories. 30 double-rated keys (20 development, 10 test), five pairs per key: 150 pairs. Point estimates only; no confidence intervals or hypothesis tests.",
     "weights": [
       0.35789,
       0.29474,
@@ -226,7 +226,7 @@
   },
   "s1": {
     "label": "tab:s1",
-    "caption": "S1 ranges over the 20 dialect--model cells: empirical frequency of coverage within 0.05 of 0.70, and mean achieved coverage. These ranges are not confidence intervals.",
+    "caption": "Secondary endpoint specified locally before analysis. S1 ranges over the 20 dialect--model cells: empirical frequency of coverage within 0.05 of 0.70, and mean achieved coverage. These ranges are not confidence intervals. 1,420 fixed test keys per version; 500 repeated calibration subsamples at each displayed size. Descriptive ranges across cells; no multiplicity-adjusted inference.",
     "weights": [
       0.2381,
       0.40476,
@@ -236,7 +236,7 @@
   },
   "s3": {
     "label": "tab:s3",
-    "caption": "S3: expected calibration error / multiclass Brier score on the confirmatory test. Full confidence and Brier intervals are in the CSV.",
+    "caption": "Secondary endpoint specified locally before analysis. S3: expected calibration error / multiclass Brier score on the held-out test. Full confidence and Brier intervals are in the CSV. 1,420 test keys per version. Point estimates only in this table; no hypothesis tests or multiplicity adjustment.",
     "weights": [
       0.14286,
       0.21429,
@@ -244,6 +244,6 @@
       0.21429,
       0.21429
     ],
-    "head": "Var. & ALLaM & Fanar & Qwen3 & Gemma"
+    "head": "Var. & ALLaM & Fanar & Qwen3 & Gemma-2-9B"
   }
 }

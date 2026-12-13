@@ -1,0 +1,45 @@
+{
+  "source": "https://aclanthology.org/2026.lrec-1.251.pdf, Section 3",
+  "groups": {
+    "Humanities": [
+      "high_school_us_history",
+      "high_school_world_history",
+      "international_law",
+      "moral_scenarios",
+      "philosophy",
+      "prehistory",
+      "professional_law",
+      "world_religions"
+    ],
+    "STEM": [
+      "abstract_algebra",
+      "anatomy",
+      "astronomy",
+      "college_computer_science",
+      "conceptual_physics",
+      "elementary_mathematics",
+      "high_school_chemistry"
+    ],
+    "Social sciences": [
+      "high_school_geography",
+      "high_school_macroeconomics",
+      "high_school_psychology",
+      "professional_psychology",
+      "public_relations",
+      "security_studies",
+      "sociology",
+      "us_foreign_policy"
+    ],
+    "Other": [
+      "business_ethics",
+      "clinical_knowledge",
+      "college_medicine",
+      "global_facts",
+      "human_aging",
+      "management",
+      "marketing",
+      "nutrition",
+      "virology"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+\begin{table}[!htbp]\small\centering\setlength{\tabcolsep}{3pt}
+\caption{Implementation correction: historical membership mismatches and the largest changes after using one reconstructed probability vector for quantiles, set membership and size. Each model has 112 historical configurations (seven versions, eight error levels and two calibration policies), evaluated on 1,420 test keys with 808 calibration keys per version. Coverage changes are percentage points; mean-size changes are numbers of options; ratios are dimensionless. Maxima cover the complete eight-level grid, not only the main target. Changes include reselected quantiles; mismatch counts hold each original quantile fixed. These are descriptive differences, with no confidence intervals or hypothesis tests.}\label{tab:conformal_correction}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Model & Mismatches /112 & $\max|\Delta C|$ (pp) & $\max|\Delta\mathrm{size}|$ & $\max|\Delta\mathrm{ratio}|$ \\ \midrule
+ALLaM & 6 & 0.0704 & 0.001408 & 0.000732 \\
+Fanar & 0 & 0.0704 & 0.000704 & 0.000660 \\
+Qwen3 & 14 & 0.1408 & 0.008451 & 0.007139 \\
+Gemma-2-9B & 3 & 0.0704 & 0.000704 & 0.000496 \\
+\bottomrule\end{tabular}\end{table}

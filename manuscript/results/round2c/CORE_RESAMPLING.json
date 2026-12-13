@@ -1,0 +1,64 @@
+{
+  "fixed_replicates": 2000,
+  "global_seed": 0,
+  "global_rng_advance": "test bootstrap then S1 choices, model order as listed",
+  "models": [
+    {
+      "model": "ALLaM-7B-Instruct-preview",
+      "fixed_rng_state_before": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 35399562948360463058890781895381311971,
+          "inc": 87136372517582989555478159403783844777
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      },
+      "fixed_indices_sha256": "2a94c49c08dea0b468c84d3cb7de192eb46a4c19bb0f4ccd3512868899fb040c"
+    },
+    {
+      "model": "Fanar-1-9B",
+      "fixed_rng_state_before": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 299216117051584485713879734857550440777,
+          "inc": 87136372517582989555478159403783844777
+        },
+        "has_uint32": 0,
+        "uinteger": 1192188568
+      },
+      "fixed_indices_sha256": "611e950ba1befe1cb6c839be9ab0e03af2efed982d0be0f129534bc6d579fa9c"
+    },
+    {
+      "model": "Qwen3-8B-Base",
+      "fixed_rng_state_before": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 36997699860588698267813127519589808484,
+          "inc": 87136372517582989555478159403783844777
+        },
+        "has_uint32": 1,
+        "uinteger": 1314714928
+      },
+      "fixed_indices_sha256": "a69f25ff453458aad61b7c4a6d893c9072e637e239ea306f6dc259230efb6186"
+    },
+    {
+      "model": "gemma-2-9b",
+      "fixed_rng_state_before": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 62116502874027661355588381673349639298,
+          "inc": 87136372517582989555478159403783844777
+        },
+        "has_uint32": 0,
+        "uinteger": 3427113730
+      },
+      "fixed_indices_sha256": "8fe8b78a19da17918a76260fce4eceb8b67798314fd61b70a8098529409dd612"
+    }
+  ],
+  "double_replicates": 1000,
+  "double_seed_per_model": 1,
+  "double_draw_order": "calibration indices then test indices, repeated",
+  "percentiles": "NumPy linear 2.5/97.5",
+  "keys": "lexicographically sorted"
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "observed maxima over archived comparisons, not a bound against unavailable full precision",
+  "inputs": {
+    "results/indep_check/P1_indep.csv": "818cf5135584ec9c6e249e6a2db4dee7d3866868ef41200a39e380edddd1242d",
+    "results/confirm/P1_selective.csv": "b603b748aa0b77ee1f0fa5fdfe42e3a5c5b069292906c8d4ddcd0228685e1368",
+    "results/indep_check/S4_indep.csv": "5350543c1e71adee7175b59cc681307e66ad17838773789043880b3c6ef1131c",
+    "results/confirm/S4_operational_selective.csv": "abb770eef6961b51e2c0561319aab298717c45381460f248081f8d192446c50b",
+    "results/indep_check/P2_indep.csv": "cdc979f61fed8acdba46f2d307e07eb7834f499ea6e3b9e898a1b0fdec3de427",
+    "results/confirm/P2_conformal.csv": "dbaad4b3e5fda4fc1f675529c5e64ef7c2d3ae2c608322c7c9071767a3f84394",
+    "docs/STATISTICS_COMPARISON.json": "79a32799058a8c1f7e3b5f724ea416d1a1af91a6328eb35f52a1a250ff72c47e"
+  },
+  "rows": 94
+}

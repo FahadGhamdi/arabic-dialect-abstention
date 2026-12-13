@@ -1,0 +1,23 @@
+REFERENCE STATUS CHECK — 4 December 2026
+Original submitted numbering is used below; revised bibliography numbers may differ after citation reordering.
+[1] DAMM — LREC 2026, pp.3199–3219. https://aclanthology.org/2026.lrec-1.251/ . Published proceedings already used; retained.
+[3] Jones et al. — ICLR 2021. https://openreview.net/forum?id=N0M_4BkQ05i . Published-version PDF indexed as ICLR 2021; direct page can require browser verification. Replaced arXiv URL/note.
+[6] Traub et al. — NeurIPS 2024. https://proceedings.neurips.cc/paper_files/paper/2024/hash/047c84ec50bd8ea29349b996fc64af4b-Abstract.html . Removed arXiv note; DOI10.52202/079017-0076.
+[16] Kumar et al. — ICML 2023 TEACH workshop, NOT main conference. https://sites.google.com/view/teach-icml-23/accepted-papers and https://openreview.net/pdf?id=0yN9RW1Vac . Updated publication type/link; no invented journal publication.
+[22] Kadavath et al. — https://arxiv.org/abs/2207.05221 . No verified reviewed successor located. Retained as an identified preprint for the specific self-knowledge result.
+[23] Xiong et al. — ICLR 2024. https://proceedings.iclr.cc/paper_files/paper/2024/hash/6733cf15e10e2cd1d59af033c3bb8507-Abstract-Conference.html . Updated link, removed arXiv note.
+[24] Kuhn et al. — ICLR 2023. https://iclr.cc/virtual/2023/poster/11013 . Removed arXiv note.
+[41] Hendrycks et al. — ICLR 2021. https://openreview.net/forum?id=d7KBjmI3GmQ . Indexed PDF identifies published conference paper; direct page can require browser verification. Replaced arXiv URL/note.
+[45] Robinson and Wingate — ICLR 2023. https://iclr.cc/virtual/2023/poster/10737 . Corrected original erroneous three-author list to official two-author list; replaced arXiv URL/note.
+[47] Zheng et al. — ICLR 2024. https://proceedings.iclr.cc/paper_files/paper/2024/hash/54dd9e0cff6d9214e20d97eb2a3bae49-Abstract-Conference.html . Replaced arXiv URL/note.
+[57] ALLaM — ICLR 2025. https://proceedings.iclr.cc/paper_files/paper/2025/hash/54c15a3033686e7999aecd2740c5a7c4-Abstract-Conference.html . Removed arXiv note and added proceedings link.
+[58] Fanar — original model technical report https://arxiv.org/abs/2501.13944 . Retained; Fanar 2 is a different report/checkpoint and is not an interchangeable reference. Official project: https://qcai.qcri.org/research/ai-foundations-systems/fanar-genai-platform . No verified reviewed version located.
+[59] Qwen3 — technical report https://arxiv.org/abs/2505.09388 . Retained to document the model; no verified reviewed replacement located.
+[60] Gemma 2 — technical report https://arxiv.org/abs/2408.00118 and official report https://storage.googleapis.com/deepmind-media/gemma/gemma-2-report.pdf . Retained; no reviewed venue inferred merely from an uploaded PDF.
+[67] Multilingual E5 — Microsoft Research technical report MSR-TR-2024-45 (February2024), https://www.microsoft.com/en-us/research/publication/multilingual-e5-text-embeddings-a-technical-report/ . Updated to the institutional technical-report record; not relabelled peer-reviewed.
+
+Resource-method clarification: DAMM describes an unnamed language-service provider and manual translator/reviewer/adjudicator workflow. AraDiCE https://aclanthology.org/2025.coling-main.283/ and Appendix B.3 describe selected dialect-adapted NLLB-3.3B systems and post-editing. Missing provider names/immutable translation-model revisions are reported as missing. This check concerns references requested by reviewers and relevant resource methods, not an exhaustive new systematic literature review.
+
+New statistical reference: Holm (1979), Scandinavian Journal of Statistics 6(2), 65–70, https://www.jstor.org/stable/4615733, for the joint 40-test adjustment.
+
+R1c follow-up: all 69 metadata entries were reviewed on 4 December. The Qwen3 and ALLaM author records were corrected against their primary sources. Full ledger: docs/REFERENCE_AUDIT_20261204.txt. This is not an exhaustive full-text claim-support review.

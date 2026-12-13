@@ -1,0 +1,1329 @@
+{
+  "scope": "Full passage inventory of two named preserved logs; curated correction/amendment register. No independent historical certification.",
+  "full_file_hashes": {
+    "ANALYSIS_PLAN.md": "e0154d6fc3a3f985b2de464f6c93e4262fb70b07aab599eef59aa329472e6e3d",
+    "PILOT_NOTES.md": "786899b99a2f6303361fe9ac763ca46861d44fd955f68910bc6a8775a5a02bff"
+  },
+  "assessment_sha256": "e86fb34fc3dc8c7dcaf35157e2f65a8470b98c262aa18c2cbde1a5a183f4c7b9",
+  "coverage": {
+    "ANALYSIS_PLAN.md": {
+      "passages": 59,
+      "nonblank_lines": 373,
+      "covered_nonblank_lines": 373
+    },
+    "PILOT_NOTES.md": {
+      "passages": 39,
+      "nonblank_lines": 325,
+      "covered_nonblank_lines": 325
+    }
+  },
+  "records": [
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 82,
+      "last_line": 83,
+      "classification": "correction",
+      "assessment": "Corrects before-scoring wording to specification during collection, before recorded analysis; Methods 3.5 and Appendix A.",
+      "excerpt": "---\n## Addendum 1 (dated 2026-11-04, ~23:30 local; written after external review #5 — i.e. DURING score collection (ALLaM done, Qwen3 ≈30%) and BEFORE any confirmatory file was opened for analysis; not 'before scoring started')",
+      "sha256": "a89c9fa02f2aba6330e97feb84d1713a085454c4eea9dfc347bdd0cbfb64c618"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 85,
+      "last_line": 92,
+      "classification": "correction",
+      "assessment": "Clarifies freeze chronology and code versions; no independent timestamp established; Methods 3.5 / Appendix A.",
+      "excerpt": "### A. Freeze log (what was frozen when)\n| item | frozen at (local) | state of scoring at that moment | sha256 |\n|---|---|---|---|\n| data/confirmatory_splits.json | 20:50 | before scoring started | f0bfc16b2655e5e15033baac9ea6fbc2924ec004862b10e3439ff4808bb8c545 |\n| scripts/s9_score_confirm.py + run_confirm.sh | 20:55 | before scoring started | (in repo) |\n| scripts/confirm_analyze_v1_frozen.py (v1) | ~21:30 | ALLaM ≈55% scored; **no confirm file opened** | d1b3396d1c34530df5a344cbc56434e0bb06ff64ff388da1b2b89607e8d13e01 |\n| scripts/confirm_analyze.py (v2 = v1 + S4 operational selective endpoint; nothing else changed) | ~23:30 | ALLaM done, Qwen3 ≈30%; **no confirm file opened for analysis** | 8ade05cd05df4c573c1f8e61ff63d62edc20ee7be13310b87f5b44ea89a2e4bc |\n\"Opened\" means read by any analysis code or by a person; the scoring process only appends to those files. v1 is kept unchanged; v2 is the version that will be run.",
+      "sha256": "bb24658bdd8212ab25e680e542eae8d476878cc56548a644de7587b994faa03a"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 94,
+      "last_line": 99,
+      "classification": "correction",
+      "assessment": "Removes the 3-of-4 binary gate; all effect sizes and uncertainty retained; Methods 3.5.",
+      "excerpt": "### B. Decision rule — one rule, no binary gate (supersedes the wording of §6)\nThe paper's claim is about effect sizes with uncertainty, reported for all 5 dialects × 4 models × α ∈ {0.20, 0.30}. There is no automatic\n\"3 of 4 models\" condition. What we will write depends on the magnitude that survives: a cost that is practically material (as a\npre-declared reference: ≥ 10 pp in the answerable fraction at matched risk, or a set-size ratio ≥ 1.15 at achieved coverage ≈ 0.70, for\na dialect in a model) will be described as such; smaller or uncertain costs will be described as small or inconclusive. Consistency across\nmodels and dialects is reported as a finding, not used as a gate. The project is not expanded regardless of outcome until the audit is in.",
+      "sha256": "5eb3fd7726828ece0217dc10c0482513a303952076c6069503999e5e0f9b1eff"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 101,
+      "last_line": 109,
+      "classification": "correction",
+      "assessment": "P1 is descriptive; S4 introduced as operational evidence; P2 nominal and fixed-calibration limitations; Methods 3.6.",
+      "excerpt": "### C. Interpretation limits for the endpoints (binding on the write-up)\n- **P1** is a descriptive comparison of risk–coverage curves: the MSA risk level is read from test labels, so it is not an operational\n  threshold a user could choose in advance. The bootstrap recomputes the risk level and the selection inside every resample (implemented).\n- **S4 (new)** is the operational counterpart: a confidence threshold chosen on calibration MSA for a target risk, applied unchanged to\n  every variety on test; we report answered fraction and realised risk per variety.\n- **P2** with the same α for every variety means equal *target* coverage; \"cost of equal reliability\" is interpreted only through the\n  *achieved* coverage that is reported next to the set size.\n- All CIs condition on the fixed calibration part and the fixed router; they quantify test-key sampling uncertainty only, not the\n  variability of re-collecting calibration data or retraining the router.",
+      "sha256": "7e6f5cd5d395afb7d4b2815d0c4e5b941d0e8a4cc5e4a48ec22062057e401146"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 111,
+      "last_line": 118,
+      "classification": "amendment",
+      "assessment": "Expands audit from 50 to 80 keys and defines flags/sensitivity. The bound proposed here is superseded at 140; audit becomes model-assisted at 182; Appendix E.",
+      "excerpt": "### D. Human audit (protocol v2; audit/AUDIT_PROTOCOL.md)\n- Sample extended with 30 keys from the confirmatory **test** part (seed 20261106), fixed now: 400 pairs from 80 keys; 150 double-rated.\n- Defect definitions fixed now: basic = Q1 or Q2 \"no\"; strict = any \"no\"/\"unsure\" in Q1–Q3; \"unsure\" is never counted as valid; Q3 analysed separately.\n- Sensitivity: (a) exclusion of flagged pairs (pilot); (b) for the confirmatory test, exclusion within the audited 30 keys **plus a conservative\n  bound**: removing a fraction f of pairs cannot move any proportion-type endpoint by more than f, so we report Δ ± f_upper (upper 95% CI of the\n  dialect's defect rate, clustered by key) as a worst-case that allows defects to concentrate where models fail. Random deletion at the defect rate is **not** used.\n- Ordering: the audit may be completed after the computational results are in (sample and policy are fixed; raters never see model outputs),\n  but no conclusion is stated and no manuscript is written before it is complete.",
+      "sha256": "0fd3603f65af4be72ff41779e0b878f6f06545cce1edf5b384ddff1228493c28"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 120,
+      "last_line": 124,
+      "classification": "correction",
+      "assessment": "Narrows the beta/order-statistic interpretation and repeated-subsample claims; Methods 3.6 and Appendix F.",
+      "excerpt": "### E. Theory wording (binding)\n- The Beta(n+1−l, l) reference in S1 is an interpretive reference under exchangeability for a fresh point; realised test coverage adds\n  test-set noise, and repeated draws from one fixed calibration pool are not independent replications. Agreement with it is not a proof of correctness.\n- Group-conditional validity: with a fixed router, calibration per predicted group can give a guarantee for the *predicted* groups; this\n  is not a guarantee per *true* dialect. Pooled calibration mixes the 7 dependent variants of a key; its coverage is reported as empirical.",
+      "sha256": "61b82fa3e6d05b0752a4036c2607b844cbbb3e443ea557146498f29e567ea4c7"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 130,
+      "last_line": 138,
+      "classification": "correction",
+      "assessment": "Discloses earlier overwritten versions and preserved chat copies; hashes do not prove time; Appendix A.",
+      "excerpt": "### A. Version history of this file (kept; the earlier versions are the dated copies sent in the project chat and are not rewritten)\n| version | time (local) | content | where the copy lives |\n|---|---|---|---|\n| v1 | 2026-11-04 ~21:30 | §1–8 without the analysis-code hash; sent to the PI in chat | chat attachment (first ANALYSIS_PLAN.md); Mac copy overwritten |\n| v1b | 2026-11-04 ~21:35 | + sha256 of confirm_analyze v1 | Mac copy overwritten |\n| v2 | 2026-11-04 ~23:30 | + Addendum 1 (freeze log, decision rule, interpretation limits, S4, audit v2, sensitivity, theory wording); sent to the PI in chat | chat attachment (second ANALYSIS_PLAN.md) |\n| v3 | 2026-11-05 08:06 | + execution note under \"Deviations\" (after the run) | — |\n| v4 | 2026-11-05 ~11:30 | + this Addendum 2 | ANALYSIS_PLAN.md (this file); from now on every version is also saved as ANALYSIS_PLAN_v<n>_<timestamp>.md |\nA hash proves file identity, not freeze time or non-inspection; the sequence above and the chat copies are the record.",
+      "sha256": "cf75dcdc955cf4a4f75b85e219274760083ec70b0e4a705270f73c5cb8fc5522"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 140,
+      "last_line": 155,
+      "classification": "correction",
+      "assessment": "Replaces an invalid universal f bound with scoped mean/rate bounds and scenario reanalysis; Appendix E retains limitations.",
+      "excerpt": "### B. Correction of the sensitivity plan (replaces Addendum 1 §D \"conservative bound\"; nothing has been computed with either rule yet)\n- The bound \"removing a fraction f of pairs cannot move an endpoint by more than f\" is valid only for endpoints that are plain proportions\n  over a fixed item set under a FIXED rule — i.e. P2 coverage under the MSA threshold, S4 answered fraction (exact bound f/(1−f)·max(p,1−p)\n  for a proportion p), and P3 answer-change rate. It is NOT valid for P1 (largest coverage under a risk constraint is non-linear: a few\n  items can move the cut-off a lot), nor for set-size ratios, nor for S4 realised risk (a proportion over the answered subset, whose\n  removal fraction can exceed f). For those endpoints no bound is claimed.\n- What will be done, for all endpoints, once audit data exist:\n  (i) exclusion of pairs flagged defective (basic definition; then strict), on the pilot keys and on the 30 audited test keys;\n  (ii) a \"no-defect\" counterfactual on the audited keys only: each flagged dialect pair is replaced by the MSA row of the same key\n  (i.e. the dialect version is assumed to have behaved exactly like MSA — the most favourable scenario for the hypothesis that\n  translation defects explain the gap), and P1/P2/P3/S4 are recomputed on those keys; reported descriptively next to the original;\n  (iii) for the plain-proportion endpoints only, the f/(1−f) bound using the upper 95% limit of the dialect's defect rate (clustered by key);\n  (iv) Q3 (added hint / new ambiguity) analysed separately: exclusion of Q3-flagged pairs reported as a further sensitivity row;\n  (v) \"unsure\" is never counted as valid.\n- Defect rates are reported per dialect with key-clustered CIs; 400 pairs from 80 keys are 80 clusters, not 400 observations. The audit\n  estimates the defect rate of the resource for our items; it does not certify the whole resource.",
+      "sha256": "50c5688263aca65fef3f1c903db01224444cc3f8db3ec4ab725962539047f80c"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 157,
+      "last_line": 164,
+      "classification": "correction",
+      "assessment": "P1 sample difference versus bootstrap mean, P2 nominal target, correlated repeated samples, and post-hoc risk contrasts; Methods 3.5 and Appendix C.",
+      "excerpt": "### C. Reporting rules adopted after review #6 (presentation only; no analysis changed)\n- P1 Δ is reported as the plug-in difference with the percentile bootstrap CI (an earlier table showed the bootstrap mean; max discrepancy 1.4 pp).\n- P2 is \"one target coverage for all varieties\"; achieved MSA and dialect coverages are shown beside every size ratio.\n- S4: realised-risk differences are reported with paired CIs; the \"double penalty\" statement is restricted to the cells whose CI excludes zero.\n- S2: recovery fractions are reported per model for both pooled and router (no general ordering claimed).\n- Wording: \"recurs across the four models studied\", never \"model-independent\"; \"most, not all, of the coverage gap\"; predicted-group\n  guarantees stated conditionally (fixed router + within-group exchangeability; pooled dependent variants → empirical).\n- The ALLaM-MAG 0.657 observation and its calibration-resampling / swap check are labelled exploratory.",
+      "sha256": "88ebef09080781ad8bc14a9cd3a343cfe469d2c8d30586af158006c0855890a0"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 167,
+      "last_line": 176,
+      "classification": "correction",
+      "assessment": "Records received ratings and corrects their identity to LLM-produced rather than human; Methods 3.7, Section 4.2 and Appendix E.",
+      "excerpt": "---\n## Addendum 3 (dated 2026-11-07; execution note for the human-audit analyses — no rule changed)\n- Audit files received 2026-11-07 (adjudication workbook with rater 1: 400 pairs, rater 2: 150, third-rater decisions on 150).\n- Analyses run exactly as Addendum 2 §B: (i) exclusion of flagged pairs on the 80 audited keys; (ii) MSA-replacement counterfactual on the\n  audited keys (basic and strict flags); (iii) f/(1−f) bound — reported as uninformative at f_upper ≈ 0.44–0.57. Plus the descriptive\n  flagged-vs-unflagged comparison of model degradation (§3 of results/audit/AUDIT_RESULTS.md), which was implied by §B(i) but is listed here\n  explicitly as a presentation choice made after seeing the audit data.\n- Outcome: basic defect rate 0.37 [0.31, 0.44] (Q2-invalid 0.08; Q3 0.34); κ Q1 0.86, Q2 0.36, Q3 0.90; degradation on unflagged pairs ≈\n  on all pairs (Δacc −4.5 vs −6.2 pp; answer change 26.9 vs 27.7%). Per §6: proceed to a limited-claims draft with the resource finding stated prominently.\n- Rater identity (confirmed by the PI 2026-11-07): GPT-6 Astra Extra High, not human raters. The audit is therefore a model-assisted screen (Addendum 4).",
+      "sha256": "9fd913001743dbbe7cf743bbba13cc1e2443d42a05ad4a357f3f4dae046748ba"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 179,
+      "last_line": 180,
+      "classification": "amendment",
+      "assessment": "Replaces proposed human validation with automatic layers; conflicting clock time retained and corrected at 433; Section 4.2 and Appendix A.",
+      "excerpt": "---\n## Addendum 4 (dated 2026-11-07, ~23:50 local; written BEFORE any of the analyses below were run) — automatic validity layers replacing the human audit",
+      "sha256": "756e3b5df47956d886b36473fce2c7060feaac826d83e195962168e874b884bb"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 182,
+      "last_line": 183,
+      "classification": "correction",
+      "assessment": "Renames returned audit as model-assisted screen and agreement as within-model consistency; Section 4.2 / Appendix E.",
+      "excerpt": "Context: no human raters are available. The returned \"audit\" (Addendum 3) was produced by a language model and is henceforth called the\n**model-assisted screen** (produced with GPT-6 Astra Extra High, per the PI; two sessions acted as 'rater 1' and 'rater 2' and a third as adjudicator — so the reported κ is within-model consistency, not inter-annotator agreement). The content-equivalence question is addressed by the following automatic layers.",
+      "sha256": "0d33266d4dc3a625a888b3597345d71907431b40c66cc74457d3e82a368388fa"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 211,
+      "last_line": 213,
+      "classification": "correction",
+      "assessment": "Requires explicit lack of human calibration of automated judgments and remaining validity limits; Section 4.2 / 5.3.",
+      "excerpt": "### What remains open without humans (to be written in the limitations)\nThe equivalence judgements are automatic (an embedding model and language-model judges, ours and IFM's); none has been calibrated\nagainst human dialect speakers in this study. The resource's own human translation/review process is the only human validity evidence.",
+      "sha256": "078f260749d3dec7087da737eb224cc641346b04045ecaa40f243d84d7b127a0"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 218,
+      "last_line": 227,
+      "classification": "correction",
+      "assessment": "Execution reports embedding similarity confounded with dialect distance; limits diagnostic interpretation; Section 4.2.",
+      "excerpt": "---\n## Addendum 5 (dated 2026-11-07, 05:45 local; execution note for Addendum 4 — no rule changed)\n- L1 run 03:20 (before L2/L4 outputs existed), L2 run 03:38 (fidelity.csv complete; AraDiCE ALLaM in progress, not read), L4 run 05:35\n  (all four aradice_scores files complete, 6,000 rows each). validity_analyze.py unchanged (2ec539c6…).\n- Outcome: L1 ≤ 1.1 pp change everywhere; L2 top-tercile retention ≥ 2/3 for MAG/SYR/EGY in 3/4 models, < 2/3 for KSA/UAE; L4 replicates\n  (all CIs exclude 0; EGY ΔP1 −11…−17, LEV −6…−14). Reading in results/validity/VALIDITY_SUMMARY.md.\n- Post-hoc note recorded for transparency: the L2 rule treated embedding similarity as \"fidelity\"; it also measures dialectal distance.\n  This confound was not anticipated in Addendum 4. The rule is applied as written (conservative against the dialect hypothesis) and the\n  confound is stated in the paper; no alternative rule is introduced after the fact.\n- Decision (§6 + Addendum 1 §B): proceed to a limited-claims draft (Findings via ARR). Claims restricted to what survives all layers.",
+      "sha256": "71abdd67c613887d19ed7a6a2a095135b22aca23bbde8c5ba7101012b527bef1"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 230,
+      "last_line": 241,
+      "classification": "correction",
+      "assessment": "Revises automatic-validity claims, interval/reporting language, P1/P3 scope and AraDiCE machine-translation plus human-post-editing provenance; Sections 3.1, 4.2, 4.4, 5.3.",
+      "excerpt": "---\n## Addendum 6 (dated 2026-11-07, after external review #7; wording rules only, no analysis changed)\n- Claims use \"persisted across two resources and after the specified automatic sensitivity analyses, with undetected meaning differences\n  possibly contributing\" — never \"translation does not explain it\", never \"model-independent\", never \"content-controlled\", never \"human audit\".\n- Non-significant differences are \"not detectably different on this sample\"; 80-key results always carry their CIs (MAG ΔP1 after exclusion:\n  +12/−8/−17/−25 pp, CIs ≈ ±40 pp). The similarity-tercile rule is descriptive, not causal (similarity may track dialectal distance and difficulty).\n- AraDiCE is machine translation with human post-editing (Mousi et al. 2025), not human translation; it replicates EGY/LEV only (no MAG).\n- \"Equal reliability\": P1 descriptive; S4 operational; P2 equal target coverage; all over option-letter scores, not free-form abstention.\n- Positioning: measuring reliability transfer across dialectal phrasings and what per-dialect calibration repairs at what cost; cite WACL 2025\n  (dialect-ID calibration) and Jones et al. 2020 (selective prediction and group disparity). α=0.1 null stays visible in the main text.\n- Paper structure (doc §20): confirmatory results + S4 + AraDiCE + calibration trade-off in the body; internal router and representation\n  interventions in appendices; the pilot described as development only.",
+      "sha256": "1a79fa8701537c4d2ccd47a9885529d63c6d0880828ab178f3f76bc8518bd74b"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 247,
+      "last_line": 249,
+      "classification": "correction",
+      "assessment": "Explicitly prevents post-results freeze being treated as unseen-data confirmation; Methods 3.5 and Appendix G.",
+      "excerpt": "Status: **exploratory** (the data have been analysed under Addenda 1–5; freezing this addendum fixes the analysis before its numbers are\nseen but does not restore an unseen-data status). Motivated by external review #8 (2026-11-07). The paper labels every result of this\naddendum \"exploratory; specified after the confirmatory results were seen and before computation\".",
+      "sha256": "27d4901ba46b77829e32e4ac48c0108a31c130496eb89987566d0fda98c74c17"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 251,
+      "last_line": 255,
+      "classification": "correction",
+      "assessment": "Restricts decomposition to non-additive descriptive views rather than causal partition; Section 4.3.",
+      "excerpt": "### 7.1 Purpose and interpretive limit\nThree descriptive views of the dialect reliability cost: (a) lower accuracy; (b) failure of threshold transfer (an MSA-chosen threshold\napplied to a dialect); (c) weaker ranking of correct above incorrect answers by the confidence score. They are **diagnostic views, not\nadditive causal components**: no fraction of the gap will be attributed to a source, and failure of threshold transfer is not by itself\nevidence of probability miscalibration (difficulty and confidence distributions may shift together).",
+      "sha256": "8890e086b3580dd625d9b953f10b17d68be1978ce72a9a069e863ecf1131adfd"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 295,
+      "last_line": 311,
+      "classification": "amendment",
+      "assessment": "Adds rotation/generation design and clarifies that G2 changes both prompt and extraction; Section 4.4 / Appendix D.",
+      "excerpt": "### 8.2 Design (fixed)\n- **Subset:** 500 keys drawn uniformly without replacement from the 1,420 confirmatory test keys with numpy default_rng(20261107);\n  stored in data/robust_keys.json (sha256 logged in PILOT_NOTES). Power: paired Δacc SE ≈ 2–3 pp, so small UAE/KSA gaps may not be\n  resolvable; the subset is for stability of the MAG/SYR/EGY pattern and for the order-sensitivity rates.\n- **Orderings:** k = 0, 1, 2, 3 cyclic shifts — the option at original index i is displayed at position (i + k) mod 4 with the gold index\n  shifted accordingly; the three MSA (or ENG) shots keep their original order; prompt template, truncation and letter-logit scoring exactly as\n  scripts/s9_score_confirm.py. k = 0 is re-scored in the same run (it also yields a re-run reproducibility rate against confirm_scores_*.csv).\n- **Varieties/models:** all seven varieties, four models; 500 × 7 × 4 = 14,000 rows per model (scripts/s12_robustness.py; resumable).\n- **G1 (all four models):** from the identical k = 0 prompt, greedy decoding of ≤ 8 new tokens; extraction: regex `^\\s*\\(?([A-D])(?=[\\s.):،]|$)`\n  on the generated text → letter, else \"unextractable\". Reported per variety: extractable rate, agreement with the letter-logit prediction,\n  accuracy of the generated letter; paired Δ vs MSA. (Expected to be close to the logit decision for base models — reported as such.)\n- **G2 (ALLaM-7B-Instruct-preview only — the only instruction-tuned checkpoint; Fanar-1-9B and gemma-2-9b have no chat template, and Qwen3-8B-Base's tokenizer ships one but the checkpoint is not chat-tuned):** the same k = 0 prompt text as the single user\n  turn through the tokenizer's chat template, greedy ≤ 32 new tokens. Extraction rules in order: (1) the G1 regex at the start of the\n  response; (2) `الإجابة(?: الصحيحة)?(?: هي)?\\s*[:：]?\\s*\\(?([A-D])\\b` or `[Aa]nswer(?: is)?\\s*[:：]?\\s*\\(?([A-D])\\b`; (3) exactly one of the four\n  option texts (whitespace-normalised) occurs in the response; (4) else \"unextractable\". The first-step letter log-probabilities under the\n  chat template are recorded as well (letter-logit under the chat condition). G2 differs from the measurement in two respects at once\n  (template and decoding): it is a usage-validity check, not a decoding isolation.",
+      "sha256": "7bc60c831373ffe774ef45c743a84c973d3719c3eab1dbecf1cdb487a15adf5e"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 332,
+      "last_line": 335,
+      "classification": "correction",
+      "assessment": "Records pre-launch correction of G2 wording; no pure decoding isolation; Section 4.4.",
+      "excerpt": "Freeze line (Addendum 8): data/robust_keys.json sha256 = 0b9697c028cfd87280b0bb2280287ce0b8b03df40f5382017d762a188f23929d (500 keys, seed 20261107);\nscripts/s12_robustness.py sha256 = 5306e881969ee1c5eab067af3dd438fac3adf3504d61e38d595a4dfd77d8df9b (k=0 prompts verified byte-identical to\ns9_score_confirm.py for all 3,500 rows before launch); scripts/run_robust.sh; job launched 2026-11-07 ~07:25 local. G2 wording above corrected\nbefore launch (Qwen3-8B-Base tokenizer template noted). robust_analyze.py to be frozen before any output is opened.",
+      "sha256": "3a16e79913a119a782a423127e3a873e83dbf355c559346052e84a718e54a7b6"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 341,
+      "last_line": 342,
+      "classification": "correction",
+      "assessment": "Explicit exploratory status and requirement to retain original intervals beside new intervals; Methods 3.5.",
+      "excerpt": "Status: sensitivity and verification analyses on already-analysed data; **exploratory/sensitivity, specified before computation**. Nothing here\nreplaces a pre-registered estimate: each new interval is reported NEXT TO the original fixed-calibration interval, whatever its width.",
+      "sha256": "16113b1f72d75038ade84d2d215cf91d38d383209961e20ebb76419d9cf14b57"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 370,
+      "last_line": 373,
+      "classification": "amendment",
+      "assessment": "Explicitly labels distance-to-target summary as already computed post hoc; observed range is not a guarantee; Section 4.3.",
+      "excerpt": "### 9.4 D4 distance-to-target table (post-hoc descriptive, computed 2026-11-07 ~17:30 before this addendum from the existing D4 output)\nPer cell at r* = 0.20: |realised risk − 0.20| under τ_MSA vs under τ_v, whether the cell moved closer, and the answered fractions under both.\nAlready observed: 11/20 cells closer; cells with risk > 0.24 under τ_MSA: 4 → 0; mean distance 0.029 → 0.017. Reported with coverage, labelled\npost hoc; the ±0.04 range is an observed range, not a pre-specified tolerance or a guarantee.",
+      "sha256": "c3824c38e07b48d88a0e8c9b441588b11225b57dc65c293671b1087abbb45b29"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 375,
+      "last_line": 381,
+      "classification": "amendment",
+      "assessment": "Defines separate computational check and distinguishes it from a human audit; Appendix C.",
+      "excerpt": "### 9.5 Independent computational check (not a human audit)\nA written definition of P1, S4 and P2 (docs/METRIC_DEFINITIONS.md) is handed to a separate implementation (a fresh agent that is not shown\nscripts/confirm_analyze.py or results/confirm/). It recomputes, per model: the S4 τ at r* ∈ {0.15, 0.20, 0.25, 0.30}, the conformal q̂ at\nα ∈ {0.20, 0.30}, P1's MSA-matched risk and per-variety answerable fractions, S4 answered fractions and realised risks, P2 coverage and set sizes,\nand the per-key answered/covered indicators. Comparison at the level of thresholds, denominators and per-variety values (tolerance 1e-9 on\nthresholds, 1e-6 on fractions); any discrepancy is reported and resolved against the written definition. Named in the paper as \"a computational\ncheck by an independent implementation\", not as an audit.",
+      "sha256": "21213699567834934c0b8bd852f4c5cf7898922df552c478dbd26301a861bd09"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 391,
+      "last_line": 411,
+      "classification": "correction",
+      "assessment": "Withdraws guarantee-restoration, equal-achieved-risk and AUROC upper-bound/no-threshold claims; narrows rotations, calibration explanation and independence wording; Sections 3.6, 4.3–4.4, 5–6.",
+      "excerpt": "### 9.7 Wording rules adopted from reviews #9 and #10 (binding; extend Addendum 6)\n- Never \"repairs/restores the guarantee\"; distinguish an empirically targeted threshold, a statistical guarantee with a stated procedure, and\n  the marginal conformal coverage guarantee under its assumptions. Per-dialect adaptation \"reduces some failures of reliability transfer;\n  where the transferred threshold was already near target it mostly trades answers for small changes in risk; a gap in answered fraction or\n  set size remains at the targets studied\". The \"±0.04\" figure is an observed range, not a tolerance or a guarantee.\n- D4 compares policies at the SAME NOMINAL TARGET, never \"at equal risk\" (the descriptive risk matching is P1); realised risk is shown next to\n  the answered fraction.\n- No \"no threshold restores parity\" from AUROC; \"re-selecting the threshold with the policy tested did not remove the efficiency gap at the\n  operating point studied\". No \"upper bound\" on discrimination loss; \"the interpretation of the AUROC difference remains affected by pair and\n  label validity\".\n- Order robustness: \"the gaps persist under the four cyclic rotations\" (not \"do not depend on option order\"; no claim about all permutations\n  or the absence of interaction). P3 vs rotation: \"answer change alone does not identify dialect-specific instability, because one option\n  rotation produces comparable or larger change\" (a comparison perturbation, not a subtractable noise floor); order-sensitivity rise in\n  dialects is a secondary correlational result.\n- Calibration-sample variability: \"a possible explanation\", never \"shown to be\".\n- Every count is attributed to one named metric; no blanket \"19–20 of 20\".\n- AraDiCE replicates EGY/LEV only; dialect names instead of \"near/distant\"; \"graded by embedding similarity to MSA\" is a secondary result.\n- \"A computational check by an independent implementation\", never \"audit\"; reviews by language-model sessions are not independent referees.\n- Central narrative: applying an MSA-calibrated answer policy to dialectal versions changes coverage and risk; threshold adaptation brings the\n  empirical risk toward the target where transfer failed badly, at a cost in coverage; confidence indicators and robustness tests show the\n  limits of that adaptation.",
+      "sha256": "fa22cc13303b5c6d289052c757aef300bfd04eba209a257691f60fe2906ec4ba"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 417,
+      "last_line": 423,
+      "classification": "amendment",
+      "assessment": "Separates higher-than-MSA risk from target exceedance; comparisons remain exploratory; Section 4.3 and Table A8.",
+      "excerpt": "### 10.1 Risk differences and target exceedance with uncertainty (supplements §9.1)\nFor S4 at r* = 0.20, per model × dialect: (a) the paired realised-risk difference vs MSA, Δrisk = risk_v(τ) − risk_MSA(τ), with (i) the\nfixed-calibration test bootstrap (B = 2000, default_rng(0); already in CONFIRM_SUMMARY, re-derived here) and (ii) the §9.1 double resampling\n(B = 1000, default_rng(1)); (b) exceedance of the target: the realised risk of the dialect under τ_MSA against 0.20, with the same two\nintervals. Reading rules: \"higher risk than MSA\" only where the Δrisk interval excludes 0; \"exceeds the target\" only where the lower bound\nof the realised-risk interval is above 0.20; point estimates above 0.20 are reported as such, separately. The two questions are kept apart\nin every statement (abstract, introduction, conclusion).",
+      "sha256": "25608ad3f5954ce878c9d5b2665662861bd376ca70bb4d8a7dea1a331674d26f"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 433,
+      "last_line": 439,
+      "classification": "correction",
+      "assessment": "Corrects Addendum 4 clock and bootstrap-mean centres; current Methods 3.5 / Appendices A and C retain original history.",
+      "excerpt": "## Erratum (dated 2026-11-08, ~11:00 local; no rule or analysis changed)\n- The header of Addendum 4 reads \"dated 2026-11-07, ~23:50 local\". The project log (PILOT_NOTES_addendum_2026-11-05_07.md, \"Pivot to\n  automatic validity layers (2026-11-07, 03:00–03:30 local)\") and Addendum 5 (execution note, 05:45 the same morning) place its writing\n  at 03:00–03:30 on 7 November; \"~23:50\" is a clock error. The header is left as written; this note is the correction.\n- The released confirmatory result files store the mean of the bootstrap differences in the columns d_answerable, d_answered and d_cov.\n  From manuscript v0.5 the point estimates of these contrasts are the sample differences (e.g. answerable(v) − answerable(MSA)); the\n  percentile intervals are unchanged. Found in the external review of draft v0.4; see Appendix C of the manuscript and RELEASE_NOTES §12.",
+      "sha256": "10930c26914dcd157fe8dd5aabcde08157edd479cd778ca645e0d6486a85bac7"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 38,
+      "last_line": 42,
+      "classification": "correction",
+      "assessment": "Narrows conformal-break hypothesis to studied regime; early relative-overconfidence conclusion further revised at 49; Appendix F.",
+      "excerpt": "### Regime-dependence of conformal coverage (both models, cross-fitted bootstrap, Δ vs MSA)\n- α=.10 (sets ≈2.3–2.8/4): no coverage loss on any dialect (sets grow instead).\n- α=.30 (sets ≈1.4): Fanar MAG −9.6 [−13.8,−5.2], SYR −7.3, KSA −7.1, EGY −4.4, UAE −1.8 (ns); ALLaM −2 to −3 (ns), significant at α=.40 (−4 to −6).\n- Set sizes do NOT grow in the informative regime (1.37→1.38): coverage loss is silent. ENG gains +5 to +13 (\"English premium\").\n→ H1 holds only in the informative regime; H2 (overconfidence on dialects) does not hold. Dialect ordering: UAE ≈ MSA < EGY ≈ KSA ≈ SYR < MAG.",
+      "sha256": "21eb459a8cf48593bda88abf85c44504ed5d93ecc801194cf3dcb3b935b2203b"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 49,
+      "last_line": 53,
+      "classification": "correction",
+      "assessment": "Changes overconfidence interpretation to model-specific, not Arabic-centric versus multilingual; current checkpoint comparison remains bounded, Sections 3.2 / 5.3.",
+      "excerpt": "### gemma-2-9b (base; Fanar's parent) — preliminary on 436/500 keys (run killed at the longest prompts; resume queued)\n- Accuracy: MSA .557; UAE .541; EGY .514; KSA .495; SYR .491; MAG .463 (−9.4); ENG .697 (+14.0).\n- Fanar on the SAME 436 keys: MSA .576 (+1.9 vs Gemma); gaps MAG −9.9, EGY −5.1, SYR −4.6, KSA −3.9, UAE −0.3.\n→ Arabic continued pretraining (Gemma-2 → Fanar, 1T tokens) raises MSA ~2pp but does NOT narrow the relative dialect gap (MAG identical). Mirrors the \"inherited circuit\" finding in the code-switching paper.\n- Δ(conf−acc) small for both Gemma and Fanar (≤ +.03): the relative overconfidence seen in Qwen3 is model-specific, not an Arabic-centric vs multilingual distinction. (Correct earlier wording accordingly.)",
+      "sha256": "bdea69061fd8e99eb074eae99cde21c40591e2b1a3e82e0fd36415a9f4a9e581"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 55,
+      "last_line": 60,
+      "classification": "amendment",
+      "assessment": "Rejects knows-but-fails interpretation and refocuses development intervention; logit-lens implementation later corrected at 82; Appendix F.",
+      "excerpt": "### ALLaM internals — logit lens at the answer position (n=3500 rows)\n- The answer crystallises late: lens accuracy ≈ .25–.30 through L24, jumps to ≈ .55 at L28 (of 32).\n- The MSA−dialect gap in p(correct) is ≈ 0 at every layer ≤ L26 and opens at L27 (MAG +.049 → +.066 at L31; SYR/KSA ≈ +.04–.05; EGY +.03; UAE ≈ 0). The English premium opens at the same layer (−.08).\n- Flip items (MSA✓→D✗) never form the correct decision in the dialect run (p_correct ≈ .2–.3 at L29–31 vs .72–.86 in the MSA run): no late override → the \"knowledge present but not surfaced\" picture (medical-domain paper) is NOT what we see at the last token.\n- \"Transient correctness\" is uninformative here (baseline ≈ 60% even for MSA-wrong items).\n→ Mending sweep refocused on L16,24,26–30 (decision-forming layers), conditions mend vs random, last position.",
+      "sha256": "560c03b37e757b24dc8c5995240d944290b255ee109df3c94e2d3e286184e3ad"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 74,
+      "last_line": 76,
+      "classification": "correction",
+      "assessment": "Closes mean-direction intervention as unsupported and retains negative evidence; Appendix F.",
+      "excerpt": "### Mending pass 2 (ALLaM, MAG, L27–28, scales 4/8, last position): NULL / harmful\n- mend s=8 @L27: Δacc −3.2pp; reverse s=8 @L27: Δacc +3.2pp with lower agreement-with-MSA and lower p_true → pure perturbation noise, no directional effect. flip-recovered ≤ .23 matched by reverse/random.\n→ A single mean-difference direction (MSA−dialect) at the answer position does not carry the dialect gap. Consistent with: dialect identity is decodable (92–99%) in directions ~orthogonal to the decision. Closed as a method; keep as a negative control in the paper.",
+      "sha256": "4af5ce67af169ec77effb9062e1614f4ec91e596f87434d1a0de06d3fac0602e"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 78,
+      "last_line": 80,
+      "classification": "amendment",
+      "assessment": "Development decision revises candidate claims; not a confirmatory decision rule or current causal conclusion.",
+      "excerpt": "## Decision (2026-11-04, end of pilot day)\nGO: \"Dialect shift as a reliability shift\" — paired behavioral + uncertainty-regime + churn + self-routed variety-aware conformal calibration (+ mechanistic section: where the gap opens, decodability, probe transfer, mending null).\nNO-GO: (i) naïve \"conformal breaks under dialect shift at α=.1\"; (ii) text-level/representation-level normalization as the fix; (iii) \"knows-but-fails\" framing.",
+      "sha256": "c71e36071c639022b485bfb553b63c768605c5248e36e18d09270a3731ef2fd0"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 82,
+      "last_line": 87,
+      "classification": "correction",
+      "assessment": "Fixes double RMSNorm, churn definition, self-router calibration leakage/mismatch and Brier calculation; development only; Appendix F.",
+      "excerpt": "## Corrective cycle after external review (2026-11-04, evening) — Stage A / Stage B\nBugs confirmed from the review and fixed before any re-measurement:\n- s6 logit lens re-applied the final RMSNorm to the last hidden state (280/3500 letter disagreements vs original scores, mean |Δp_true| .037). Fixed in s6_internals.py; ALL calibration/selective analyses below use ORIGINAL scores (s3) only. Lens numbers in the earlier sections are indicative only.\n- \"Churn\" conflated correctness change with answer change. Now reported separately (A4).\n- selfroute.py calibrated thresholds on TRUE labels and routed by PREDICTED labels → optimistic. Replaced by stageB_router.py (grouped 3-way split; thresholds on predicted groups; equal-budget baselines).\n- Brier was partial → multiclass Brier (A5).",
+      "sha256": "379f7c758f848ee15416b257d7abecd2837f55574b7b01a53979581bd7a9f35d"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 99,
+      "last_line": 102,
+      "classification": "correction",
+      "assessment": "Equal-budget development comparison finds no internal-router advantage; Appendix F.",
+      "excerpt": "### Stage B (scripts/stageB_router.py; ALLaM L31; 10 grouped 3-way splits 150/175/175; α=.2/.3)\n- Router accuracy (7-way, R=150 keys×7): internal (hidden L31, LR) .59 < text char-n-gram .63. Confusions MSA↔UAE/KSA, SYR↔EGY/KSA.\n- Coverage at α=.30, MAG: MSA-only .646, pooled .651, oracle Mondrian .667, text router .649, internal router .673, plausible-set .674; split SD ≈ .04 → all within noise; set sizes 1.58–1.69.\n→ On ALLaM the internal router adds nothing demonstrable over a text router or 50-item Mondrian calibration. Fanar/Qwen3 (gaps 10–13pp) are the informative test; internals being recomputed (ADA_LENS=0, BS=2) then stageB runs automatically (run_stageAB.sh).",
+      "sha256": "3b2e03220317d586abe224dad0b53103014e6d367d532ac06c1ec4ae9e403747"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 104,
+      "last_line": 105,
+      "classification": "correction",
+      "assessment": "Drops internal self-routing, mending and knows-but-fails as contributions; later cheap-fix/instability readings also narrowed; Appendix F.",
+      "excerpt": "### Framing after correction\nKeep: \"cost of maintaining equal reliability under dialect shift\" (A1/A2) + instability (A4) + cheap fix (A3). Drop as a claimed contribution: internal self-routing (unless Fanar/Qwen3 show a clear, equal-budget gain), mending, \"knows dialect is harder\". Next gate (not started): blind human audit of 50 items × 5 dialects (meaning/answer/clarity/dialect), pre-allocated splits of the remaining 2,632 items for confirmation.",
+      "sha256": "ce1495601331f04c678c42f4ed130897f2c600d482ccfb7bc611a438997ff0ea"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 107,
+      "last_line": 112,
+      "classification": "correction",
+      "assessment": "Extends no-internal-router-advantage result across tested development checkpoints; limits claim to evaluated variants; Appendix F.",
+      "excerpt": "### Stage B — Fanar (L40) and Qwen3 (L34), 10 grouped splits each; ALLaM extended to 30 splits (20:09 local)\n- MSA-threshold MAG coverage at α=.30: Fanar .604, Qwen3 .537 (target .70); ALLaM .671.\n- Oracle Mondrian: ΔMAG +.095 (Fanar), +.143 (Qwen3); Δworst-dialect +.063 / +.115 (±.02–.03). Pooled: ≈ +.04 only.\n- Text router (char n-gram, acc .63): ΔMAG +.098 / +.134 — ≈ oracle. Internal router (acc .57 / .52): +.105 / +.118. Plausible-set conservative: best worst-dialect coverage at +.02–.04 set size.\n- Set-size cost of restored coverage matches Stage A A2 (MAG 1.38→1.72 Fanar; 1.20→1.74 Qwen3).\n→ Per-variety calibration is necessary and works even with a ~60%-accurate predictor; the internal router is NOT better than a text router → not a contribution. Report as controlled negative. Title/claims updated accordingly (results/stageB/STAGE_B_REPORT.md).",
+      "sha256": "8c68d4a59cd169b049970763f617da12529d0e4eb968c81177805643d1386f34"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 114,
+      "last_line": 119,
+      "classification": "correction",
+      "assessment": "Narrows removes-gap/50-items-suffice/any-predictor claims, fixes grouped splits and distinguishes row budget; Methods 3.6 / Appendix F.",
+      "excerpt": "### After external review #4 (2026-11-04, ~21:00)\n- Accepted: \"removes the gap\" → \"substantially narrows where large; Qwen3 stays at 0.67–0.68 even with true labels; ALLaM nothing to recover\". \"50 items suffice\" → distributional statement (P(|cov−0.70|≤0.05) ≈ 0.52–0.54 at n=50; 0.72–0.78 at n=150–200; Beta(n+1−l,l) reference matches). \"any cheap predictor\" → \"the simple text classifier we tested\". Internal router: \"no consistent practical advantage justifying its cost\" (ALLaM: higher coverage but larger sets).\n- Fixed: A2 cross-fitting now splits KEYS first, bootstraps within fold (no key in both calibration and evaluation); cov@own-thr reported next to size (=0.700). Results unchanged within 0.01 (MAG size ratio 1.16/1.24/1.36/1.21; Δcov Fanar −9.3, Qwen3 −13.3). Stage A report v2 regenerated.\n- Noted as limitations: Stage B CIs = split variability on 500 keys; budget unit = keys; hierarchical dependence of the 7 variants → guarantees only for per-variety true-label calibration.\n- Pre-registered: ANALYSIS_PLAN.md (primary P1–P3, secondary S1–S3, decision rule, code freeze), data/confirmatory_splits.json (404/808/1,420; sha256 f0bfc16b…). Confirmatory scoring started 20:57 (scripts/run_confirm.sh; 4 models, ≈1 day).\n- Human audit package: audit/DAMM_translation_audit_50x5.xlsx (50 pilot keys × 5 dialects, seed 20261104, stratified by MMLU category, blind to model outputs; 20 keys double-rated) + AUDIT_PROTOCOL.md.",
+      "sha256": "5000b4b2501e3328c7e1cebaffe72099e38da9d17044df750b263d6a277b4a11"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 121,
+      "last_line": 124,
+      "classification": "correction",
+      "assessment": "Rebuilds rating templates, denominators and uncertainty counting; corrects freeze wording and adds S4; screen identity later corrected in plan; Methods 3.5 / Appendix E.",
+      "excerpt": "### After external review #5 (2026-11-04, ~23:30)\n- Audit package rebuilt (v2): separate rater files (rater2 sees no rater-1 data), summary denominators = rated rows only, \"unsure\" counted once per pair over Q1–Q4, adjudication by pair id (INDEX/MATCH) with per-check agreement + Cohen's κ; +30 confirmatory-TEST keys (seed 20261106) → 400 pairs / 80 keys; formulas verified against an independent Python computation on synthetic ratings. v1 workbook moved to audit/superseded_v1/.\n- ANALYSIS_PLAN Addendum 1: freeze log with timestamps/hashes (v1 d1b3396d…, v2 8ade05cd…), single non-binary decision rule, interpretation limits (P1 descriptive; new S4 operational threshold chosen on calibration; P2 = equal target coverage; CIs condition on fixed calibration/router), audit v2 definitions and conservative bound (Δ ± f_upper), theory wording (Beta as reference; predicted-group vs true-dialect guarantee).\n- Decision on ordering: human audit may be the last step (sample/policy fixed, raters blind by construction), but no conclusion/manuscript before it completes.",
+      "sha256": "8091e0de602baf5ca7593ab80e024e485ebc7b5f06ad510371bcbdb7f97db492"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 126,
+      "last_line": 137,
+      "classification": "correction",
+      "assessment": "Contains review-6 interpretation limits, plug-in P1 changes and sensitivity-bound repair alongside primary results; Methods 3.5 / Appendix C.",
+      "excerpt": "## Confirmatory test executed (2026-11-05 08:10 local) — pre-registered analysis, frozen code (8ade05cd…), test n=1,420\n- P1 answerable at MSA-matched risk (Δ vs MSA, pp): MAG −24/−20/−27/−18 (ALLaM/Fanar/Qwen3/Gemma); SYR −19/−17/−19/−19; KSA −11/−12/−6/−13; EGY −10/−14/−11/−15; UAE −8/−7/−7/−8. All 20 CIs exclude 0. Ordering as in pilot; ALLaM-MAG larger than pilot.\n- P2 α=.30: Δcov@MSA-thr MAG −8/−10/−13/−8; size ratio at own thr MAG ×1.17/1.25/1.32/1.21 (achieved cov .66–.69); SYR ×1.18–1.23; UAE ×1.08–1.12 (all CIs > 1). ALLaM-MAG own-thr coverage .657 (cal→test transfer imperfect; flag as exploratory).\n- P3 answer change 20–34% (MAG 29–34%), correctness change 14–24%; A_any .73–.78 vs A_strict .30–.34.\n- S4 operational (τ from calibration MSA, r*=.20): MSA realised risk .18–.21; MAG answered −11 to −21 pp AND realised risk .21–.28 in 3/4 models (double penalty).\n- S2: oracle Mondrian +5.1/+10.2/+11.6/+6.8 pp on MAG; text router (acc .638) +2.6/+7.0/+9.4/+6.0 at ≈ oracle set sizes; pooled < half; plausible-set highest but conservative everywhere (MSA cov .75–.79, +0.2–0.3 set size).\n- S1: P(|cov−.70|≤.05) at n=50: .46–.65; n=150: .63–.89; n=400: .73–1.00.\n- Status: pattern confirmed on held-out data; NO final conclusion until the human audit (400 pairs) is in. Outputs in results/confirm/ (CONFIRM_SUMMARY.md). Doc section 17 added (rev 26).\n### After external review #6 (2026-11-05 ~11:30)\n- Doc (rev 27): removed \"≈50 items suffice\" (sections 1, 12), \"content fixed literally\" → \"same question, human-translated; meaning preservation under audit\", \"any loss attributable to surface alone\" → conditional on translation validity, \"model-independent\" → \"recurs across the four models studied\"; P1 table now plug-in Δ (5 cells changed ≤1.4 pp, note added); P2 shows achieved coverages and labels the ALLaM-MAG 0.657 check as exploratory (cal-resampling range 0.63–0.70; swap 0.73 → sampling fluctuation); S4 restricted to cells with paired Δrisk CI > 0 (SYR all four; MAG ALLaM; marginal Qwen3); S2 recovery fractions per model (pooled 63/51/40/46%, router 51/69/81/88%); guarantee wording conditional; audit now 80 keys × 5.\n- ANALYSIS_PLAN Addendum 2 (post-results, pre-audit): version history; sensitivity plan corrected (f/(1−f) bound only for fixed-rule proportions; P1/size-ratio/realised-risk via exclusion + MSA-replacement counterfactual on audited keys; Q3 separate; unsure never valid); reporting rules.\n- Mac link down at the time of these edits; files staged locally and sent to the PI; to be committed to the Mac when the link returns.",
+      "sha256": "e9819cce8b63506f20ad65de48e81adc4a94a3243f17857a6ea4dcf95c0b8dec"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 146,
+      "last_line": 149,
+      "classification": "correction",
+      "assessment": "Limits embedding-fidelity interpretation and judges equivalence unresolved; Section 4.2 / 5.3.",
+      "excerpt": "## Automatic validity layers complete (2026-11-07 05:45)\n- L2: cost graded by e5 similarity; top-tercile retention ≥2/3 for MAG/SYR/EGY in 3/4 models; KSA/UAE largely confined to low-similarity items; similarity conflates fidelity and dialectal distance (flag rate by tercile 51/41/19%; Spearman −0.25).\n- L4 AraDiCE (1,400 test): Δacc −3.6…−7.0; answer change 19–26%; ΔP1 EGY −11…−17, LEV −6…−14; Δcov −3…−7; size ×1.02–1.28; all CIs exclude 0.\n- Decision: write-up (Findings), narrowed claim: distance-graded reliability cost, robust for MAG/SYR (mostly EGY), small/fidelity-sensitive for KSA/UAE; equivalence judgements automatic (stated limitation). Doc section 19 (rev 29).",
+      "sha256": "9dabeb2ee35e4cbe6ccd1876647a30a3e884bbaf258272bfcf8c4934de391e9d"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 151,
+      "last_line": 151,
+      "classification": "correction",
+      "assessment": "Corrects AraDiCE provenance to machine translation plus human post-editing and applies wording limits; Section 3.1.",
+      "excerpt": "### Review #7 applied (2026-11-07): wording rules (Addendum 6), doc reading guide + §18/§19 rewording + §20 paper structure (rev 30); AraDiCE = MT + human post-editing; limitations list fixed.",
+      "sha256": "02b45ff89e94047c084dac355c50a4e236e18c47bebaf323fed8947d85d74028"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 153,
+      "last_line": 172,
+      "classification": "correction",
+      "assessment": "Corrects numerical-immunity, equal-budget, additive-decomposition and position/generation interpretations; documents restored stale plan; Methods 3.5–3.6 and Sections 4.3–4.4.",
+      "excerpt": "## Review #8 (2026-11-07, two rounds): diagnostic + measurement-robustness package adopted\n- Reviewer's corrections accepted: numbers not \"immune\" (CIs conditional on a fixed calibration set; code not externally audited); confirmatory\n  MAG figure is 23–32% vs 50% (not \"a fifth vs a half\"); \"equal budget\" = equal calibration keys, not equal cost; similarity analysis does not\n  isolate dialect from translation; the three diagnostic views are NOT additive causal components; one cyclic shift ≠ position balance;\n  letter-only generation on base models is near-tautological; no result-conditional analyses (MSA-confidence selection deferred, not conditional).\n- **Addendum 7 (exploratory diagnostic) and Addendum 8 (measurement robustness) written and frozen ~06:45 local** (ANALYSIS_PLAN v9,\n  versions/ANALYSIS_PLAN_v9_2026-11-07_addenda7-8.md). Freeze hashes: diag_analyze.py 9337bf5b… (v1, kept as diag_analyze_v1_frozen.py);\n  robust_keys.json 0b9697c0… (500 test keys, seed 20261107); s12_robustness.py 5306e881… (k=0 prompts verified byte-identical to\n  s9_score_confirm.py for all 3,500 rows with a stubbed-torch dry run before launch); **robust_analyze.py 61fdd211a88e9063722ce575c708d504645844bfebb72746fc17ff3a2848b829,\n  frozen 06:48 local, smoke-tested on synthetic files only; no robust_scores_*/robust_gen_* file opened.**\n- Diagnostic run 07:05 local (23 s; results/diag/). Outcome (DIAG_SUMMARY.md): ΔAUROC vs MSA negative with CI excluding 0 for MAG and SYR in 4/4\n  models (−0.03…−0.07), EGY 2/4, KSA 2/4, UAE 0/4; AUGRC higher in 20/20 dialect cells. D4 (r*=.20): τ_v restores the risk target (realised\n  0.16–0.24 vs 0.17–0.31 under τ_MSA) and answers FEWER dialect questions (recoverable contrast negative in 17/20); residual gap at equal\n  target −0.04…−0.34, CI<0 in 19/20. Reading: \"variety-specific calibration repairs the guarantee, not the efficiency gap\". Figure v1.1 =\n  title/axis cosmetics only (diag_analyze.py 44acd4a2…), numbers unchanged.\n- Robustness job launched 06:45 local via RUN_JOB.command (job.sh → run_robust.sh → s12_robustness.py; caffeinate; resumable; logs/robust.log);\n  ALLaM ETA ≈30 min scoring + generation; whole chain ≈12–15 h. Terminal window closed after launch.\n- Incident: device_commit_files served a STALE copy for a previously used staged path (ANALYSIS_PLAN.md came back as the 20,603-byte\n  Addendum-4 version); detected by hash check and restored from the versioned copy within one minute. Rule from now on: fresh staged\n  paths per commit and a hash check after every commit.",
+      "sha256": "e08cb6fb2d21ac7c8d08d0de07828b321dba50848d4733995540ce898e2f8f03"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 174,
+      "last_line": 186,
+      "classification": "correction",
+      "assessment": "Interim robustness prompts withdrawal of standalone P3 instability claim; final whole-model results take precedence; Section 4.4.",
+      "excerpt": "## Robustness job — interim run on ALLaM only (2026-11-07 09:25 local; scheduled check-in)\n- Chain healthy: ALLaM ROBUST DONE 08:34 local (score 4,407 s; G1 1,067 s; G2 1,067 s); Qwen3 scoring ≈49% at 09:22. No exit-137 so far.\n- Frozen scripts/robust_analyze.py (61fdd211…, unchanged) run in the device VM on an isolated copy of ALLaM's files only\n  (robust_scores/robust_gen/confirm_scores) → results/robust_interim_ALLaM/ (ROBUST_REPORT.md + R1–R5 CSVs). Final run on all four\n  models will overwrite nothing here; it writes results/robust/.\n- ALLaM outcome: re-run reproducibility 99.1% identical predictions (mean |Δp_max| 0.009). R2: Δacc and ΔP1 order-robust for all five\n  dialects (same sign in 4/4 orderings; order-averaged CIs exclude 0; MAG ΔP1 −0.21 [−.29,−.15], SYR −0.19, EGY −0.13, KSA −0.10,\n  UAE −0.08). R3: S4 Δanswered order-averaged CIs exclude 0 for all five. R1: order-sensitivity rate MSA 0.43 vs dialects 0.46–0.52\n  (ΔOSR CI>0 for EGY/KSA/MAG/SYR; UAE not). **R4: P3 answer change vs MSA (0.23–0.32) is of the same size as the within-variety\n  change under one option rotation (0.24–0.31)** — for this model P3 cannot be read as content-driven instability; it is at the\n  level of position noise. Pending the other three models before any rewording of P3 in the doc/paper. R5: G1 agreement with\n  letter-logit 97–99.6%, unextractable ≤0.8%; G2 (chat template) agreement with raw-prompt logit 82–92%, generated answer = chat\n  first-token argmax 99–100%, unextractable ≤0.4%, generated accuracy under chat 0.53–0.66 with the same dialect ordering.",
+      "sha256": "82e1de217387368a8461912211056f5038e7dbba97d5b2b6f5ab59fd1075144e"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 188,
+      "last_line": 213,
+      "classification": "correction",
+      "assessment": "Withdraws guarantee/AUROC/calibration-cause claims; fixes MAG 3-of-4 to 2-of-4, retracts no-number-changed assertion; reports precision discrepancies and final P3 evidence; Sections 4.3–4.4 / Appendix C.",
+      "excerpt": "## Reviews #9 and #10 (2026-11-07 evening) and the final verification package (Addendum 9)\n- Review #9 corrections accepted: \"repairs the guarantee\" withdrawn; D4 is a same-nominal-target comparison; AUROC does not imply \"no threshold\n  restores parity\" and has no proven upper bound; order check = \"persists under four rotations\"; P3-vs-rotation is a comparison perturbation;\n  ALLaM-MAG 0.657 = possible calibration fluctuation, not shown; 98–99% re-run agreement needs a diagnostic; **numeric error in the expert brief\n  fixed: MAG double penalty is 2/4 (ALLaM, Qwen3 marginal), not 3/4** — the results files were always 2/4.\n- Review #10 accepted: per-cell distance-to-target before/after (computed from the existing D4 output ≈17:30: closer in 11/20; risk>0.24 cells\n  4→0; mean distance 0.029→0.017); calibration sensitivity design constraints; \"computational check by an independent implementation\" (not an\n  audit); our \"nine reviews changed no number\" statement withdrawn; LRE characterisation withdrawn (Findings first on audience/content fit only).\n- Addendum 9 frozen ~17:55 local (plan v10; sens_analyze.py 3973de30…). Run ~18:00 on the local mirror (confirmatory part): S4 Δanswered\n  calibration-robust 19/20 (unchanged), P2 Δcov 20/20, P2 size ratio 20/20 but intervals ≈3× wider (2.7–4.3), D4 residual gap 14/20 (was 19/20;\n  sensitive: Fanar EGY/UAE, Qwen3 KSA/UAE, Gemma EGY/UAE; widths ×2.2–4.5). results/sens/SENS_SUMMARY.md. §9.1b/9.2/9.3 pending the Mac link\n  (dropped ~17:50 local; gemma G1 state unknown until it returns). Independent implementation check (§9.5) launched 18:05 as a separate agent\n  from docs/METRIC_DEFINITIONS.md.\n- Docs: main doc rev 43 (§21 reworded, §22 added, reading guide), expert brief rev 23 (six corrections + §11).\n- Independent computational check (§9.5) complete 18:05 local: P1 identical; S4 (r*≤0.25) and P2 agree to one boundary item; per-key S4 indicator\n  1 mismatch / 39,760, coverage indicator 5 / 39,760; only Fanar r*=0.30 differs materially (τ 0.3757 vs 0.3790; ≤0.011 answered) because the\n  stored lA..lD are rounded to 4 decimals while p_max/p_true carry 5 — an input-precision effect, documented. results/indep_check/INDEP_COMPARISON.md.\n  Release note: store log-probs at full precision and state the tie rule.\n- Draft v0.1 of the manuscript written as a Claude Doc (English; all sections; §5 flagged pending until this check — now cleared; Gemma G1 and\n  §9.1b/9.2/9.3 still pending the Mac link).\n- 19:57 local (link back): §9.1b/9.2/9.3 run with the unchanged frozen sens_analyze.py. 9.1b: rotation-subset S4 calibration-robust 19/20\n  (ALLaM–UAE borderline, as before). 9.2: re-run disagreements 0.9–2.0% of cells, concentrated at near-ties (median top-2 margin ≤0.125 nats\n  vs 0.5–1.75 overall; 43–52% below 0.05 nats); gap estimates differ ≤0.03 — numerical non-determinism, no conclusion affected. 9.3: for the\n  five dialects D ≤ 0 everywhere (CI<0 in 15/20, includes 0 in 5/20, >0 in 0/20); vs MSA's own rotation change larger only for ALLaM MAG/SYR\n  (+0.05/+0.06); P3 remains withdrawn. Gemma G1 log last advanced 604/3500 at ≈17:16 local; gen file last written 17:59 local — consistent with\n  the Mac sleeping when the link dropped (17:48–19:55); job state checked after sync.",
+      "sha256": "3a425098009b65c1e32de6602ff2849a332a5e369ef3a1e94e5bbf1bd163ba5e"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 222,
+      "last_line": 236,
+      "classification": "correction",
+      "assessment": "Separates risk comparison from exceedance, removes policy-promise language and limits generation claim; aggregate/per-item qualification retained, Sections 4.3–4.4.",
+      "excerpt": "## Addendum 10 — review #11 supplements (2026-11-08 ~01:40 local)\n- External review #11 (on draft v0.1) accepted in full: seven wording/claim points plus two computations from stored outputs. Addendum 10\n  written and frozen BEFORE computation (scripts/supp_analyze.py sha256 9d737d20…); no new experiment; outputs in results/supp/.\n- 10.1 (S4, r*=0.20, τ_MSA): paired Δrisk vs MSA excludes 0 for SYR 4/4 fixed-cal / 3/4 double-resampled (Gemma drops, +0.042 [−0.000,+0.084]),\n  MAG 2/4 both ways (ALLaM, Qwen3), EGY 2/4 fixed / 1/4 double, KSA and UAE ≤1/4. Exceeding the 0.20 target: point estimates above 0.20 in\n  18/20 dialect cells (Qwen3–KSA by 0.0003), but the interval lower bound is above 0.20 only for ALLaM's five dialects (fixed-cal; 0.24–0.31)\n  and for ALLaM–MAG and ALLaM–SYR (double resampling). Rule: \"higher risk than MSA\" and \"exceeds the target\" are separate statements.\n- 10.2 (500-key subset, k=0): on the items accepted by τ_MSA, the G1 generated letter has the same selective risk as the letter-logit choice in\n  27/28 cells (paired difference 0.000); the exception is Fanar–ENG −0.003 [−0.008, +0.000]. All G1 disagreements lie below the threshold.\n  S4 statements therefore hold for the generated answers on this prompt; no new generation run needed.\n- Draft v0.2 (Claude Doc rev 34): \"higher than MSA\" vs \"exceeds target\" separated in abstract/intro/§5/conclusion; \"than the policy promises\"\n  removed; \"produced sets 17–32% larger at the same nominal target\"; \"no positive difference reached significance\"; bf16 wording softened;\n  P1 exception to \"nothing tuned on test\"; \"every alternative\"; log-sum-exp wording; 37% not a resource error estimate; central-message\n  sentence in the abstract; figures plan. Remaining before LaTeX: full references, figures, freeze log in the appendix, venue decision.\n- Main doc rev 49 (§22.5), expert brief rev 29 (§11.5). Nothing running on the Mac.",
+      "sha256": "657ca8e6a2e3bd5fb2416d6c11407a20c30d30e53a95310ec4b8d8ec27c1f14b"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 238,
+      "last_line": 287,
+      "classification": "correction",
+      "assessment": "Submission preparation contains multiple numeric, provenance, family-count, timing, D4-ceiling and reproducibility corrections; current results, Methods 3.1–3.5, Appendices A–D and References.",
+      "excerpt": "## Submission preparation — opened 2026-11-08 ~02:40 local (after external review #12 of the execution plan)\n- Venue decision by the researcher: Applied Sciences (MDPI). Execution plan written as a Claude Doc (YA9nPZeLHP5u5cmbh2CtsX) and reviewed\n  externally (review #12). Accepted: readiness criterion instead of confidence; claims ledger first and richer (comparison, denominator,\n  unit, interval type, analysis tier, allowed wording); Figure 1 = S4 only, P1 separate; three-tier pre-specification table (specified\n  before confirmatory results / addendum specified after main results and before its computation / exploratory; P3 = claim withdrawn,\n  negative result documented); clean-folder reproduction check of the release package; no \"withdrawn claims\" section in the main text;\n  0.20 is a ceiling, not a value to approach (D4 presentation re-framed by counting cells above the ceiling under tau_MSA vs tau_v — a\n  presentation change from existing columns, no new analysis); GenAI disclosure split (data checking vs code/writing); \"<=2%\" ->\n  \"observed 0.9–2.0% choice differences in the specified re-scoring\". Not adopted: the reviewer's title wording (principle accepted;\n  three alternatives offered to the researcher; option 1 used provisionally in v0.3).\n- Documentation mechanism stated as it happened: plan frozen locally with dated versions + this log; no public registry; sha256 proves\n  identity not date; the only server-side timestamps are the Claude Docs revision histories. Recommendation for future work: OSF.\n- Overnight work (no model runs; cloud workspace on a complete mirror; Mac not required): claims ledger -> references -> figures ->\n  IMRaD restructuring (v0.3) -> release package + reproduction check -> PDF -> final ledger re-check. Mirror completed at 02:35 local by\n  staging results/validity L2/L4, aradice_scores_*, stage A/B reports, audit files and early-stage scripts from the Mac.\n- 02:45 local — Claims ledger built (docs/CLAIMS_LEDGER.csv, 104 rows; scripts/build_ledger.py + scripts/check_ledger.py → docs/LEDGER_CHECK.md;\n  95 recomputed rows PASS, 9 report-sourced). The audit found these v0.2 inconsistencies, corrected in v0.3: ΔAUROC MAG/SYR range −0.03 to −0.06\n  (not −0.07); IFM filter: 935 = resource-wide flagged rows, 387 on test keys (v0.2 said \"dropping the 935 rows\"); residual-gap range −0.01 to\n  −0.34 (not −0.04); L1 largest endpoint change 1.45 pp (ALLaM–SYR ΔP1), not ≤1.1 pp — this also corrects VALIDITY_SUMMARY.md; P2 Δcov MAG\n  Fanar −10 (not −11); S2 pooled Gemma 0.65 (not 0.66); S4 Δanswered Qwen3–UAE −0.05 (not −0.06); G1 generated-vs-logit accuracy within 0.014\n  over all cells (0.012 held for Gemma only); Δrisk CIs now from the frozen Addendum 10 run (S101) instead of the post-hoc CONFIRM_SUMMARY\n  bootstrap (ALLaM–MAG [+3.1,+10.1], Qwen3–MAG [+0.3,+7.0]); R1/R2 sentences used model order ALLaM/Qwen3/Fanar/Gemma — standardised.\n  Ceiling framing for D4 (review #12): dialect cells with realised risk above 0.20 — 18/20 under τ_MSA, 7/20 under τ_v (point estimates).\n- P2 at α=0.10: one of 20 Δcov intervals excludes 0 (v0.2 said all include 0); largest |Δcov| 1.7 pp — corrected in v0.3.\n- 03:00 local — References verified one by one (paper/references.bib, 29 entries; docs/REFERENCES_CHECK.md). Two substantive corrections for the\n  manuscript: (i) DialectalArabicMMLU is Altakrori et al. (LREC 2026; arXiv 2510.27543), not \"Robinson et al. 2025\", and it extends\n  MMLU-Redux, not ArabicMMLU; its MAG label is the Moroccan dialect (v0.3: \"Moroccan (MAG)\"); QC = translator/reviewer/adjudicator per dialect,\n  32-item Likert check per dialect with \"about 5%\" inaccuracies, second review round for UAE and SYR. (ii) Fanar-1-9B (Fanar Prime) is a\n  continual pre-training of Gemma-2-9B (Fanar paper §architecture) — the four checkpoints come from three base families; stated in v0.3\n  Methods and Limitations. Added El-Yaniv & Wiener 2010, Vovk 2012 (conditional validity), Kamath et al. 2020, Zheng et al. 2023 (LLM-judge\n  biases), Robinson et al. 2023 (letter scoring), Gema et al. 2025 (MMLU-Redux). IFM dataset card could not be re-fetched from the workspace;\n  to re-check before submission.\n- 03:05 local — Figures drawn from the frozen result files only (scripts/make_figures.py sha256 4ce6f7ba26b30fd5…; figures/ PNG 600 dpi + PDF):\n  fig1 S4 operating points (4 models; MSA hollow, dialects, ENG; fixed-calibration intervals; 0.20 line), fig2 D4 arrows from tau_MSA to\n  tau_v, fig3 P2 coverage loss and set-size ratio with fixed (thick) and double-resampled (thin) intervals, figP1 matched-risk differences,\n  figA risk–coverage curves with S4 points and the P1 reference, figB per-rotation ΔP1, figC interval-width ratios. Colours from a\n  CVD-validated categorical palette; identity also carried by marker shape and direct labels. In-figure titles carry no claims\n  (captions in the manuscript).\n- 03:15 local — Manuscript v0.3 written in MDPI IMRaD structure (paper/manuscript_v0.3.md, 6.2k words body; abstract 202 words; keywords;\n  Featured Application; Table 1 = three-tier specification timing + withdrawn claim; §3.7 GenAI disclosure split into measurement vs\n  preparation; ceiling framing of D4; standard model order everywhere; Moroccan (MAG); Fanar/Gemma shared base disclosed; Discussion 5.1 in\n  three bounded statements; no \"withdrawn claims\" section; appendices A–F listed; back matter with placeholders for the author).\n  Text-level audit (scripts/audit_text_numbers.py): every number in the body is covered by the ledger. Review copy published as a Claude Doc\n  (J5MaopHbuxk9gsJhoFbHDd) with author–date citations; LaTeX numbered version to follow.\n- 03:25 local — Release package assembled (scripts/build_release.py → release/, 185+ files, ≈35 MB; README, RELEASE_NOTES, FROZEN_SCRIPTS.md,\n  SHA256SUMS; no dataset texts). Clean-folder reproduction (run_repro: confirm → validity → diag → robust → sens → supp → indep → figures →\n  ledger; 3 min, python3 -I): 51/57 files identical or numerically equal; L2 terciles, AraDiCE ΔP1 and one R2 rotation move by tie-order\n  effects (≤0.013 / ≤0.003 / ≤0.006), no reported number changes, ledger passes inside the reproduction (docs/REPRO_CHECK.md).\n  LaTeX: paper/latex/main.tex built from the markdown by scripts/build_latex.py with the MDPI class (Sept 2024, rticles distribution); compiles\n  to a 15-page PDF (soul.sty stand-in and placeholder logo PDFs in this environment only; the journal's class and logos replace them).",
+      "sha256": "09d3257ede1320e554847e4962fe0384dbe6e0abca9f37cd96b599a03f2fe44a"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 289,
+      "last_line": 306,
+      "classification": "correction",
+      "assessment": "v0.4 prose/reference corrections, removal of unsupported literature statements and duplicate Proceedings wording; Related Work / References.",
+      "excerpt": "### 2026-11-08 (08:20–08:25 local) — manuscript v0.4: natural voice, expanded related work, reference verification\n- `paper/manuscript_v0.4.md` replaces v0.3 as the master. Changes: bold run-in labels removed from the body; formulaic\n  framing sentences removed; Related Work rewritten as five paragraphs (selective classification; conformal prediction\n  under shift; self-knowledge and abstention in LMs; dialect robustness and Arabic resources; measurement weaknesses);\n  Discussion restructured into 5.1 findings vs prior work, 5.2 implications, 5.3 limitations (prose), 5.4 future work.\n  Abstract 204 words. No number changed; audit_text_numbers: 559 numbers, all covered by the ledger (the audit now also\n  tokenises interval bounds written as \"−.091\", strips headings, and lists 281 — DIALECTBENCH's variety count — as a\n  quoted literature fact).\n- 39 references added (68 in total). Each verified on its ACL Anthology / PMLR / NeurIPS / arXiv / journal page; table in\n  docs/REFERENCES_CHECK.md. Four sentences were adjusted to match the sources: Ahuja et al. 2022 (miscalibration under\n  zero-shot transfer on low-resource / typologically distant languages; a few target-language examples reduce it);\n  Kantharuban et al. 2023 (economic, social and linguistic correlates); DIALECTBENCH (\"Arabic among them\" removed — not\n  stated on the paper's page); Shah et al. 2022 is selective *regression*. AceGPT is NAACL 2024, not EMNLP.\n- Cite-key check: 68 cited, 68 in references.bib, none missing, none unused.\n- scripts/build_latex.py now reads v0.4 and strips the leading \"Proceedings of the \" from booktitles in the LaTeX copy of the\n  bib (mdpi.bst adds \"In Proceedings of the\" itself, which had produced \"In Proceedings of the Proceedings of the …\" in the\n  v0.3 PDF). PDF: 19 pages, 68 numbered references, no undefined citations, one 14.7 pt overfull line in §2.\n- Release rebuilt with v0.4 included next to v0.3 (build_release.py).",
+      "sha256": "b84fd15ace0c3406878537f6e629deb8fea7f044a10257bb46d13336fe9bfac0"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 308,
+      "last_line": 324,
+      "classification": "correction",
+      "assessment": "Fixes table double numbering, figure titles/captions and dense presentation; current generated tables/figures.",
+      "excerpt": "### 2026-11-08 (09:00–09:40 local) — v0.4: number density, page layout, appendix tables\n- Dense per-model series moved out of the body into six appendix tables (A1 P1; A2 P2 at α=0.30; A3 S2 for MAG; A4 accuracy/AUROC;\n  A5 order-sensitivity; A6 order-averaged gaps). The tables are generated from the result files by scripts/make_appendix_tables.py\n  and written into the manuscript between marker comments; no appendix number is typed by hand, and audit_text_numbers skips the\n  generated blocks and now audits figure captions (previously it dropped them with the figure include). The body keeps the range\n  and direction (e.g. \"0.23–0.32 across the four models\") with a pointer to the table; every range endpoint is a ledger value.\n- Table 1 re-cut into shorter rows (the tall \"Addenda\" row could not break across pages and left a third of a page empty).\n- Appendix figures added to the appendix itself: Figure A1 (P1 differences), A2 (risk–coverage curves), A3 (rotations),\n  A4 (interval-width ratios); text references renumbered accordingly (old A2→A3, A3→A4). make_figures.py: the risk–coverage panel\n  titles were overflowing into the neighbouring panel (now two lines); the in-figure title of the P1 figure removed for\n  consistency with Figures 1–3. Only figP1_matched_risk and figA_risk_coverage changed.\n- LaTeX build: tables are now floating `table` environments in \\footnotesize built from pandoc's longtables (the earlier\n  caption-in-a-separate-table trick counted every table twice: Table 2 printed as \"Table 3\", Table 3 as \"Table 5\"); figures float\n  [tbp] with relaxed float parameters; appendices are real \\section s (the class prints \"Appendix A\" etc.); one \\FloatBarrier before\n  the references. Result: 22 pages, no half-empty pages, one 14.7 pt overfull line in §2.\n- Audits after the change: 528 numbers in the body and captions, all covered; ledger PASS 95; cite keys 68/68.\n- Review doc (Claude Docs, \"Manuscript v0.4 — review draft\") updated in place: Table 1, the six edited sentences, the appendices.",
+      "sha256": "0f3502e3367629471cfc9325513176d8ce36cb46f62f0ca06588747985512fff"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 340,
+      "last_line": 363,
+      "classification": "correction",
+      "assessment": "Six displayed P1 values and sample-versus-bootstrap centres corrected; seeds, precision, tie-sort, freeze timing, screen meaning and clock clarified; official geometry retained; Methods 3.3–3.7 / Appendix C.",
+      "excerpt": "### 2026-11-08 (10:20–11:30 local) — external review of v0.4 (Codex session; package \"v0.5/v0.6\") checked and applied → manuscript v0.5\nChecked against the frozen scripts and result files before anything was taken over:\n- CONFIRMED and applied: the d_answerable / d_answered / d_cov columns written by confirm_analyze.py are means of the bootstrap replicates\n  (np.mean(da) etc.), not sample differences. S4 and P2 agree to 3 dp either way (max |Δ| 0.0006 / 0.0005); P1 differs by up to 0.014\n  (Gemma–UAE −0.064 sample vs −0.078 bootstrap mean). The reviewer's 28 sample points equal my recomputation exactly. From v0.5 the\n  point estimates are the sample differences: ledger rows P1-03/05/06, S4-03, P2-01/02/03, L2-01 re-expressed with a plug() helper in\n  check_ledger.py; rows P1-08, COR-01..03 added; make_appendix_tables.py and make_figures.py (Figure 3, Figure A1) switched; six P1\n  values change at 2 dp; intervals, counts and conclusions unchanged. No result file touched. Ledger: PASS 99.\n- CONFIRMED and applied: development seed is 0 (scripts/s3_score.py SEED=0); 20261104 and 20261106 are the screen's sample seeds;\n  three demonstration keys explain 3,135 − 500 − 3 = 2,632; scoring details (letter-ID aggregation, bf16/MPS, left padding, 2,048 max\n  length, prompts sorted by length, no pinned revisions) now stated in §3.3; the screen's 0.37 is the composite basic flag (Q1 or Q2 = no),\n  Q2 \"unsure\" on 29%; L4 size ratios have no intervals; confirm_analyze sorts with the default (unstable) sort — RELEASE_NOTES §3 corrected,\n  §12 added; the timing record now says \"before the confirmatory analysis\", with plan v1/code v1 at ≈21:30 after scoring began at 20:57\n  (Table 1 wording, §3.5, Appendix A Table A7); \"our shift is milder than Kamath's\" removed (no common scale); DAMM entry gets its DOI.\n- RESOLVED differently from the reviewer: the Addendum 4 header time (≈23:50) is a clock error — the log places the writing at 03:00–03:30\n  on 7 Nov and the execution note at 05:45; stated so in Appendix A and in an erratum appended to ANALYSIS_PLAN.md (header left as written).\n- NOT adopted: the reviewer's prose (hedge-heavy, defensive) — substance taken, text kept in the manuscript's own voice; the compact\n  16 mm-margin layout over the MDPI class (journal geometry must not be altered; our build already fills pages with floating tables and\n  figures); the external \"reporting amendment\" layer (the correction lives in the pipeline: ledger, generators, notes); the title\n  \"Risk and Coverage across Arabic Dialects in Selective Question Answering\" left for the author to decide (the reviewer says the author\n  chose it); the 21 extra appendix tables — useful, to be generated from the result files by make_appendix_tables.py in the next pass\n  rather than copied.\n- Disclosure (§3.7) now names Claude Fable 5.1 (claude-fable-5-1) via Claude Code for 4–8 Nov sessions, GPT-6 Astra for review sessions\n  (version per session not recorded) and the Codex-run review that found the estimator issue.",
+      "sha256": "5f99931c9696343e593b9166a8acb1cb14bc6c82fd05d76bcdd9cbe58f22a531"
+    }
+  ],
+  "all_passages": [
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 1,
+      "last_line": 1,
+      "classification": "context",
+      "assessment": "Original header; timing is qualified in Addendum 1 and the later erratum.",
+      "excerpt": "# Pre-registered analysis plan — confirmatory test (frozen 2026-11-04, before any confirmatory scoring)",
+      "sha256": "86dd4cc275f056716c7429605a3d17e4ce33a09471a28efd22bc891915df473a"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 3,
+      "last_line": 5,
+      "classification": "context",
+      "assessment": "Original working title and prospective status; subsequent scope revisions are indexed below.",
+      "excerpt": "Project: *The Cost of Equal Reliability: content-controlled dialect shift in Arabic LLM uncertainty* (working title).\nPilot: 500 keys (data/pilot_keys.json), results in results/stageA (v2) and results/stageB. Everything below is decided\nbefore the held-out items are scored; deviations will be listed in a dated \"Deviations\" section at the end of this file.",
+      "sha256": "93b73417caf98bfcd409b7ab1779d8189cdf9c549a1786a531835b2a1f2bc1da"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 7,
+      "last_line": 14,
+      "classification": "specification",
+      "assessment": "Original splits; no correction in this passage.",
+      "excerpt": "## 1. Data and splits (fixed)\n- Source: MBZUAI/Dialectal-Arabic-MMLU (CC-BY-4.0); 3,135 complete keys (7 varieties, 4 options).\n- Held-out pool: 2,632 keys = complete keys − 500 pilot keys − 3 shot keys (data/confirm_keys.json).\n- Pre-allocated split (data/confirmatory_splits.json, seed 20261105, stratified by domain,\n  sha256 f0bfc16b2655e5e15033baac9ea6fbc2924ec004862b10e3439ff4808bb8c545):\n  router_train = 404 keys · calibration = 808 keys · **test = 1,420 keys**.\n- All primary endpoints are computed on **test** only. Calibration supplies conformal thresholds; router_train trains\n  variety predictors. No key appears in more than one part; all 7 variants of a key stay together.",
+      "sha256": "488309349a5543926c00680cf22e20c31d08d44a6691ebadda06f368cc20a922"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 16,
+      "last_line": 21,
+      "classification": "specification",
+      "assessment": "Original scoring protocol.",
+      "excerpt": "## 2. Scoring protocol (identical to pilot; scripts/s9_score_confirm.py)\n- Models: ALLaM-7B-Instruct-preview, Fanar-1-9B, Qwen3-8B-Base, gemma-2-9b (bf16, Apple MPS). No model is added or\n  removed before the decision in §6.\n- Prompt: 3 fixed MSA demonstrations (English demonstrations for ENG), header + \"السؤال: … الإجابة:\", option-letter\n  log-probabilities (variants \" A\"/\"A\" combined by logsumexp), softmax over the 4 letters. p_true = probability of the\n  gold letter; confidence = p_max; conformity score = 1 − p_true.",
+      "sha256": "259e5e072787dccc56733a75377d635226d869a7b24341e224750c34382c87a7"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 23,
+      "last_line": 32,
+      "classification": "specification",
+      "assessment": "Original endpoint definitions; P1 and P3 interpretation subsequently revised.",
+      "excerpt": "## 3. Primary endpoints (per model; each dialect vs MSA, paired by key)\n- **P1 Equal-risk answerable fraction**: selective risk reached by MSA at 50% coverage on test; for each variety the\n  largest coverage whose selective risk ≤ that level. Report Δ vs MSA with 95% paired bootstrap CI over test keys\n  (B = 2,000), plus AURC and ΔAURC.\n- **P2 Cost of matched coverage**: at α ∈ {0.20, 0.30} (primary 0.30; full grid 0.05–0.40 reported):\n  (a) coverage of each variety under the MSA threshold fitted on calibration (Δ vs MSA, CI);\n  (b) set size under the variety's own threshold fitted on calibration, with the achieved coverage shown alongside;\n  ratio to MSA's own-threshold set size, CI over test keys.\n- **P3 Item-level instability**: answer-change rate and correctness-change rate vs MSA (CI), ✗→other-✗ counted\n  separately; A_any and A_strict across the 5 dialects.",
+      "sha256": "69f40b6da6a9b6212864b6f16413dd9b1b5d85b68b84a88d6496b8d3e92833d0"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 34,
+      "last_line": 45,
+      "classification": "specification",
+      "assessment": "Original secondary endpoints.",
+      "excerpt": "## 4. Secondary endpoints\n- **S1 Calibration efficiency**: n ∈ {25, 50, 100, 150, 200, 250, 400} own-variety calibration items drawn from the\n  calibration part, coverage and set size on test; report mean, 2.5/97.5 percentiles, P(|cov − target| ≤ 0.05),\n  P(cov ≥ target − 0.05), and the Beta(n+1−l, l) reference. **No single n will be declared \"sufficient\"**; the\n  curve and the probabilities are the result.\n- **S2 Variety-aware calibration with predicted groups** (equal key budget; units stated explicitly: MSA-only uses the\n  808 MSA items; pooled uses 808 × 7 items; Mondrian/text-router use 808 items per variety; the text router is\n  trained on router_train 404 × 7 texts): MSA-only, pooled, oracle Mondrian, char n-gram text router, plausible-set\n  conservative. Evaluated per TRUE variety on test: coverage, set size, worst-dialect coverage. The internal\n  (hidden-state) router is **not** part of the confirmatory evaluation; its pilot result (no consistent practical\n  advantage over the text router on three models) is reported as a controlled negative.\n- **S3 Calibration**: multiclass Brier, ECE, mean confidence per variety.",
+      "sha256": "d1737256d45e7911aca03cde10220268798760139b540b2b722a63ec1dac7930"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 47,
+      "last_line": 57,
+      "classification": "specification",
+      "assessment": "Original statistical reporting rules; later scope qualifications indexed separately.",
+      "excerpt": "## 5. Statistical reporting rules\n- Effect sizes with CIs everywhere; no binary \"success\" thresholds. Uncertainty over test keys is the inferential\n  unit (1,420 independent questions); split-repetition variability, where shown, is labelled as such.\n- Clustering: the 7 variants of a key are not independent. Per-variety calibration uses one variant per key per\n  group and is standard split conformal; pooled and routed calibration mix variants of the same key and their\n  guarantees are stated as empirical, with the hierarchical-exchangeability caveat (Dunn et al.) in the paper.\n- Sensitivity analyses (reported, not used to select results): (i) exclude pairs flagged by the human audit\n  (pilot keys only; §7); (ii) ENG-shot vs MSA-shot prompting is NOT varied here (out of scope);\n  (iii) per-domain-category breakdown (STEM / humanities / social / other) as descriptive only.\n- Multiplicity: 5 dialects × 4 models × 2 α values are all reported; the paper's claims are about the pattern\n  (direction and magnitude across models), not about any single CI excluding zero.",
+      "sha256": "cd149f543b0c7a09f7ef5fcc9c40fc16fec11500f943ac93c992bf0ac95c68b3"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 59,
+      "last_line": 64,
+      "classification": "context",
+      "assessment": "Original binary decision gate, expressly superseded at lines 94–99.",
+      "excerpt": "## 6. Decision rule after the confirmatory test (what the paper will claim)\n- If P1/P2 reproduce the pilot pattern (MAG/SYR/KSA cost well outside CI in ≥ 3 of 4 models, UAE/EGY small) and the\n  audit defect rate is low enough that the sensitivity analysis leaves the pattern intact → write up as a diagnostic\n  + remedy-cost paper (Findings via ARR as the first target).\n- If the pattern shrinks substantially (e.g. MAG Δ answerable within −10 pp for Fanar/Qwen3) or the audit shows a\n  defect rate that can account for it → report honestly as a negative/qualified result; do not expand the project.",
+      "sha256": "389f53da55783a261ba0b411e6787d532db731245ccd207262d1cd6be1a90844"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 66,
+      "last_line": 70,
+      "classification": "context",
+      "assessment": "Original prospective human audit; expansion at 111 and identity correction at 167/182.",
+      "excerpt": "## 7. Human data audit (runs in parallel; audit/AUDIT_PROTOCOL.md)\n50 pilot keys × 5 dialects = 250 pairs, chosen by seed 20261104 stratified by MMLU category, blind to all model\noutputs; four checks (meaning, answer/options, clarity, dialect membership); 20 keys (100 pairs) double-rated;\ndisagreements adjudicated by a third rater; agreement reported. No retroactive correction or exclusion of items\nfrom the main analyses; the audit feeds a defect-rate estimate and the pre-registered sensitivity analysis (§5-i).",
+      "sha256": "bb234c40b70b441a8583ca3ad430faa8c22d9c4acbb950dab94a882953612fa7"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 72,
+      "last_line": 76,
+      "classification": "context",
+      "assessment": "Original freeze record; retain alongside conflicting header.",
+      "excerpt": "## 8. Code freeze\n- Scoring: scripts/s9_score_confirm.py, scripts/run_confirm.sh (this file's commit).\n- Analysis: scripts/confirm_analyze.py, frozen 2026-11-04 ~21:30 local, before any confirm_scores_*.csv existed in full\n  (ALLaM scoring was ~55% through; no confirmatory file was opened). sha256 = d1b3396d1c34530df5a344cbc56434e0bb06ff64ff388da1b2b89607e8d13e01.\n  Smoke-tested only on pilot scores with a synthetic split. Derives from scripts/stageA_measure.py (v2) and scripts/stageB_router.py.",
+      "sha256": "f9d3fa7e13290ff3057f78bfeba3533bca39bdd61f78dd6f5578ad33dae1662c"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 78,
+      "last_line": 79,
+      "classification": "status",
+      "assessment": "Execution note, not an independent timestamp.",
+      "excerpt": "## Deviations\n(none) — Execution note (2026-11-05 08:10 local): confirm_analyze.py v2 (sha256 8ade05cd…, verified identical on the Mac and on the staged copy) was run in the cloud workspace on byte-identical copies of the four confirm_scores_*.csv files and data/confirmatory_splits.json (sha256 f0bfc16b…), B=2,000. Outputs: results/confirm/. The human audit (§7) is still pending; no conclusion is final before it.",
+      "sha256": "625d57ec334b091afb0a335a5b5f283b3f80504149941e9d19a11d82988ca2bd"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 82,
+      "last_line": 83,
+      "classification": "correction",
+      "assessment": "Corrects before-scoring wording to specification during collection, before recorded analysis; Methods 3.5 and Appendix A.",
+      "excerpt": "---\n## Addendum 1 (dated 2026-11-04, ~23:30 local; written after external review #5 — i.e. DURING score collection (ALLaM done, Qwen3 ≈30%) and BEFORE any confirmatory file was opened for analysis; not 'before scoring started')",
+      "sha256": "a89c9fa02f2aba6330e97feb84d1713a085454c4eea9dfc347bdd0cbfb64c618"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 85,
+      "last_line": 92,
+      "classification": "correction",
+      "assessment": "Clarifies freeze chronology and code versions; no independent timestamp established; Methods 3.5 / Appendix A.",
+      "excerpt": "### A. Freeze log (what was frozen when)\n| item | frozen at (local) | state of scoring at that moment | sha256 |\n|---|---|---|---|\n| data/confirmatory_splits.json | 20:50 | before scoring started | f0bfc16b2655e5e15033baac9ea6fbc2924ec004862b10e3439ff4808bb8c545 |\n| scripts/s9_score_confirm.py + run_confirm.sh | 20:55 | before scoring started | (in repo) |\n| scripts/confirm_analyze_v1_frozen.py (v1) | ~21:30 | ALLaM ≈55% scored; **no confirm file opened** | d1b3396d1c34530df5a344cbc56434e0bb06ff64ff388da1b2b89607e8d13e01 |\n| scripts/confirm_analyze.py (v2 = v1 + S4 operational selective endpoint; nothing else changed) | ~23:30 | ALLaM done, Qwen3 ≈30%; **no confirm file opened for analysis** | 8ade05cd05df4c573c1f8e61ff63d62edc20ee7be13310b87f5b44ea89a2e4bc |\n\"Opened\" means read by any analysis code or by a person; the scoring process only appends to those files. v1 is kept unchanged; v2 is the version that will be run.",
+      "sha256": "bb24658bdd8212ab25e680e542eae8d476878cc56548a644de7587b994faa03a"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 94,
+      "last_line": 99,
+      "classification": "correction",
+      "assessment": "Removes the 3-of-4 binary gate; all effect sizes and uncertainty retained; Methods 3.5.",
+      "excerpt": "### B. Decision rule — one rule, no binary gate (supersedes the wording of §6)\nThe paper's claim is about effect sizes with uncertainty, reported for all 5 dialects × 4 models × α ∈ {0.20, 0.30}. There is no automatic\n\"3 of 4 models\" condition. What we will write depends on the magnitude that survives: a cost that is practically material (as a\npre-declared reference: ≥ 10 pp in the answerable fraction at matched risk, or a set-size ratio ≥ 1.15 at achieved coverage ≈ 0.70, for\na dialect in a model) will be described as such; smaller or uncertain costs will be described as small or inconclusive. Consistency across\nmodels and dialects is reported as a finding, not used as a gate. The project is not expanded regardless of outcome until the audit is in.",
+      "sha256": "5eb3fd7726828ece0217dc10c0482513a303952076c6069503999e5e0f9b1eff"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 101,
+      "last_line": 109,
+      "classification": "correction",
+      "assessment": "P1 is descriptive; S4 introduced as operational evidence; P2 nominal and fixed-calibration limitations; Methods 3.6.",
+      "excerpt": "### C. Interpretation limits for the endpoints (binding on the write-up)\n- **P1** is a descriptive comparison of risk–coverage curves: the MSA risk level is read from test labels, so it is not an operational\n  threshold a user could choose in advance. The bootstrap recomputes the risk level and the selection inside every resample (implemented).\n- **S4 (new)** is the operational counterpart: a confidence threshold chosen on calibration MSA for a target risk, applied unchanged to\n  every variety on test; we report answered fraction and realised risk per variety.\n- **P2** with the same α for every variety means equal *target* coverage; \"cost of equal reliability\" is interpreted only through the\n  *achieved* coverage that is reported next to the set size.\n- All CIs condition on the fixed calibration part and the fixed router; they quantify test-key sampling uncertainty only, not the\n  variability of re-collecting calibration data or retraining the router.",
+      "sha256": "7e6f5cd5d395afb7d4b2815d0c4e5b941d0e8a4cc5e4a48ec22062057e401146"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 111,
+      "last_line": 118,
+      "classification": "amendment",
+      "assessment": "Expands audit from 50 to 80 keys and defines flags/sensitivity. The bound proposed here is superseded at 140; audit becomes model-assisted at 182; Appendix E.",
+      "excerpt": "### D. Human audit (protocol v2; audit/AUDIT_PROTOCOL.md)\n- Sample extended with 30 keys from the confirmatory **test** part (seed 20261106), fixed now: 400 pairs from 80 keys; 150 double-rated.\n- Defect definitions fixed now: basic = Q1 or Q2 \"no\"; strict = any \"no\"/\"unsure\" in Q1–Q3; \"unsure\" is never counted as valid; Q3 analysed separately.\n- Sensitivity: (a) exclusion of flagged pairs (pilot); (b) for the confirmatory test, exclusion within the audited 30 keys **plus a conservative\n  bound**: removing a fraction f of pairs cannot move any proportion-type endpoint by more than f, so we report Δ ± f_upper (upper 95% CI of the\n  dialect's defect rate, clustered by key) as a worst-case that allows defects to concentrate where models fail. Random deletion at the defect rate is **not** used.\n- Ordering: the audit may be completed after the computational results are in (sample and policy are fixed; raters never see model outputs),\n  but no conclusion is stated and no manuscript is written before it is complete.",
+      "sha256": "0fd3603f65af4be72ff41779e0b878f6f06545cce1edf5b384ddff1228493c28"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 120,
+      "last_line": 124,
+      "classification": "correction",
+      "assessment": "Narrows the beta/order-statistic interpretation and repeated-subsample claims; Methods 3.6 and Appendix F.",
+      "excerpt": "### E. Theory wording (binding)\n- The Beta(n+1−l, l) reference in S1 is an interpretive reference under exchangeability for a fresh point; realised test coverage adds\n  test-set noise, and repeated draws from one fixed calibration pool are not independent replications. Agreement with it is not a proof of correctness.\n- Group-conditional validity: with a fixed router, calibration per predicted group can give a guarantee for the *predicted* groups; this\n  is not a guarantee per *true* dialect. Pooled calibration mixes the 7 dependent variants of a key; its coverage is reported as empirical.",
+      "sha256": "61b82fa3e6d05b0752a4036c2607b844cbbb3e443ea557146498f29e567ea4c7"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 127,
+      "last_line": 128,
+      "classification": "context",
+      "assessment": "Date/status of Addendum 2; post-results timing preserved.",
+      "excerpt": "---\n## Addendum 2 (dated 2026-11-05, ~11:30 local; written AFTER the confirmatory main results were inspected and BEFORE any human-audit data existed — post-results, pre-audit)",
+      "sha256": "7c5aee154e4a07c0a1e197d8c83478ea75258d0b6643583ce60189617fca4685"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 130,
+      "last_line": 138,
+      "classification": "correction",
+      "assessment": "Discloses earlier overwritten versions and preserved chat copies; hashes do not prove time; Appendix A.",
+      "excerpt": "### A. Version history of this file (kept; the earlier versions are the dated copies sent in the project chat and are not rewritten)\n| version | time (local) | content | where the copy lives |\n|---|---|---|---|\n| v1 | 2026-11-04 ~21:30 | §1–8 without the analysis-code hash; sent to the PI in chat | chat attachment (first ANALYSIS_PLAN.md); Mac copy overwritten |\n| v1b | 2026-11-04 ~21:35 | + sha256 of confirm_analyze v1 | Mac copy overwritten |\n| v2 | 2026-11-04 ~23:30 | + Addendum 1 (freeze log, decision rule, interpretation limits, S4, audit v2, sensitivity, theory wording); sent to the PI in chat | chat attachment (second ANALYSIS_PLAN.md) |\n| v3 | 2026-11-05 08:06 | + execution note under \"Deviations\" (after the run) | — |\n| v4 | 2026-11-05 ~11:30 | + this Addendum 2 | ANALYSIS_PLAN.md (this file); from now on every version is also saved as ANALYSIS_PLAN_v<n>_<timestamp>.md |\nA hash proves file identity, not freeze time or non-inspection; the sequence above and the chat copies are the record.",
+      "sha256": "cf75dcdc955cf4a4f75b85e219274760083ec70b0e4a705270f73c5cb8fc5522"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 140,
+      "last_line": 155,
+      "classification": "correction",
+      "assessment": "Replaces an invalid universal f bound with scoped mean/rate bounds and scenario reanalysis; Appendix E retains limitations.",
+      "excerpt": "### B. Correction of the sensitivity plan (replaces Addendum 1 §D \"conservative bound\"; nothing has been computed with either rule yet)\n- The bound \"removing a fraction f of pairs cannot move an endpoint by more than f\" is valid only for endpoints that are plain proportions\n  over a fixed item set under a FIXED rule — i.e. P2 coverage under the MSA threshold, S4 answered fraction (exact bound f/(1−f)·max(p,1−p)\n  for a proportion p), and P3 answer-change rate. It is NOT valid for P1 (largest coverage under a risk constraint is non-linear: a few\n  items can move the cut-off a lot), nor for set-size ratios, nor for S4 realised risk (a proportion over the answered subset, whose\n  removal fraction can exceed f). For those endpoints no bound is claimed.\n- What will be done, for all endpoints, once audit data exist:\n  (i) exclusion of pairs flagged defective (basic definition; then strict), on the pilot keys and on the 30 audited test keys;\n  (ii) a \"no-defect\" counterfactual on the audited keys only: each flagged dialect pair is replaced by the MSA row of the same key\n  (i.e. the dialect version is assumed to have behaved exactly like MSA — the most favourable scenario for the hypothesis that\n  translation defects explain the gap), and P1/P2/P3/S4 are recomputed on those keys; reported descriptively next to the original;\n  (iii) for the plain-proportion endpoints only, the f/(1−f) bound using the upper 95% limit of the dialect's defect rate (clustered by key);\n  (iv) Q3 (added hint / new ambiguity) analysed separately: exclusion of Q3-flagged pairs reported as a further sensitivity row;\n  (v) \"unsure\" is never counted as valid.\n- Defect rates are reported per dialect with key-clustered CIs; 400 pairs from 80 keys are 80 clusters, not 400 observations. The audit\n  estimates the defect rate of the resource for our items; it does not certify the whole resource.",
+      "sha256": "50c5688263aca65fef3f1c903db01224444cc3f8db3ec4ab725962539047f80c"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 157,
+      "last_line": 164,
+      "classification": "correction",
+      "assessment": "P1 sample difference versus bootstrap mean, P2 nominal target, correlated repeated samples, and post-hoc risk contrasts; Methods 3.5 and Appendix C.",
+      "excerpt": "### C. Reporting rules adopted after review #6 (presentation only; no analysis changed)\n- P1 Δ is reported as the plug-in difference with the percentile bootstrap CI (an earlier table showed the bootstrap mean; max discrepancy 1.4 pp).\n- P2 is \"one target coverage for all varieties\"; achieved MSA and dialect coverages are shown beside every size ratio.\n- S4: realised-risk differences are reported with paired CIs; the \"double penalty\" statement is restricted to the cells whose CI excludes zero.\n- S2: recovery fractions are reported per model for both pooled and router (no general ordering claimed).\n- Wording: \"recurs across the four models studied\", never \"model-independent\"; \"most, not all, of the coverage gap\"; predicted-group\n  guarantees stated conditionally (fixed router + within-group exchangeability; pooled dependent variants → empirical).\n- The ALLaM-MAG 0.657 observation and its calibration-resampling / swap check are labelled exploratory.",
+      "sha256": "88ebef09080781ad8bc14a9cd3a343cfe469d2c8d30586af158006c0855890a0"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 167,
+      "last_line": 176,
+      "classification": "correction",
+      "assessment": "Records received ratings and corrects their identity to LLM-produced rather than human; Methods 3.7, Section 4.2 and Appendix E.",
+      "excerpt": "---\n## Addendum 3 (dated 2026-11-07; execution note for the human-audit analyses — no rule changed)\n- Audit files received 2026-11-07 (adjudication workbook with rater 1: 400 pairs, rater 2: 150, third-rater decisions on 150).\n- Analyses run exactly as Addendum 2 §B: (i) exclusion of flagged pairs on the 80 audited keys; (ii) MSA-replacement counterfactual on the\n  audited keys (basic and strict flags); (iii) f/(1−f) bound — reported as uninformative at f_upper ≈ 0.44–0.57. Plus the descriptive\n  flagged-vs-unflagged comparison of model degradation (§3 of results/audit/AUDIT_RESULTS.md), which was implied by §B(i) but is listed here\n  explicitly as a presentation choice made after seeing the audit data.\n- Outcome: basic defect rate 0.37 [0.31, 0.44] (Q2-invalid 0.08; Q3 0.34); κ Q1 0.86, Q2 0.36, Q3 0.90; degradation on unflagged pairs ≈\n  on all pairs (Δacc −4.5 vs −6.2 pp; answer change 26.9 vs 27.7%). Per §6: proceed to a limited-claims draft with the resource finding stated prominently.\n- Rater identity (confirmed by the PI 2026-11-07): GPT-6 Astra Extra High, not human raters. The audit is therefore a model-assisted screen (Addendum 4).",
+      "sha256": "9fd913001743dbbe7cf743bbba13cc1e2443d42a05ad4a357f3f4dae046748ba"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 179,
+      "last_line": 180,
+      "classification": "amendment",
+      "assessment": "Replaces proposed human validation with automatic layers; conflicting clock time retained and corrected at 433; Section 4.2 and Appendix A.",
+      "excerpt": "---\n## Addendum 4 (dated 2026-11-07, ~23:50 local; written BEFORE any of the analyses below were run) — automatic validity layers replacing the human audit",
+      "sha256": "756e3b5df47956d886b36473fce2c7060feaac826d83e195962168e874b884bb"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 182,
+      "last_line": 183,
+      "classification": "correction",
+      "assessment": "Renames returned audit as model-assisted screen and agreement as within-model consistency; Section 4.2 / Appendix E.",
+      "excerpt": "Context: no human raters are available. The returned \"audit\" (Addendum 3) was produced by a language model and is henceforth called the\n**model-assisted screen** (produced with GPT-6 Astra Extra High, per the PI; two sessions acted as 'rater 1' and 'rater 2' and a third as adjudicator — so the reported κ is within-model consistency, not inter-annotator agreement). The content-equivalence question is addressed by the following automatic layers.",
+      "sha256": "0d33266d4dc3a625a888b3597345d71907431b40c66cc74457d3e82a368388fa"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 185,
+      "last_line": 191,
+      "classification": "specification",
+      "assessment": "New post-results external-filter analysis, not new human evidence.",
+      "excerpt": "### L1 Published external filter (no new computation)\nIFM/Dialectal-Arabic-MMLU_verified removes 935 dialect rows (EGY 180, KSA 175, MAG 195, SYR 184, UAE 201) that three LLM judges\n(GPT-5.6 Sol, Gemini 3.8 Flash, Claude Opus 5) unanimously flagged as having a significant defect; only items that strong baselines\nanswered incorrectly were screened. Exclusion list: data/ifm_excluded.json. **Analysis:** recompute P1/P2/P3/S4 on the confirmatory test\nafter dropping, per dialect, the keys whose dialect row is excluded (paired on the remaining keys). Reported next to the original.\nExpected direction if defects drive the effect: the cost shrinks materially; the filter is biased towards model-failed items, so a\nsmall shrinkage is expected even under the null and is interpreted as such.",
+      "sha256": "00431c75db9c8e8dc74bb810aa09cb6aafcda0cf5b5220cb267d3eb1fdf9c6a6"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 193,
+      "last_line": 199,
+      "classification": "specification",
+      "assessment": "New embedding analysis; stronger causal readings later limited at 218/230.",
+      "excerpt": "### L2 Embedding fidelity covariate (scripts/s10_fidelity.py)\nCosine similarity (intfloat/multilingual-e5-large, mean pooling) between the MSA text and each variety's text — question, options,\nquestion+options — for all 3,135 keys × 6 varieties. **Analysis (fixed now):** within each dialect, split test keys into fidelity\nterciles by sim_all; recompute Δacc, answer change, P2 Δcov@MSA-thr (α=.30) and S4 Δanswered (r*=.20) per tercile; report the\ntop-tercile values with CIs and the Spearman correlation between sim_all and per-key degradation indicators (answer change,\np_true drop). Also report the model-assisted-screen flag rate per tercile as a check that the covariate tracks the screen.\nIf the effect in the top tercile is ≥ 2/3 of the full-sample effect, fidelity does not account for it; if it is < 1/3, it does.",
+      "sha256": "3352b1a20461f4a6fa309db53fb726179cec53b948d3d4364af736864cd27ea7"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 201,
+      "last_line": 206,
+      "classification": "specification",
+      "assessment": "New cross-resource design; provenance and interpretation later qualified at 230.",
+      "excerpt": "### L4 Cross-resource replication (scripts/s11_aradice_score.py; data/aradice_splits.json, seed 20261107)\nAraDiCE (QCRI; ArabicMMLU translated to Egyptian and Levantine) with MBZUAI ArabicMMLU MSA: 10,118 parallel 4-option items with an\nidentical key; 2,000 sampled stratified by Group: 600 calibration / 1,400 test; 3 fixed MSA shots from the complement; same four models,\nsame prompt/scoring. **Endpoints:** P1, P2 (α .20/.30), P3, S4 for EGY and LEV vs MSA. Same reporting rules as the main study.\nA different translation pipeline producing the same ordering and comparable magnitudes is evidence against translation artefacts as\nthe explanation; a null here is reported as a limit on generality.",
+      "sha256": "0d4fb772b320e22b2a350f44f05887311652a2f480efdb8b0b9608b3267c049f"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 208,
+      "last_line": 209,
+      "classification": "context",
+      "assessment": "Earlier cross-model association interpretation; current Appendix E states its wide uncertainty.",
+      "excerpt": "### L5 Cross-model consistency (already computed, Addendum 3 §3)\nFlagged pairs (model-assisted screen) are not where the models degrade most; kept as reported.",
+      "sha256": "9df7e5555f6e6b021d2093f9811b8dfc8a275ee19fb106ac42e1e638f4f60ad0"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 211,
+      "last_line": 213,
+      "classification": "correction",
+      "assessment": "Requires explicit lack of human calibration of automated judgments and remaining validity limits; Section 4.2 / 5.3.",
+      "excerpt": "### What remains open without humans (to be written in the limitations)\nThe equivalence judgements are automatic (an embedding model and language-model judges, ours and IFM's); none has been calibrated\nagainst human dialect speakers in this study. The resource's own human translation/review process is the only human validity evidence.",
+      "sha256": "078f260749d3dec7087da737eb224cc641346b04045ecaa40f243d84d7b127a0"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 215,
+      "last_line": 216,
+      "classification": "status",
+      "assessment": "Claimed local freeze; retain conflicting timing without independent certification.",
+      "excerpt": "Code freeze for this addendum: s10_fidelity.py, s11_aradice_score.py, run_layer2_4.sh and data/aradice_splits.json are committed\nbefore the job is launched; the analysis script for L1/L2/L4 is scripts/validity_analyze.py, sha256 = 2ec539c64b570514e7fe8cfbd44fa6eaf9d0eda36918c4a6445d09ad84bed410, frozen 2026-11-07 ~03:20 local (fidelity embedding job started 03:08; no L2/L4 output existed; L1 uses only already-seen confirmatory scores and the published exclusion list).",
+      "sha256": "67bf9be9947235c629ee9e82d466d476049b0060c577d78196ef7ea494641330"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 218,
+      "last_line": 227,
+      "classification": "correction",
+      "assessment": "Execution reports embedding similarity confounded with dialect distance; limits diagnostic interpretation; Section 4.2.",
+      "excerpt": "---\n## Addendum 5 (dated 2026-11-07, 05:45 local; execution note for Addendum 4 — no rule changed)\n- L1 run 03:20 (before L2/L4 outputs existed), L2 run 03:38 (fidelity.csv complete; AraDiCE ALLaM in progress, not read), L4 run 05:35\n  (all four aradice_scores files complete, 6,000 rows each). validity_analyze.py unchanged (2ec539c6…).\n- Outcome: L1 ≤ 1.1 pp change everywhere; L2 top-tercile retention ≥ 2/3 for MAG/SYR/EGY in 3/4 models, < 2/3 for KSA/UAE; L4 replicates\n  (all CIs exclude 0; EGY ΔP1 −11…−17, LEV −6…−14). Reading in results/validity/VALIDITY_SUMMARY.md.\n- Post-hoc note recorded for transparency: the L2 rule treated embedding similarity as \"fidelity\"; it also measures dialectal distance.\n  This confound was not anticipated in Addendum 4. The rule is applied as written (conservative against the dialect hypothesis) and the\n  confound is stated in the paper; no alternative rule is introduced after the fact.\n- Decision (§6 + Addendum 1 §B): proceed to a limited-claims draft (Findings via ARR). Claims restricted to what survives all layers.",
+      "sha256": "71abdd67c613887d19ed7a6a2a095135b22aca23bbde8c5ba7101012b527bef1"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 230,
+      "last_line": 241,
+      "classification": "correction",
+      "assessment": "Revises automatic-validity claims, interval/reporting language, P1/P3 scope and AraDiCE machine-translation plus human-post-editing provenance; Sections 3.1, 4.2, 4.4, 5.3.",
+      "excerpt": "---\n## Addendum 6 (dated 2026-11-07, after external review #7; wording rules only, no analysis changed)\n- Claims use \"persisted across two resources and after the specified automatic sensitivity analyses, with undetected meaning differences\n  possibly contributing\" — never \"translation does not explain it\", never \"model-independent\", never \"content-controlled\", never \"human audit\".\n- Non-significant differences are \"not detectably different on this sample\"; 80-key results always carry their CIs (MAG ΔP1 after exclusion:\n  +12/−8/−17/−25 pp, CIs ≈ ±40 pp). The similarity-tercile rule is descriptive, not causal (similarity may track dialectal distance and difficulty).\n- AraDiCE is machine translation with human post-editing (Mousi et al. 2025), not human translation; it replicates EGY/LEV only (no MAG).\n- \"Equal reliability\": P1 descriptive; S4 operational; P2 equal target coverage; all over option-letter scores, not free-form abstention.\n- Positioning: measuring reliability transfer across dialectal phrasings and what per-dialect calibration repairs at what cost; cite WACL 2025\n  (dialect-ID calibration) and Jones et al. 2020 (selective prediction and group disparity). α=0.1 null stays visible in the main text.\n- Paper structure (doc §20): confirmatory results + S4 + AraDiCE + calibration trade-off in the body; internal router and representation\n  interventions in appendices; the pilot described as development only.",
+      "sha256": "1a79fa8701537c4d2ccd47a9885529d63c6d0880828ab178f3f76bc8518bd74b"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 244,
+      "last_line": 245,
+      "classification": "context",
+      "assessment": "Date/status of new exploratory diagnostic.",
+      "excerpt": "---\n## Addendum 7 (dated 2026-11-07, ~06:45 local; written AFTER the confirmatory results were seen and BEFORE any quantity below was computed) — exploratory diagnostic of the sources of the reliability cost",
+      "sha256": "6fbb1c03811c0a2e177ffeea1cf598b33e6212175b93c59dacef5339b84b26a4"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 247,
+      "last_line": 249,
+      "classification": "correction",
+      "assessment": "Explicitly prevents post-results freeze being treated as unseen-data confirmation; Methods 3.5 and Appendix G.",
+      "excerpt": "Status: **exploratory** (the data have been analysed under Addenda 1–5; freezing this addendum fixes the analysis before its numbers are\nseen but does not restore an unseen-data status). Motivated by external review #8 (2026-11-07). The paper labels every result of this\naddendum \"exploratory; specified after the confirmatory results were seen and before computation\".",
+      "sha256": "27d4901ba46b77829e32e4ac48c0108a31c130496eb89987566d0fda98c74c17"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 251,
+      "last_line": 255,
+      "classification": "correction",
+      "assessment": "Restricts decomposition to non-additive descriptive views rather than causal partition; Section 4.3.",
+      "excerpt": "### 7.1 Purpose and interpretive limit\nThree descriptive views of the dialect reliability cost: (a) lower accuracy; (b) failure of threshold transfer (an MSA-chosen threshold\napplied to a dialect); (c) weaker ranking of correct above incorrect answers by the confidence score. They are **diagnostic views, not\nadditive causal components**: no fraction of the gap will be attributed to a source, and failure of threshold transfer is not by itself\nevidence of probability miscalibration (difficulty and confidence distributions may shift together).",
+      "sha256": "8890e086b3580dd625d9b953f10b17d68be1978ce72a9a069e863ecf1131adfd"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 257,
+      "last_line": 260,
+      "classification": "specification",
+      "assessment": "Diagnostic inputs and calibration/test separation.",
+      "excerpt": "### 7.2 Data and score\nConfirmatory test keys (1,420) for all estimates; calibration keys (808) for thresholds; confidence s = p_max (as in every analysis);\ncorrectness from the letter-logit prediction; four models; varieties MSA, EGY, SYR, KSA, UAE, MAG (ENG in the CSVs, not in the figure).\nUncertainty: paired bootstrap over test keys, B = 2000, numpy default_rng(0), percentile 95% CIs; thresholds held fixed.",
+      "sha256": "b222e4cc055f3cbb5127fa3d4259f418b6b9af8631983859a8b956724b732a98"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 262,
+      "last_line": 275,
+      "classification": "specification",
+      "assessment": "Diagnostic definitions D1–D5; later reading rules qualified at 391.",
+      "excerpt": "### 7.3 Quantities (per model × variety, on test)\n- **D1 AUROC** of s for correctness (Mann–Whitney; ties count ½): discrimination of the confidence score within the variety.\n- **D2 AUGRC** (Traub et al. 2024): area under the generalized risk–coverage curve, GR(c) = (#errors among the ⌈c·n⌉ highest-confidence\n  items)/n; computed as the mean of GR over the n empirical coverage steps. Lower is better; it combines accuracy and ranking by design\n  and is reported next to the AURC already in P1 (no new AURC computation).\n- **D3** paired differences (variety − MSA) of AUROC and AUGRC with CIs.\n- **D4 S4 extension (variety-specific threshold):** for r* ∈ {0.15, 0.20, 0.25, 0.30} (primary 0.20), τ_v is chosen on the calibration\n  items of variety v by the S4 rule (lowest confidence whose cumulative calibration risk ≤ r*) and applied to the test items of\n  variety v. Reported with CIs: answered fraction and realised risk at τ_v; the **recoverable contrast** answered_v(τ_v) − answered_v(τ_MSA)\n  (what re-thresholding alone changes for that variety); the **residual gap** answered_v(τ_v) − answered_MSA(τ_MSA) (the gap that remains\n  when each variety has its own threshold at the same target). τ_v from 808 items is itself noisy; the realised risk at τ_v on test says\n  whether the dialect-chosen threshold holds the target.\n- **D5 Figure \"Diagnostic views of the reliability cost\"**: one row per model, three panels — accuracy; AUROC with CI; answered fraction\n  at r* = 0.20 under τ_MSA and under τ_v with realised risk annotated. This figure enters the main text; S1 and S3 move to the appendix.",
+      "sha256": "74469684576f851f4cb1836de498fb700a2dfdc64103ee62707d49fd6ce616a0"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 277,
+      "last_line": 286,
+      "classification": "context",
+      "assessment": "Earlier diagnostic reading rules, including upper-bound language later withdrawn at 391.",
+      "excerpt": "### 7.4 Reading rules (fixed now)\n- ΔAUROC CI excluding 0 and negative → \"the confidence score ranks correct answers less well in this variety\"; CI including 0 → \"not\n  detectably different on this sample\"; magnitudes and CIs reported either way. A negative ΔAUROC is an **upper bound** on discrimination\n  loss, because undetected meaning changes (gold answer no longer valid) register as errors whatever the confidence.\n- D4: residual-gap CI excluding 0 → \"re-thresholding alone does not remove the operational gap\"; the recoverable contrast is reported as\n  is, with no percentage attribution across sources.\n- Whatever the outcome, **no further analysis is added on its basis**. The MSA-confidence selection diagnostic proposed in review #8 is\n  deferred (not conditional on these results, not run).\n- Code: scripts/diag_analyze.py, frozen before execution; sha256 recorded in the freeze line below. Outputs: results/diag/{D1_D2_discrimination.csv,\n  D4_variety_threshold.csv, DIAG_REPORT.md, diag_figure.(png|pdf)}.",
+      "sha256": "23f4f00c39022db2029f6217c9da6f6d61c9a036459931453f9ee66dc58fc187"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 288,
+      "last_line": 289,
+      "classification": "context",
+      "assessment": "New robustness addendum, not equivalence validation.",
+      "excerpt": "---\n## Addendum 8 (dated 2026-11-07, ~06:45 local; written BEFORE any scoring under permuted option order or any generation was run) — measurement robustness: option order and answer extraction",
+      "sha256": "d997a6465d27d5fa9ce429f4d26a5c1cd64f78bdac56c60ac78dfffe1272f2e3"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 291,
+      "last_line": 293,
+      "classification": "specification",
+      "assessment": "Measurement robustness question.",
+      "excerpt": "### 8.1 Question\nWhether the dialect gaps depend on (i) the position of the options (position bias of letter-logit MCQ scoring) and (ii) reading the answer\nfrom letter logits rather than from generated text. This is a check on the measurement, not on content validity.",
+      "sha256": "9a085f82fe2f007afc19154bba0b564efbb8944be569a5b1b5f5b8243e959be7"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 295,
+      "last_line": 311,
+      "classification": "amendment",
+      "assessment": "Adds rotation/generation design and clarifies that G2 changes both prompt and extraction; Section 4.4 / Appendix D.",
+      "excerpt": "### 8.2 Design (fixed)\n- **Subset:** 500 keys drawn uniformly without replacement from the 1,420 confirmatory test keys with numpy default_rng(20261107);\n  stored in data/robust_keys.json (sha256 logged in PILOT_NOTES). Power: paired Δacc SE ≈ 2–3 pp, so small UAE/KSA gaps may not be\n  resolvable; the subset is for stability of the MAG/SYR/EGY pattern and for the order-sensitivity rates.\n- **Orderings:** k = 0, 1, 2, 3 cyclic shifts — the option at original index i is displayed at position (i + k) mod 4 with the gold index\n  shifted accordingly; the three MSA (or ENG) shots keep their original order; prompt template, truncation and letter-logit scoring exactly as\n  scripts/s9_score_confirm.py. k = 0 is re-scored in the same run (it also yields a re-run reproducibility rate against confirm_scores_*.csv).\n- **Varieties/models:** all seven varieties, four models; 500 × 7 × 4 = 14,000 rows per model (scripts/s12_robustness.py; resumable).\n- **G1 (all four models):** from the identical k = 0 prompt, greedy decoding of ≤ 8 new tokens; extraction: regex `^\\s*\\(?([A-D])(?=[\\s.):،]|$)`\n  on the generated text → letter, else \"unextractable\". Reported per variety: extractable rate, agreement with the letter-logit prediction,\n  accuracy of the generated letter; paired Δ vs MSA. (Expected to be close to the logit decision for base models — reported as such.)\n- **G2 (ALLaM-7B-Instruct-preview only — the only instruction-tuned checkpoint; Fanar-1-9B and gemma-2-9b have no chat template, and Qwen3-8B-Base's tokenizer ships one but the checkpoint is not chat-tuned):** the same k = 0 prompt text as the single user\n  turn through the tokenizer's chat template, greedy ≤ 32 new tokens. Extraction rules in order: (1) the G1 regex at the start of the\n  response; (2) `الإجابة(?: الصحيحة)?(?: هي)?\\s*[:：]?\\s*\\(?([A-D])\\b` or `[Aa]nswer(?: is)?\\s*[:：]?\\s*\\(?([A-D])\\b`; (3) exactly one of the four\n  option texts (whitespace-normalised) occurs in the response; (4) else \"unextractable\". The first-step letter log-probabilities under the\n  chat template are recorded as well (letter-logit under the chat condition). G2 differs from the measurement in two respects at once\n  (template and decoding): it is a usage-validity check, not a decoding isolation.",
+      "sha256": "7bc60c831373ffe774ef45c743a84c973d3719c3eab1dbecf1cdb487a15adf5e"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 313,
+      "last_line": 323,
+      "classification": "specification",
+      "assessment": "New robustness quantities; P3 interpretation later withdrawn.",
+      "excerpt": "### 8.3 Quantities (per model × variety, subset; paired key bootstrap B = 2000, default_rng(0))\n- **R1 order-sensitivity rate** OSR_v: fraction of keys whose predicted option (by content) is not identical under the four orderings; Δ vs MSA\n  with CI. Also the accuracy of the content-level majority vote across orderings (ties → the k = 0 prediction).\n- **R2 gap stability:** Δacc_k(v) and ΔP1_k(v) (P1 at the MSA-matched risk, §3, computed within ordering k on the subset) for each k; the\n  order-averaged gap with CI. Reading rule: \"order-robust\" if the order-averaged gap's CI excludes 0 and the four per-order gaps share its sign;\n  otherwise \"order-sensitive\" (reported as such).\n- **R3 S4 at the original τ_MSA** (r* = 0.20, from calibration under k = 0, as in CONFIRM_REPORT): Δanswered_k(v) per ordering and\n  order-averaged (the threshold is fixed from the original ordering; stated).\n- **R4 P3 decomposition (descriptive):** answer-change rate dialect-vs-MSA within the same ordering (as P3) compared with (a) the within-variety\n  across-order change rate (k = 0 vs k = 1 prediction, the position-noise floor) and (b) the answer change computed on majority-vote predictions.\n- **R5 generation agreement** (G1, G2) as in §8.2, with the G2 unextractable rate per variety reported as a quantity in its own right.",
+      "sha256": "b7280d16079c4df80707f3af9056ee793802082ddb75c4e9f3c3c1c1006a307a"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 325,
+      "last_line": 328,
+      "classification": "specification",
+      "assessment": "Prospective reporting rules for robustness.",
+      "excerpt": "### 8.4 Reporting\nAll quantities reported whatever their direction, with CIs; subset power stated; no further orderings, decoding settings or models added on\nthe basis of these results. Scoring code scripts/s12_robustness.py and data/robust_keys.json are committed before the job is launched;\nthe analysis script scripts/robust_analyze.py is frozen (sha256 in PILOT_NOTES) before any output of the job is opened.",
+      "sha256": "0a5ac29cf622f3d34616360befbd257a8a0a141286d124577c486cad708bdc3c"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 330,
+      "last_line": 330,
+      "classification": "status",
+      "assessment": "Diagnostic code hash and claimed freeze.",
+      "excerpt": "Freeze line (Addendum 7): scripts/diag_analyze.py sha256 = 9337bf5b9b2b83be0f764a56f22103fb01f59c2c96e9d6a7f5212190893fc7f9, frozen 2026-11-07 ~06:55 local, before execution; results/diag/ did not exist.",
+      "sha256": "108586c942f13f22470cd3b8b66597d0216b5942fbcc75ab0e1e18d4edd6dffa"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 332,
+      "last_line": 335,
+      "classification": "correction",
+      "assessment": "Records pre-launch correction of G2 wording; no pure decoding isolation; Section 4.4.",
+      "excerpt": "Freeze line (Addendum 8): data/robust_keys.json sha256 = 0b9697c028cfd87280b0bb2280287ce0b8b03df40f5382017d762a188f23929d (500 keys, seed 20261107);\nscripts/s12_robustness.py sha256 = 5306e881969ee1c5eab067af3dd438fac3adf3504d61e38d595a4dfd77d8df9b (k=0 prompts verified byte-identical to\ns9_score_confirm.py for all 3,500 rows before launch); scripts/run_robust.sh; job launched 2026-11-07 ~07:25 local. G2 wording above corrected\nbefore launch (Qwen3-8B-Base tokenizer template noted). robust_analyze.py to be frozen before any output is opened.",
+      "sha256": "3a16e79913a119a782a423127e3a873e83dbf355c559346052e84a718e54a7b6"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 338,
+      "last_line": 339,
+      "classification": "context",
+      "assessment": "Date/status of sensitivity addendum.",
+      "excerpt": "---\n## Addendum 9 (dated 2026-11-07, ~17:50 local; written AFTER reviews #9 and #10 and BEFORE any quantity below was computed) — final verification package",
+      "sha256": "cbcfeac2c799c94bd01ec41d7b1c3d4870e6ea60e211a260dba635317c9d4765"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 341,
+      "last_line": 342,
+      "classification": "correction",
+      "assessment": "Explicit exploratory status and requirement to retain original intervals beside new intervals; Methods 3.5.",
+      "excerpt": "Status: sensitivity and verification analyses on already-analysed data; **exploratory/sensitivity, specified before computation**. Nothing here\nreplaces a pre-registered estimate: each new interval is reported NEXT TO the original fixed-calibration interval, whatever its width.",
+      "sha256": "16113b1f72d75038ade84d2d215cf91d38d383209961e20ebb76419d9cf14b57"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 344,
+      "last_line": 355,
+      "classification": "specification",
+      "assessment": "New calibration/test resampling protocol, supplementary to original intervals.",
+      "excerpt": "### 9.1 Calibration sensitivity (double resampling with threshold re-selection)\nFor each of B = 1000 iterations (numpy default_rng(1)): resample the 808 calibration keys with replacement and, independently, the 1,420 test\nkeys with replacement; all varieties of a key travel together (pairing preserved). In each iteration re-apply the SAME rules as the frozen\nconfirmatory code to the resampled calibration keys — S4 threshold τ (lowest confidence whose cumulative calibration risk ≤ r*; τ = 1.01 → nothing\nanswered, when no confidence meets the target), the variety-specific τ_v (Addendum 7 D4), and the conformal q̂ (⌈(n+1)(1−α)⌉-th smallest\nscore) — then evaluate on the resampled test keys. Quantities (per model × variety): S4 answered fraction, Δanswered vs MSA and realised risk\nat r* = 0.20; D4 answered(τ_v), realised risk(τ_v), recoverable contrast and residual gap; P2 coverage under the MSA q̂ (α = 0.30), Δcov vs MSA,\nset size under own q̂ and the size ratio. Report: percentile 95% intervals side by side with the original (test-only bootstrap, calibration\nfixed) intervals and the ratio of widths. Reading rule: an original conclusion is \"calibration-robust\" when the double-resampling interval\nstill excludes 0 (or 1 for ratios); otherwise it is reported as \"sensitive to the calibration sample\" — no re-interpretation beyond that.\nFor the rotation subset (Addendum 8 R3): the same double resampling (calibration keys → τ; the 500 subset keys with their four orderings as one\nunit → Δanswered per ordering and order-averaged).",
+      "sha256": "575c229ffa22f2ae704ed37ad9118f9d309af036b7a195dfb81a79d68cc2ce94"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 357,
+      "last_line": 362,
+      "classification": "specification",
+      "assessment": "New re-scoring diagnostic; original inference precision remains unavailable.",
+      "excerpt": "### 9.2 Re-run reproducibility diagnostic (Addendum 8 k = 0 vs confirmatory scores)\nOn the 500 × 7 cells per model: (a) share of cells with a different prediction; (b) distribution of the top-two letter log-probability margin\n(from the confirmatory logits) in the disagreeing cells vs all cells — median and the share with margin < 0.05 nats; (c) the per-variety Δacc\nand ΔP1 (k = 0, subset) computed from the confirmatory scores vs from the re-run, and the maximum absolute difference; (d) S4 answered fraction\nat the original τ from both runs. Reading: differences concentrated at near-ties and gap estimates within the bootstrap noise = numerical\n(bf16/MPS batch-composition) non-determinism; anything else is reported as unexplained.",
+      "sha256": "ef89a9c1ca4e34d38b21724a49b5a24fa7e8495be25ac2f4035bf96a5074f9c5"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 364,
+      "last_line": 368,
+      "classification": "specification",
+      "assessment": "New paired rotation comparison; interpretation described as comparison perturbation.",
+      "excerpt": "### 9.3 R4 paired comparison (Addendum 8)\nPer model × dialect, per key: I₁ = [prediction under the dialect ≠ prediction under MSA, k = 0] and I₂ = [prediction under the same variety\nat k = 0 ≠ at k = 1]; D = I₁ − I₂; mean D with a key-bootstrap 95% CI (B = 2000, default_rng(0)); also D′ with I₂ taken from MSA's own\nrotation change. Reading: CI including 0 or negative → \"dialect-vs-MSA change is not larger than the change under one option rotation\";\npositive and excluding 0 → \"larger\", reported as such. This is a comparison perturbation, not a subtractable noise component.",
+      "sha256": "a4c80aca4ce518c2f92b247dc13e3d8e69d5605535341fb4f6119986aa0b3e7e"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 370,
+      "last_line": 373,
+      "classification": "amendment",
+      "assessment": "Explicitly labels distance-to-target summary as already computed post hoc; observed range is not a guarantee; Section 4.3.",
+      "excerpt": "### 9.4 D4 distance-to-target table (post-hoc descriptive, computed 2026-11-07 ~17:30 before this addendum from the existing D4 output)\nPer cell at r* = 0.20: |realised risk − 0.20| under τ_MSA vs under τ_v, whether the cell moved closer, and the answered fractions under both.\nAlready observed: 11/20 cells closer; cells with risk > 0.24 under τ_MSA: 4 → 0; mean distance 0.029 → 0.017. Reported with coverage, labelled\npost hoc; the ±0.04 range is an observed range, not a pre-specified tolerance or a guarantee.",
+      "sha256": "c3824c38e07b48d88a0e8c9b441588b11225b57dc65c293671b1087abbb45b29"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 375,
+      "last_line": 381,
+      "classification": "amendment",
+      "assessment": "Defines separate computational check and distinguishes it from a human audit; Appendix C.",
+      "excerpt": "### 9.5 Independent computational check (not a human audit)\nA written definition of P1, S4 and P2 (docs/METRIC_DEFINITIONS.md) is handed to a separate implementation (a fresh agent that is not shown\nscripts/confirm_analyze.py or results/confirm/). It recomputes, per model: the S4 τ at r* ∈ {0.15, 0.20, 0.25, 0.30}, the conformal q̂ at\nα ∈ {0.20, 0.30}, P1's MSA-matched risk and per-variety answerable fractions, S4 answered fractions and realised risks, P2 coverage and set sizes,\nand the per-key answered/covered indicators. Comparison at the level of thresholds, denominators and per-variety values (tolerance 1e-9 on\nthresholds, 1e-6 on fractions); any discrepancy is reported and resolved against the written definition. Named in the paper as \"a computational\ncheck by an independent implementation\", not as an audit.",
+      "sha256": "21213699567834934c0b8bd852f4c5cf7898922df552c478dbd26301a861bd09"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 383,
+      "last_line": 385,
+      "classification": "status",
+      "assessment": "Code location and freeze claim.",
+      "excerpt": "### 9.6 Code\nscripts/sens_analyze.py (9.1–9.4) frozen before execution; sha256 in the freeze line below. Independent implementation: scripts/indep_check/\n(written by the separate agent) with its own hash recorded after the comparison.",
+      "sha256": "6ff81f6d9c3acbb4497d849366c578a067250033a45eead02fb6a597f340bc14"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 387,
+      "last_line": 389,
+      "classification": "status",
+      "assessment": "Recorded execution order and connection interruption.",
+      "excerpt": "Freeze line (Addendum 9): scripts/sens_analyze.py sha256 = 3973de301651a08a19eb5b0e968742655e0a43f36d6eb5b87439ac6ab944584b, frozen 2026-11-07 ~17:55 local before execution; results/sens/ did not exist.\nExecution note: the Mac link dropped at ~17:50 local; §9.1 (confirmatory part) and §9.4 run first on the local mirror of the confirmatory\nfiles (identical hashes); §9.1b, §9.2 and §9.3 need the robust_scores files from the Mac and run when the link returns, with the same frozen script.",
+      "sha256": "79cdd7d33eb1a386518b2c02c5edefd6655844e9700f017d92a12e8b3b49fb8b"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 391,
+      "last_line": 411,
+      "classification": "correction",
+      "assessment": "Withdraws guarantee-restoration, equal-achieved-risk and AUROC upper-bound/no-threshold claims; narrows rotations, calibration explanation and independence wording; Sections 3.6, 4.3–4.4, 5–6.",
+      "excerpt": "### 9.7 Wording rules adopted from reviews #9 and #10 (binding; extend Addendum 6)\n- Never \"repairs/restores the guarantee\"; distinguish an empirically targeted threshold, a statistical guarantee with a stated procedure, and\n  the marginal conformal coverage guarantee under its assumptions. Per-dialect adaptation \"reduces some failures of reliability transfer;\n  where the transferred threshold was already near target it mostly trades answers for small changes in risk; a gap in answered fraction or\n  set size remains at the targets studied\". The \"±0.04\" figure is an observed range, not a tolerance or a guarantee.\n- D4 compares policies at the SAME NOMINAL TARGET, never \"at equal risk\" (the descriptive risk matching is P1); realised risk is shown next to\n  the answered fraction.\n- No \"no threshold restores parity\" from AUROC; \"re-selecting the threshold with the policy tested did not remove the efficiency gap at the\n  operating point studied\". No \"upper bound\" on discrimination loss; \"the interpretation of the AUROC difference remains affected by pair and\n  label validity\".\n- Order robustness: \"the gaps persist under the four cyclic rotations\" (not \"do not depend on option order\"; no claim about all permutations\n  or the absence of interaction). P3 vs rotation: \"answer change alone does not identify dialect-specific instability, because one option\n  rotation produces comparable or larger change\" (a comparison perturbation, not a subtractable noise floor); order-sensitivity rise in\n  dialects is a secondary correlational result.\n- Calibration-sample variability: \"a possible explanation\", never \"shown to be\".\n- Every count is attributed to one named metric; no blanket \"19–20 of 20\".\n- AraDiCE replicates EGY/LEV only; dialect names instead of \"near/distant\"; \"graded by embedding similarity to MSA\" is a secondary result.\n- \"A computational check by an independent implementation\", never \"audit\"; reviews by language-model sessions are not independent referees.\n- Central narrative: applying an MSA-calibrated answer policy to dialectal versions changes coverage and risk; threshold adaptation brings the\n  empirical risk toward the target where transfer failed badly, at a cost in coverage; confidence indicators and robustness tests show the\n  limits of that adaptation.",
+      "sha256": "fa22cc13303b5c6d289052c757aef300bfd04eba209a257691f60fe2906ec4ba"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 414,
+      "last_line": 415,
+      "classification": "context",
+      "assessment": "Later Addendum 10 status.",
+      "excerpt": "---\n## Addendum 10 (dated 2026-11-08, ~01:30 local; written after external review #11 of draft v0.1 and BEFORE computation) — two small supplements from stored outputs",
+      "sha256": "34170388ba6d0e475212fed74a1b0bf56c734e02bcb36ce55256e79f64c04c70"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 417,
+      "last_line": 423,
+      "classification": "amendment",
+      "assessment": "Separates higher-than-MSA risk from target exceedance; comparisons remain exploratory; Section 4.3 and Table A8.",
+      "excerpt": "### 10.1 Risk differences and target exceedance with uncertainty (supplements §9.1)\nFor S4 at r* = 0.20, per model × dialect: (a) the paired realised-risk difference vs MSA, Δrisk = risk_v(τ) − risk_MSA(τ), with (i) the\nfixed-calibration test bootstrap (B = 2000, default_rng(0); already in CONFIRM_SUMMARY, re-derived here) and (ii) the §9.1 double resampling\n(B = 1000, default_rng(1)); (b) exceedance of the target: the realised risk of the dialect under τ_MSA against 0.20, with the same two\nintervals. Reading rules: \"higher risk than MSA\" only where the Δrisk interval excludes 0; \"exceeds the target\" only where the lower bound\nof the realised-risk interval is above 0.20; point estimates above 0.20 are reported as such, separately. The two questions are kept apart\nin every statement (abstract, introduction, conclusion).",
+      "sha256": "25608ad3f5954ce878c9d5b2665662861bd376ca70bb4d8a7dea1a331674d26f"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 425,
+      "last_line": 431,
+      "classification": "specification",
+      "assessment": "Generated-answer selective-risk supplement; aggregate equality is not per-item identity; Section 4.4.",
+      "excerpt": "### 10.2 Selective risk of the generated answers on the set the original threshold accepts (supplements Addendum 8 G1)\nOn the 500-key subset, k = 0, per model × variety: items accepted by the original τ_MSA (r* = 0.20, from calibration k = 0); among them,\nerror rate of the letter-logit answer vs error rate of the G1 generated letter (extraction rule 1; unextractable counted as an error), with\nthe paired difference and a key-bootstrap CI (B = 2000, default_rng(0)); also the accepted fraction. Reading: if the paired difference's\ninterval includes 0 (or is small relative to the dialect gaps), the S4 statements carry over to the generated answers on this prompt; if not,\nS4 is stated for the letter-logit policy only. Code: scripts/supp_analyze.py, frozen (sha256 below) before execution.\nFreeze line (Addendum 10): scripts/supp_analyze.py sha256 = 9d737d2020db161b62da7c3b531af045cd20ef599173871abbf1ceca545f5492, frozen 2026-11-08 ~01:35 local before execution.",
+      "sha256": "87e3efafff7577b43deddd8d4314651ee20b540bc50d4d13acb6b3b85e0463d8"
+    },
+    {
+      "file": "ANALYSIS_PLAN.md",
+      "first_line": 433,
+      "last_line": 439,
+      "classification": "correction",
+      "assessment": "Corrects Addendum 4 clock and bootstrap-mean centres; current Methods 3.5 / Appendices A and C retain original history.",
+      "excerpt": "## Erratum (dated 2026-11-08, ~11:00 local; no rule or analysis changed)\n- The header of Addendum 4 reads \"dated 2026-11-07, ~23:50 local\". The project log (PILOT_NOTES_addendum_2026-11-05_07.md, \"Pivot to\n  automatic validity layers (2026-11-07, 03:00–03:30 local)\") and Addendum 5 (execution note, 05:45 the same morning) place its writing\n  at 03:00–03:30 on 7 November; \"~23:50\" is a clock error. The header is left as written; this note is the correction.\n- The released confirmatory result files store the mean of the bootstrap differences in the columns d_answerable, d_answered and d_cov.\n  From manuscript v0.5 the point estimates of these contrasts are the sample differences (e.g. answerable(v) − answerable(MSA)); the\n  percentile intervals are unchanged. Found in the external review of draft v0.4; see Appendix C of the manuscript and RELEASE_NOTES §12.",
+      "sha256": "10930c26914dcd157fe8dd5aabcde08157edd479cd778ca645e0d6486a85bac7"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 1,
+      "last_line": 1,
+      "classification": "context",
+      "assessment": "Log title.",
+      "excerpt": "# Arabic-Dialect-Abstention — pilot log (started 2026-11-04)",
+      "sha256": "62e0a2b5f548ecdbe2cd9c64c6cb77c6b6b88a6a6fd667e7067a7a1bd8c0de51"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 3,
+      "last_line": 5,
+      "classification": "context",
+      "assessment": "Original exploratory purpose, not current causal claim.",
+      "excerpt": "## Purpose\nEarly go/no-go tests for a new paper. Candidate hypotheses tested on paired (content-controlled) dialect data,\nno new dataset construction, inference only, Mac (MPS, 137 GB RAM).",
+      "sha256": "cd015934d65eb6eb93334821ae04b749b889d865e38bfee3469cb57097ec0d31"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 7,
+      "last_line": 10,
+      "classification": "specification",
+      "assessment": "Development resource/sampling description.",
+      "excerpt": "## Data\n- MBZUAI/Dialectal-Arabic-MMLU (LREC 2026; CC-BY-4.0): 3,135 MMLU-Redux items × {ENG, MSA, EGY, SYR, KSA, UAE, MAG}; `qid` parallel within `domain`.\n- Pilot subset: 500 keys, stratified by domain, seed 0 (`data/pilot_keys.json`); 3 fixed MSA demonstrations from the complement.\n- Replication set available: QCRI AraDiCE ArabicMMLU-egy/lev aligned to MBZUAI/ArabicMMLU by `ID` (14,455 shared items) — `data/raw_*.jsonl`.",
+      "sha256": "824345e7224031a09a2f905ab8e89fbe02f39934def947ac773ac847ee2f1fa5"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 12,
+      "last_line": 15,
+      "classification": "specification",
+      "assessment": "Development scoring description.",
+      "excerpt": "## Protocol (scoring)\n- Prompt: fixed Arabic instruction + 3 MSA shots + test item; options labelled A–D; score next-token log-probs of letters (\" A\"/\"A\" variants, logsumexp), softmax over 4.\n- Models (local cache): ALLaM-7B-Instruct-preview, Fanar-1-9B (base), Qwen3-8B-Base, gemma-2-9b. bf16, MPS, batch 8.\n- Outputs: `results/scores_<model>.csv` (per item: letter log-probs, pred, correct, p_true, p_max).",
+      "sha256": "dcf8bad3ea9a13a90ec4a088b6c100e7871fd3daf8ed8256bee1777b3f030196"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 17,
+      "last_line": 20,
+      "classification": "context",
+      "assessment": "Early hypotheses; negative evidence and later scope changes retained.",
+      "excerpt": "## Pre-declared signals\n- H1 (uncertainty): MSA-calibrated split-conformal coverage (α=.10) drops ≥3pp on MAG or SYR in ≥2/4 models, and own-dialect (Mondrian) calibration recovers it.\n- H2: confidence does not fall as much as accuracy (Δ(conf−acc) > 0.03 on distant dialects).\n- Secondary: item-level churn, cross-model shared flips, probe transfer, transient correctness (logit lens), mending recovery.",
+      "sha256": "b4d1909a1e9118ef7ae85725b36d41cc0faf1276090c8d9c7f21dfb83b02ae5b"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 22,
+      "last_line": 28,
+      "classification": "status",
+      "assessment": "Initial ALLaM outcomes, including unsupported hypotheses.",
+      "excerpt": "## Results log\n### ALLaM-7B-Instruct-preview (n=500)\n- Accuracy: MSA .558; EGY .542; UAE .558; KSA .514*; SYR .518; MAG .506*; ENG .642 (* paired CI excludes 0).\n- Conformal coverage @MSA-cal: .900–.914 on all dialects (set size grows 2.51→2.84 MAG). H1 NOT supported. α=.05/.20 similar.\n- Δ(conf−acc): ≤ +0.03 (KSA). H2 NOT supported.\n- Churn: answer changed vs MSA on 17% (UAE, EGY) to 23–24% (SYR, MAG) of items; UAE net Δacc = 0 yet 43↔43 flips.\n- Selective prediction: MSA-set threshold transfers; selective accuracy −4pp on SYR/KSA with lower coverage (appropriate abstention).",
+      "sha256": "4835369eb782703b4efe019964ddd2900f9acf25d523a273be09814bcea8fb02"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 30,
+      "last_line": 30,
+      "classification": "status",
+      "assessment": "Continuation marker.",
+      "excerpt": "(continued below as runs complete)",
+      "sha256": "a0ce195acf73938594d1c312d2f70456f85b1f6facb8dffa5cf9cc618ee39fc4"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 32,
+      "last_line": 36,
+      "classification": "status",
+      "assessment": "Initial Fanar observations.",
+      "excerpt": "### Fanar-1-9B (base) (n=500)\n- Accuracy: MSA .584; UAE .576; EGY .546; KSA .544; SYR .538; MAG .500 (−8.4*); ENG .700 (+11.6*).\n- Calibration excellent (ECE .05–.09; mean conf ≈ acc); Δ(conf−acc) ≈ 0 on every dialect → confidence tracks dialect difficulty.\n- Churn vs MSA: 16% (UAE) – 23% (MAG, SYR). Cross-model (ALLaM∩Fanar) shared MSA✓→D✗ flips = 1.5–2.7× chance → partly item-driven, mostly model-specific.\n- Selective prediction at an MSA-set threshold: coverage falls 0.50→0.33 on MAG (abstention disparity) while selective accuracy stays within ~5pp.",
+      "sha256": "f9ad6287905b7132e8feb83eeab730a5df491f96378f1d4f13eab93331bb93a8"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 38,
+      "last_line": 42,
+      "classification": "correction",
+      "assessment": "Narrows conformal-break hypothesis to studied regime; early relative-overconfidence conclusion further revised at 49; Appendix F.",
+      "excerpt": "### Regime-dependence of conformal coverage (both models, cross-fitted bootstrap, Δ vs MSA)\n- α=.10 (sets ≈2.3–2.8/4): no coverage loss on any dialect (sets grow instead).\n- α=.30 (sets ≈1.4): Fanar MAG −9.6 [−13.8,−5.2], SYR −7.3, KSA −7.1, EGY −4.4, UAE −1.8 (ns); ALLaM −2 to −3 (ns), significant at α=.40 (−4 to −6).\n- Set sizes do NOT grow in the informative regime (1.37→1.38): coverage loss is silent. ENG gains +5 to +13 (\"English premium\").\n→ H1 holds only in the informative regime; H2 (overconfidence on dialects) does not hold. Dialect ordering: UAE ≈ MSA < EGY ≈ KSA ≈ SYR < MAG.",
+      "sha256": "21eb459a8cf48593bda88abf85c44504ed5d93ecc801194cf3dcb3b935b2203b"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 44,
+      "last_line": 47,
+      "classification": "status",
+      "assessment": "Initial Qwen3 outcomes.",
+      "excerpt": "### Qwen3-8B-Base (n=500)\n- Accuracy: MSA .632; UAE .606; EGY .576*; KSA .576*; SYR .554*; MAG .500 (−13.2*); ENG .746 (+11.5*).\n- H2 appears here: Δ(conf−acc) = +.05 MAG, +.03 SYR/EGY/KSA → the multilingual model's confidence falls less than its accuracy on dialects (relative overconfidence), unlike Arabic-centric Fanar (≈0).\n- Churn 15–24%; net losses strongly significant (McNemar p<.005 for SYR/KSA/MAG/EGY). Cross-model shared flips 1.5–3.0× chance (3 models).",
+      "sha256": "7d9072ac27ee75c29908436f8356d030480057803794c6e799d77207c632ef89"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 49,
+      "last_line": 53,
+      "classification": "correction",
+      "assessment": "Changes overconfidence interpretation to model-specific, not Arabic-centric versus multilingual; current checkpoint comparison remains bounded, Sections 3.2 / 5.3.",
+      "excerpt": "### gemma-2-9b (base; Fanar's parent) — preliminary on 436/500 keys (run killed at the longest prompts; resume queued)\n- Accuracy: MSA .557; UAE .541; EGY .514; KSA .495; SYR .491; MAG .463 (−9.4); ENG .697 (+14.0).\n- Fanar on the SAME 436 keys: MSA .576 (+1.9 vs Gemma); gaps MAG −9.9, EGY −5.1, SYR −4.6, KSA −3.9, UAE −0.3.\n→ Arabic continued pretraining (Gemma-2 → Fanar, 1T tokens) raises MSA ~2pp but does NOT narrow the relative dialect gap (MAG identical). Mirrors the \"inherited circuit\" finding in the code-switching paper.\n- Δ(conf−acc) small for both Gemma and Fanar (≤ +.03): the relative overconfidence seen in Qwen3 is model-specific, not an Arabic-centric vs multilingual distinction. (Correct earlier wording accordingly.)",
+      "sha256": "bdea69061fd8e99eb074eae99cde21c40591e2b1a3e82e0fd36415a9f4a9e581"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 55,
+      "last_line": 60,
+      "classification": "amendment",
+      "assessment": "Rejects knows-but-fails interpretation and refocuses development intervention; logit-lens implementation later corrected at 82; Appendix F.",
+      "excerpt": "### ALLaM internals — logit lens at the answer position (n=3500 rows)\n- The answer crystallises late: lens accuracy ≈ .25–.30 through L24, jumps to ≈ .55 at L28 (of 32).\n- The MSA−dialect gap in p(correct) is ≈ 0 at every layer ≤ L26 and opens at L27 (MAG +.049 → +.066 at L31; SYR/KSA ≈ +.04–.05; EGY +.03; UAE ≈ 0). The English premium opens at the same layer (−.08).\n- Flip items (MSA✓→D✗) never form the correct decision in the dialect run (p_correct ≈ .2–.3 at L29–31 vs .72–.86 in the MSA run): no late override → the \"knowledge present but not surfaced\" picture (medical-domain paper) is NOT what we see at the last token.\n- \"Transient correctness\" is uninformative here (baseline ≈ 60% even for MSA-wrong items).\n→ Mending sweep refocused on L16,24,26–30 (decision-forming layers), conditions mend vs random, last position.",
+      "sha256": "560c03b37e757b24dc8c5995240d944290b255ee109df3c94e2d3e286184e3ad"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 62,
+      "last_line": 64,
+      "classification": "status",
+      "assessment": "Development probe observations.",
+      "excerpt": "### ALLaM internals — probes\n- Dialect-vs-MSA decodability at the answer position: 92–99% (all layers, incl. final): the model clearly \"knows\" the input is dialectal.\n- MSA-trained correctness probe transfers to dialects with no loss (AUROC .65–.70 at L31 everywhere; weaker than p_max .72–.75 with n=400 training items).",
+      "sha256": "a839a1c23c1e20c7285b51ef2e792cd6c7a26f217fd3874df84d0da3450cef83"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 66,
+      "last_line": 67,
+      "classification": "status",
+      "assessment": "First intervention negative result.",
+      "excerpt": "### Mending (ALLaM, mean-difference vector MSA−D at last position, scale 1.0, L16–30): NULL\n- Δacc within ±0.8pp, indistinguishable from random vectors, 0/37 flips recovered (MAG). ||v|| ≈ 5–8% of ||h||. Second pass (scales 4, 8; reverse control; all positions) queued as run_s8b.sh.",
+      "sha256": "77b9c3f0b2179a6350e3cef7aca32e139f026295c68cd1fa627c02e3a7946087"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 69,
+      "last_line": 72,
+      "classification": "context",
+      "assessment": "Early positive self-routing claim superseded by implementation and comparison corrections at 82/99/104/107.",
+      "excerpt": "### Self-routed variety-aware conformal calibration (pilot, ALLaM L24, numpy, 4 splits) — POSITIVE\n- 7-way variety probe on the hidden state (no labels at test time), routing each item to its variety threshold.\n- α=.30 coverage: MAG .648 (MSA-cal) → .677 (self-routed) vs .680 (oracle labels); SYR .667→.687 (.691); KSA .652→.675 (.674); EGY .690→.709 (.710); ENG sets shrink 1.46→1.17 at nominal coverage.\n→ Label-free restoration of group-conditional coverage; expected to matter more for Fanar/Qwen (larger gaps). Candidate \"method\" contribution.",
+      "sha256": "505dfbdc3dd282c3b3e4a10b64ed4a77c53094dde26714c61b5c1d41918cdbc0"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 74,
+      "last_line": 76,
+      "classification": "correction",
+      "assessment": "Closes mean-direction intervention as unsupported and retains negative evidence; Appendix F.",
+      "excerpt": "### Mending pass 2 (ALLaM, MAG, L27–28, scales 4/8, last position): NULL / harmful\n- mend s=8 @L27: Δacc −3.2pp; reverse s=8 @L27: Δacc +3.2pp with lower agreement-with-MSA and lower p_true → pure perturbation noise, no directional effect. flip-recovered ≤ .23 matched by reverse/random.\n→ A single mean-difference direction (MSA−dialect) at the answer position does not carry the dialect gap. Consistent with: dialect identity is decodable (92–99%) in directions ~orthogonal to the decision. Closed as a method; keep as a negative control in the paper.",
+      "sha256": "4af5ce67af169ec77effb9062e1614f4ec91e596f87434d1a0de06d3fac0602e"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 78,
+      "last_line": 80,
+      "classification": "amendment",
+      "assessment": "Development decision revises candidate claims; not a confirmatory decision rule or current causal conclusion.",
+      "excerpt": "## Decision (2026-11-04, end of pilot day)\nGO: \"Dialect shift as a reliability shift\" — paired behavioral + uncertainty-regime + churn + self-routed variety-aware conformal calibration (+ mechanistic section: where the gap opens, decodability, probe transfer, mending null).\nNO-GO: (i) naïve \"conformal breaks under dialect shift at α=.1\"; (ii) text-level/representation-level normalization as the fix; (iii) \"knows-but-fails\" framing.",
+      "sha256": "c71e36071c639022b485bfb553b63c768605c5248e36e18d09270a3731ef2fd0"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 82,
+      "last_line": 87,
+      "classification": "correction",
+      "assessment": "Fixes double RMSNorm, churn definition, self-router calibration leakage/mismatch and Brier calculation; development only; Appendix F.",
+      "excerpt": "## Corrective cycle after external review (2026-11-04, evening) — Stage A / Stage B\nBugs confirmed from the review and fixed before any re-measurement:\n- s6 logit lens re-applied the final RMSNorm to the last hidden state (280/3500 letter disagreements vs original scores, mean |Δp_true| .037). Fixed in s6_internals.py; ALL calibration/selective analyses below use ORIGINAL scores (s3) only. Lens numbers in the earlier sections are indicative only.\n- \"Churn\" conflated correctness change with answer change. Now reported separately (A4).\n- selfroute.py calibrated thresholds on TRUE labels and routed by PREDICTED labels → optimistic. Replaced by stageB_router.py (grouped 3-way split; thresholds on predicted groups; equal-budget baselines).\n- Brier was partial → multiclass Brier (A5).",
+      "sha256": "379f7c758f848ee15416b257d7abecd2837f55574b7b01a53979581bd7a9f35d"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 89,
+      "last_line": 97,
+      "classification": "status",
+      "assessment": "Corrected Stage A results; cheap-fix interpretation narrowed at 114.",
+      "excerpt": "### Stage A (scripts/stageA_measure.py; B=1000 paired bootstrap over keys; results/stageA/)\n- A1 answerable fraction at the risk MSA attains at 50% coverage (Δ vs MSA, pp):\n  MAG −11 ALLaM [−18,−2] / −28 Fanar [−36,−17] / −29 Gemma2 [−42,−20] / −32 Qwen3 [−40,−23];\n  SYR −10/−20/−19/−18; KSA −7/−15/−17/−11; EGY/UAE ≈ 0 except Qwen3 (−13); ENG +24..+35.\n  Matched risk levels: ALLaM .276, Fanar .176, Gemma2 .260, Qwen3 .184. ΔAURC significant for MAG/SYR/KSA in all four models.\n- A2 set-size ratio (own-threshold, matched coverage) at α=.30: MAG 1.16/1.25/1.21/1.35 (all CIs > 1); UAE ≈ 1.0. Ratio grows with α (≈1.1 at .05 → 1.2–1.4 at .40). Δcov at the MSA threshold, α=.30: Fanar MAG −9.5 [−13.8,−5.2]; Qwen3 MAG −13.4 [−18.2,−8.6]; ALLaM small.\n- A3 calibration efficiency (α=.30, 200 splits, held-out 250): n_cal=50 own-dialect items already give coverage .70–.71 (target .70); n=25 gives .73 (conservative). The label-based fix is cheap.\n- A4 answer change 20–34% (MAG 32–33% in every model) vs correctness change 15–24%; remainder is wrong→other-wrong. A_any .70–.76 vs A_strict .30–.33 (MSA .56–.63).\n- A5 multiclass Brier: MSA .50–.62, MAG .60–.67, ENG .35–.51.",
+      "sha256": "d0944c96741e8ba99523c3cfce7e7581691a82bd4ffb3850ba6a70b5c99a349c"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 99,
+      "last_line": 102,
+      "classification": "correction",
+      "assessment": "Equal-budget development comparison finds no internal-router advantage; Appendix F.",
+      "excerpt": "### Stage B (scripts/stageB_router.py; ALLaM L31; 10 grouped 3-way splits 150/175/175; α=.2/.3)\n- Router accuracy (7-way, R=150 keys×7): internal (hidden L31, LR) .59 < text char-n-gram .63. Confusions MSA↔UAE/KSA, SYR↔EGY/KSA.\n- Coverage at α=.30, MAG: MSA-only .646, pooled .651, oracle Mondrian .667, text router .649, internal router .673, plausible-set .674; split SD ≈ .04 → all within noise; set sizes 1.58–1.69.\n→ On ALLaM the internal router adds nothing demonstrable over a text router or 50-item Mondrian calibration. Fanar/Qwen3 (gaps 10–13pp) are the informative test; internals being recomputed (ADA_LENS=0, BS=2) then stageB runs automatically (run_stageAB.sh).",
+      "sha256": "3b2e03220317d586abe224dad0b53103014e6d367d532ac06c1ec4ae9e403747"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 104,
+      "last_line": 105,
+      "classification": "correction",
+      "assessment": "Drops internal self-routing, mending and knows-but-fails as contributions; later cheap-fix/instability readings also narrowed; Appendix F.",
+      "excerpt": "### Framing after correction\nKeep: \"cost of maintaining equal reliability under dialect shift\" (A1/A2) + instability (A4) + cheap fix (A3). Drop as a claimed contribution: internal self-routing (unless Fanar/Qwen3 show a clear, equal-budget gain), mending, \"knows dialect is harder\". Next gate (not started): blind human audit of 50 items × 5 dialects (meaning/answer/clarity/dialect), pre-allocated splits of the remaining 2,632 items for confirmation.",
+      "sha256": "ce1495601331f04c678c42f4ed130897f2c600d482ccfb7bc611a438997ff0ea"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 107,
+      "last_line": 112,
+      "classification": "correction",
+      "assessment": "Extends no-internal-router-advantage result across tested development checkpoints; limits claim to evaluated variants; Appendix F.",
+      "excerpt": "### Stage B — Fanar (L40) and Qwen3 (L34), 10 grouped splits each; ALLaM extended to 30 splits (20:09 local)\n- MSA-threshold MAG coverage at α=.30: Fanar .604, Qwen3 .537 (target .70); ALLaM .671.\n- Oracle Mondrian: ΔMAG +.095 (Fanar), +.143 (Qwen3); Δworst-dialect +.063 / +.115 (±.02–.03). Pooled: ≈ +.04 only.\n- Text router (char n-gram, acc .63): ΔMAG +.098 / +.134 — ≈ oracle. Internal router (acc .57 / .52): +.105 / +.118. Plausible-set conservative: best worst-dialect coverage at +.02–.04 set size.\n- Set-size cost of restored coverage matches Stage A A2 (MAG 1.38→1.72 Fanar; 1.20→1.74 Qwen3).\n→ Per-variety calibration is necessary and works even with a ~60%-accurate predictor; the internal router is NOT better than a text router → not a contribution. Report as controlled negative. Title/claims updated accordingly (results/stageB/STAGE_B_REPORT.md).",
+      "sha256": "8c68d4a59cd169b049970763f617da12529d0e4eb968c81177805643d1386f34"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 114,
+      "last_line": 119,
+      "classification": "correction",
+      "assessment": "Narrows removes-gap/50-items-suffice/any-predictor claims, fixes grouped splits and distinguishes row budget; Methods 3.6 / Appendix F.",
+      "excerpt": "### After external review #4 (2026-11-04, ~21:00)\n- Accepted: \"removes the gap\" → \"substantially narrows where large; Qwen3 stays at 0.67–0.68 even with true labels; ALLaM nothing to recover\". \"50 items suffice\" → distributional statement (P(|cov−0.70|≤0.05) ≈ 0.52–0.54 at n=50; 0.72–0.78 at n=150–200; Beta(n+1−l,l) reference matches). \"any cheap predictor\" → \"the simple text classifier we tested\". Internal router: \"no consistent practical advantage justifying its cost\" (ALLaM: higher coverage but larger sets).\n- Fixed: A2 cross-fitting now splits KEYS first, bootstraps within fold (no key in both calibration and evaluation); cov@own-thr reported next to size (=0.700). Results unchanged within 0.01 (MAG size ratio 1.16/1.24/1.36/1.21; Δcov Fanar −9.3, Qwen3 −13.3). Stage A report v2 regenerated.\n- Noted as limitations: Stage B CIs = split variability on 500 keys; budget unit = keys; hierarchical dependence of the 7 variants → guarantees only for per-variety true-label calibration.\n- Pre-registered: ANALYSIS_PLAN.md (primary P1–P3, secondary S1–S3, decision rule, code freeze), data/confirmatory_splits.json (404/808/1,420; sha256 f0bfc16b…). Confirmatory scoring started 20:57 (scripts/run_confirm.sh; 4 models, ≈1 day).\n- Human audit package: audit/DAMM_translation_audit_50x5.xlsx (50 pilot keys × 5 dialects, seed 20261104, stratified by MMLU category, blind to model outputs; 20 keys double-rated) + AUDIT_PROTOCOL.md.",
+      "sha256": "5000b4b2501e3328c7e1cebaffe72099e38da9d17044df750b263d6a277b4a11"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 121,
+      "last_line": 124,
+      "classification": "correction",
+      "assessment": "Rebuilds rating templates, denominators and uncertainty counting; corrects freeze wording and adds S4; screen identity later corrected in plan; Methods 3.5 / Appendix E.",
+      "excerpt": "### After external review #5 (2026-11-04, ~23:30)\n- Audit package rebuilt (v2): separate rater files (rater2 sees no rater-1 data), summary denominators = rated rows only, \"unsure\" counted once per pair over Q1–Q4, adjudication by pair id (INDEX/MATCH) with per-check agreement + Cohen's κ; +30 confirmatory-TEST keys (seed 20261106) → 400 pairs / 80 keys; formulas verified against an independent Python computation on synthetic ratings. v1 workbook moved to audit/superseded_v1/.\n- ANALYSIS_PLAN Addendum 1: freeze log with timestamps/hashes (v1 d1b3396d…, v2 8ade05cd…), single non-binary decision rule, interpretation limits (P1 descriptive; new S4 operational threshold chosen on calibration; P2 = equal target coverage; CIs condition on fixed calibration/router), audit v2 definitions and conservative bound (Δ ± f_upper), theory wording (Beta as reference; predicted-group vs true-dialect guarantee).\n- Decision on ordering: human audit may be the last step (sample/policy fixed, raters blind by construction), but no conclusion/manuscript before it completes.",
+      "sha256": "8091e0de602baf5ca7593ab80e024e485ebc7b5f06ad510371bcbdb7f97db492"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 126,
+      "last_line": 137,
+      "classification": "correction",
+      "assessment": "Contains review-6 interpretation limits, plug-in P1 changes and sensitivity-bound repair alongside primary results; Methods 3.5 / Appendix C.",
+      "excerpt": "## Confirmatory test executed (2026-11-05 08:10 local) — pre-registered analysis, frozen code (8ade05cd…), test n=1,420\n- P1 answerable at MSA-matched risk (Δ vs MSA, pp): MAG −24/−20/−27/−18 (ALLaM/Fanar/Qwen3/Gemma); SYR −19/−17/−19/−19; KSA −11/−12/−6/−13; EGY −10/−14/−11/−15; UAE −8/−7/−7/−8. All 20 CIs exclude 0. Ordering as in pilot; ALLaM-MAG larger than pilot.\n- P2 α=.30: Δcov@MSA-thr MAG −8/−10/−13/−8; size ratio at own thr MAG ×1.17/1.25/1.32/1.21 (achieved cov .66–.69); SYR ×1.18–1.23; UAE ×1.08–1.12 (all CIs > 1). ALLaM-MAG own-thr coverage .657 (cal→test transfer imperfect; flag as exploratory).\n- P3 answer change 20–34% (MAG 29–34%), correctness change 14–24%; A_any .73–.78 vs A_strict .30–.34.\n- S4 operational (τ from calibration MSA, r*=.20): MSA realised risk .18–.21; MAG answered −11 to −21 pp AND realised risk .21–.28 in 3/4 models (double penalty).\n- S2: oracle Mondrian +5.1/+10.2/+11.6/+6.8 pp on MAG; text router (acc .638) +2.6/+7.0/+9.4/+6.0 at ≈ oracle set sizes; pooled < half; plausible-set highest but conservative everywhere (MSA cov .75–.79, +0.2–0.3 set size).\n- S1: P(|cov−.70|≤.05) at n=50: .46–.65; n=150: .63–.89; n=400: .73–1.00.\n- Status: pattern confirmed on held-out data; NO final conclusion until the human audit (400 pairs) is in. Outputs in results/confirm/ (CONFIRM_SUMMARY.md). Doc section 17 added (rev 26).\n### After external review #6 (2026-11-05 ~11:30)\n- Doc (rev 27): removed \"≈50 items suffice\" (sections 1, 12), \"content fixed literally\" → \"same question, human-translated; meaning preservation under audit\", \"any loss attributable to surface alone\" → conditional on translation validity, \"model-independent\" → \"recurs across the four models studied\"; P1 table now plug-in Δ (5 cells changed ≤1.4 pp, note added); P2 shows achieved coverages and labels the ALLaM-MAG 0.657 check as exploratory (cal-resampling range 0.63–0.70; swap 0.73 → sampling fluctuation); S4 restricted to cells with paired Δrisk CI > 0 (SYR all four; MAG ALLaM; marginal Qwen3); S2 recovery fractions per model (pooled 63/51/40/46%, router 51/69/81/88%); guarantee wording conditional; audit now 80 keys × 5.\n- ANALYSIS_PLAN Addendum 2 (post-results, pre-audit): version history; sensitivity plan corrected (f/(1−f) bound only for fixed-rule proportions; P1/size-ratio/realised-risk via exclusion + MSA-replacement counterfactual on audited keys; Q3 separate; unsure never valid); reporting rules.\n- Mac link down at the time of these edits; files staged locally and sent to the PI; to be committed to the Mac when the link returns.",
+      "sha256": "e9819cce8b63506f20ad65de48e81adc4a94a3243f17857a6ea4dcf95c0b8dec"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 139,
+      "last_line": 144,
+      "classification": "context",
+      "assessment": "Historical human-audit heading is superseded by plan 167/182; source intervals superseded by seed-0 reconstruction; Section 4.2 / Appendix E.",
+      "excerpt": "## Human audit received and analysed (2026-11-07)\n- Defect rates (rater 1, 400 pairs): basic 0.37 [0.31,0.44] (UAE .44, SYR .40, MAG .35, KSA .34, EGY .33); Q2-invalid 0.08 (MAG .16); Q3 0.34; strict 0.54. Pilot keys .32 vs test keys .45.\n- Agreement: κ Q1 .86, Q2 .36 (yes↔unsure), Q3 .90, Q4 n/a. Third-rater basic .33 on the 150.\n- Flags vs model behaviour (1,600 pair×model): Δacc −4.5 (unflagged) vs −6.2 (flagged); answer change 26.9 vs 27.7%; clustered CI of difference includes 0.\n- Sensitivity on 80 audited keys: exclusion leaves answer change 19–35%, ΔP1 −10…−21, Δanswered −6…−20; MAG Δcov −8.1→−3.8 (noise-level). Counterfactual residual ≈ (1−f). Bound vacuous.\n- Decision: write-up proceeds (limited claims; resource finding prominent; drop \"content-controlled\" as a premise) once rater identity is confirmed. results/audit/AUDIT_RESULTS.md; ANALYSIS_PLAN Addendum 3.",
+      "sha256": "bdfcfd2a9056b31720cd35ba509764f0dc5fb05e19eea1698b4a2e303d8bd582"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 146,
+      "last_line": 149,
+      "classification": "correction",
+      "assessment": "Limits embedding-fidelity interpretation and judges equivalence unresolved; Section 4.2 / 5.3.",
+      "excerpt": "## Automatic validity layers complete (2026-11-07 05:45)\n- L2: cost graded by e5 similarity; top-tercile retention ≥2/3 for MAG/SYR/EGY in 3/4 models; KSA/UAE largely confined to low-similarity items; similarity conflates fidelity and dialectal distance (flag rate by tercile 51/41/19%; Spearman −0.25).\n- L4 AraDiCE (1,400 test): Δacc −3.6…−7.0; answer change 19–26%; ΔP1 EGY −11…−17, LEV −6…−14; Δcov −3…−7; size ×1.02–1.28; all CIs exclude 0.\n- Decision: write-up (Findings), narrowed claim: distance-graded reliability cost, robust for MAG/SYR (mostly EGY), small/fidelity-sensitive for KSA/UAE; equivalence judgements automatic (stated limitation). Doc section 19 (rev 29).",
+      "sha256": "9dabeb2ee35e4cbe6ccd1876647a30a3e884bbaf258272bfcf8c4934de391e9d"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 151,
+      "last_line": 151,
+      "classification": "correction",
+      "assessment": "Corrects AraDiCE provenance to machine translation plus human post-editing and applies wording limits; Section 3.1.",
+      "excerpt": "### Review #7 applied (2026-11-07): wording rules (Addendum 6), doc reading guide + §18/§19 rewording + §20 paper structure (rev 30); AraDiCE = MT + human post-editing; limitations list fixed.",
+      "sha256": "02b45ff89e94047c084dac355c50a4e236e18c47bebaf323fed8947d85d74028"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 153,
+      "last_line": 172,
+      "classification": "correction",
+      "assessment": "Corrects numerical-immunity, equal-budget, additive-decomposition and position/generation interpretations; documents restored stale plan; Methods 3.5–3.6 and Sections 4.3–4.4.",
+      "excerpt": "## Review #8 (2026-11-07, two rounds): diagnostic + measurement-robustness package adopted\n- Reviewer's corrections accepted: numbers not \"immune\" (CIs conditional on a fixed calibration set; code not externally audited); confirmatory\n  MAG figure is 23–32% vs 50% (not \"a fifth vs a half\"); \"equal budget\" = equal calibration keys, not equal cost; similarity analysis does not\n  isolate dialect from translation; the three diagnostic views are NOT additive causal components; one cyclic shift ≠ position balance;\n  letter-only generation on base models is near-tautological; no result-conditional analyses (MSA-confidence selection deferred, not conditional).\n- **Addendum 7 (exploratory diagnostic) and Addendum 8 (measurement robustness) written and frozen ~06:45 local** (ANALYSIS_PLAN v9,\n  versions/ANALYSIS_PLAN_v9_2026-11-07_addenda7-8.md). Freeze hashes: diag_analyze.py 9337bf5b… (v1, kept as diag_analyze_v1_frozen.py);\n  robust_keys.json 0b9697c0… (500 test keys, seed 20261107); s12_robustness.py 5306e881… (k=0 prompts verified byte-identical to\n  s9_score_confirm.py for all 3,500 rows with a stubbed-torch dry run before launch); **robust_analyze.py 61fdd211a88e9063722ce575c708d504645844bfebb72746fc17ff3a2848b829,\n  frozen 06:48 local, smoke-tested on synthetic files only; no robust_scores_*/robust_gen_* file opened.**\n- Diagnostic run 07:05 local (23 s; results/diag/). Outcome (DIAG_SUMMARY.md): ΔAUROC vs MSA negative with CI excluding 0 for MAG and SYR in 4/4\n  models (−0.03…−0.07), EGY 2/4, KSA 2/4, UAE 0/4; AUGRC higher in 20/20 dialect cells. D4 (r*=.20): τ_v restores the risk target (realised\n  0.16–0.24 vs 0.17–0.31 under τ_MSA) and answers FEWER dialect questions (recoverable contrast negative in 17/20); residual gap at equal\n  target −0.04…−0.34, CI<0 in 19/20. Reading: \"variety-specific calibration repairs the guarantee, not the efficiency gap\". Figure v1.1 =\n  title/axis cosmetics only (diag_analyze.py 44acd4a2…), numbers unchanged.\n- Robustness job launched 06:45 local via RUN_JOB.command (job.sh → run_robust.sh → s12_robustness.py; caffeinate; resumable; logs/robust.log);\n  ALLaM ETA ≈30 min scoring + generation; whole chain ≈12–15 h. Terminal window closed after launch.\n- Incident: device_commit_files served a STALE copy for a previously used staged path (ANALYSIS_PLAN.md came back as the 20,603-byte\n  Addendum-4 version); detected by hash check and restored from the versioned copy within one minute. Rule from now on: fresh staged\n  paths per commit and a hash check after every commit.",
+      "sha256": "e08cb6fb2d21ac7c8d08d0de07828b321dba50848d4733995540ce898e2f8f03"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 174,
+      "last_line": 186,
+      "classification": "correction",
+      "assessment": "Interim robustness prompts withdrawal of standalone P3 instability claim; final whole-model results take precedence; Section 4.4.",
+      "excerpt": "## Robustness job — interim run on ALLaM only (2026-11-07 09:25 local; scheduled check-in)\n- Chain healthy: ALLaM ROBUST DONE 08:34 local (score 4,407 s; G1 1,067 s; G2 1,067 s); Qwen3 scoring ≈49% at 09:22. No exit-137 so far.\n- Frozen scripts/robust_analyze.py (61fdd211…, unchanged) run in the device VM on an isolated copy of ALLaM's files only\n  (robust_scores/robust_gen/confirm_scores) → results/robust_interim_ALLaM/ (ROBUST_REPORT.md + R1–R5 CSVs). Final run on all four\n  models will overwrite nothing here; it writes results/robust/.\n- ALLaM outcome: re-run reproducibility 99.1% identical predictions (mean |Δp_max| 0.009). R2: Δacc and ΔP1 order-robust for all five\n  dialects (same sign in 4/4 orderings; order-averaged CIs exclude 0; MAG ΔP1 −0.21 [−.29,−.15], SYR −0.19, EGY −0.13, KSA −0.10,\n  UAE −0.08). R3: S4 Δanswered order-averaged CIs exclude 0 for all five. R1: order-sensitivity rate MSA 0.43 vs dialects 0.46–0.52\n  (ΔOSR CI>0 for EGY/KSA/MAG/SYR; UAE not). **R4: P3 answer change vs MSA (0.23–0.32) is of the same size as the within-variety\n  change under one option rotation (0.24–0.31)** — for this model P3 cannot be read as content-driven instability; it is at the\n  level of position noise. Pending the other three models before any rewording of P3 in the doc/paper. R5: G1 agreement with\n  letter-logit 97–99.6%, unextractable ≤0.8%; G2 (chat template) agreement with raw-prompt logit 82–92%, generated answer = chat\n  first-token argmax 99–100%, unextractable ≤0.4%, generated accuracy under chat 0.53–0.66 with the same dialect ordering.",
+      "sha256": "82e1de217387368a8461912211056f5038e7dbba97d5b2b6f5ab59fd1075144e"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 188,
+      "last_line": 213,
+      "classification": "correction",
+      "assessment": "Withdraws guarantee/AUROC/calibration-cause claims; fixes MAG 3-of-4 to 2-of-4, retracts no-number-changed assertion; reports precision discrepancies and final P3 evidence; Sections 4.3–4.4 / Appendix C.",
+      "excerpt": "## Reviews #9 and #10 (2026-11-07 evening) and the final verification package (Addendum 9)\n- Review #9 corrections accepted: \"repairs the guarantee\" withdrawn; D4 is a same-nominal-target comparison; AUROC does not imply \"no threshold\n  restores parity\" and has no proven upper bound; order check = \"persists under four rotations\"; P3-vs-rotation is a comparison perturbation;\n  ALLaM-MAG 0.657 = possible calibration fluctuation, not shown; 98–99% re-run agreement needs a diagnostic; **numeric error in the expert brief\n  fixed: MAG double penalty is 2/4 (ALLaM, Qwen3 marginal), not 3/4** — the results files were always 2/4.\n- Review #10 accepted: per-cell distance-to-target before/after (computed from the existing D4 output ≈17:30: closer in 11/20; risk>0.24 cells\n  4→0; mean distance 0.029→0.017); calibration sensitivity design constraints; \"computational check by an independent implementation\" (not an\n  audit); our \"nine reviews changed no number\" statement withdrawn; LRE characterisation withdrawn (Findings first on audience/content fit only).\n- Addendum 9 frozen ~17:55 local (plan v10; sens_analyze.py 3973de30…). Run ~18:00 on the local mirror (confirmatory part): S4 Δanswered\n  calibration-robust 19/20 (unchanged), P2 Δcov 20/20, P2 size ratio 20/20 but intervals ≈3× wider (2.7–4.3), D4 residual gap 14/20 (was 19/20;\n  sensitive: Fanar EGY/UAE, Qwen3 KSA/UAE, Gemma EGY/UAE; widths ×2.2–4.5). results/sens/SENS_SUMMARY.md. §9.1b/9.2/9.3 pending the Mac link\n  (dropped ~17:50 local; gemma G1 state unknown until it returns). Independent implementation check (§9.5) launched 18:05 as a separate agent\n  from docs/METRIC_DEFINITIONS.md.\n- Docs: main doc rev 43 (§21 reworded, §22 added, reading guide), expert brief rev 23 (six corrections + §11).\n- Independent computational check (§9.5) complete 18:05 local: P1 identical; S4 (r*≤0.25) and P2 agree to one boundary item; per-key S4 indicator\n  1 mismatch / 39,760, coverage indicator 5 / 39,760; only Fanar r*=0.30 differs materially (τ 0.3757 vs 0.3790; ≤0.011 answered) because the\n  stored lA..lD are rounded to 4 decimals while p_max/p_true carry 5 — an input-precision effect, documented. results/indep_check/INDEP_COMPARISON.md.\n  Release note: store log-probs at full precision and state the tie rule.\n- Draft v0.1 of the manuscript written as a Claude Doc (English; all sections; §5 flagged pending until this check — now cleared; Gemma G1 and\n  §9.1b/9.2/9.3 still pending the Mac link).\n- 19:57 local (link back): §9.1b/9.2/9.3 run with the unchanged frozen sens_analyze.py. 9.1b: rotation-subset S4 calibration-robust 19/20\n  (ALLaM–UAE borderline, as before). 9.2: re-run disagreements 0.9–2.0% of cells, concentrated at near-ties (median top-2 margin ≤0.125 nats\n  vs 0.5–1.75 overall; 43–52% below 0.05 nats); gap estimates differ ≤0.03 — numerical non-determinism, no conclusion affected. 9.3: for the\n  five dialects D ≤ 0 everywhere (CI<0 in 15/20, includes 0 in 5/20, >0 in 0/20); vs MSA's own rotation change larger only for ALLaM MAG/SYR\n  (+0.05/+0.06); P3 remains withdrawn. Gemma G1 log last advanced 604/3500 at ≈17:16 local; gen file last written 17:59 local — consistent with\n  the Mac sleeping when the link dropped (17:48–19:55); job state checked after sync.",
+      "sha256": "3a425098009b65c1e32de6602ff2849a332a5e369ef3a1e94e5bbf1bd163ba5e"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 215,
+      "last_line": 220,
+      "classification": "status",
+      "assessment": "Completion record with final generation outcomes, not new interpretation.",
+      "excerpt": "## Robustness job — CLOSED (2026-11-08 01:10 local)\n- Chain finished 01:06 local (gemma G1 32,733 s; the process survived the Mac's sleep 17:48–19:55 and resumed). Final frozen\n  robust_analyze.py (61fdd211…) run on all four models → results/robust/; R1–R4 CSVs identical (cmp) to the interim four-model run.\n- Gemma G1: agreement with the letter-logit choice 0.902–0.968 across varieties, unextractable 0, generated accuracy within ±0.012 of logit\n  accuracy, same dialect ordering. Four-model G1 range: 0.90–1.00. ROBUST_SUMMARY.md finalised in results/robust/.\n- All Addendum 8 and Addendum 9 items are now complete; nothing is running on the Mac.",
+      "sha256": "f9da0185db6fdc7b14eadb7ac1a73e89a3ec8f476a021030268161440e110539"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 222,
+      "last_line": 236,
+      "classification": "correction",
+      "assessment": "Separates risk comparison from exceedance, removes policy-promise language and limits generation claim; aggregate/per-item qualification retained, Sections 4.3–4.4.",
+      "excerpt": "## Addendum 10 — review #11 supplements (2026-11-08 ~01:40 local)\n- External review #11 (on draft v0.1) accepted in full: seven wording/claim points plus two computations from stored outputs. Addendum 10\n  written and frozen BEFORE computation (scripts/supp_analyze.py sha256 9d737d20…); no new experiment; outputs in results/supp/.\n- 10.1 (S4, r*=0.20, τ_MSA): paired Δrisk vs MSA excludes 0 for SYR 4/4 fixed-cal / 3/4 double-resampled (Gemma drops, +0.042 [−0.000,+0.084]),\n  MAG 2/4 both ways (ALLaM, Qwen3), EGY 2/4 fixed / 1/4 double, KSA and UAE ≤1/4. Exceeding the 0.20 target: point estimates above 0.20 in\n  18/20 dialect cells (Qwen3–KSA by 0.0003), but the interval lower bound is above 0.20 only for ALLaM's five dialects (fixed-cal; 0.24–0.31)\n  and for ALLaM–MAG and ALLaM–SYR (double resampling). Rule: \"higher risk than MSA\" and \"exceeds the target\" are separate statements.\n- 10.2 (500-key subset, k=0): on the items accepted by τ_MSA, the G1 generated letter has the same selective risk as the letter-logit choice in\n  27/28 cells (paired difference 0.000); the exception is Fanar–ENG −0.003 [−0.008, +0.000]. All G1 disagreements lie below the threshold.\n  S4 statements therefore hold for the generated answers on this prompt; no new generation run needed.\n- Draft v0.2 (Claude Doc rev 34): \"higher than MSA\" vs \"exceeds target\" separated in abstract/intro/§5/conclusion; \"than the policy promises\"\n  removed; \"produced sets 17–32% larger at the same nominal target\"; \"no positive difference reached significance\"; bf16 wording softened;\n  P1 exception to \"nothing tuned on test\"; \"every alternative\"; log-sum-exp wording; 37% not a resource error estimate; central-message\n  sentence in the abstract; figures plan. Remaining before LaTeX: full references, figures, freeze log in the appendix, venue decision.\n- Main doc rev 49 (§22.5), expert brief rev 29 (§11.5). Nothing running on the Mac.",
+      "sha256": "657ca8e6a2e3bd5fb2416d6c11407a20c30d30e53a95310ec4b8d8ec27c1f14b"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 238,
+      "last_line": 287,
+      "classification": "correction",
+      "assessment": "Submission preparation contains multiple numeric, provenance, family-count, timing, D4-ceiling and reproducibility corrections; current results, Methods 3.1–3.5, Appendices A–D and References.",
+      "excerpt": "## Submission preparation — opened 2026-11-08 ~02:40 local (after external review #12 of the execution plan)\n- Venue decision by the researcher: Applied Sciences (MDPI). Execution plan written as a Claude Doc (YA9nPZeLHP5u5cmbh2CtsX) and reviewed\n  externally (review #12). Accepted: readiness criterion instead of confidence; claims ledger first and richer (comparison, denominator,\n  unit, interval type, analysis tier, allowed wording); Figure 1 = S4 only, P1 separate; three-tier pre-specification table (specified\n  before confirmatory results / addendum specified after main results and before its computation / exploratory; P3 = claim withdrawn,\n  negative result documented); clean-folder reproduction check of the release package; no \"withdrawn claims\" section in the main text;\n  0.20 is a ceiling, not a value to approach (D4 presentation re-framed by counting cells above the ceiling under tau_MSA vs tau_v — a\n  presentation change from existing columns, no new analysis); GenAI disclosure split (data checking vs code/writing); \"<=2%\" ->\n  \"observed 0.9–2.0% choice differences in the specified re-scoring\". Not adopted: the reviewer's title wording (principle accepted;\n  three alternatives offered to the researcher; option 1 used provisionally in v0.3).\n- Documentation mechanism stated as it happened: plan frozen locally with dated versions + this log; no public registry; sha256 proves\n  identity not date; the only server-side timestamps are the Claude Docs revision histories. Recommendation for future work: OSF.\n- Overnight work (no model runs; cloud workspace on a complete mirror; Mac not required): claims ledger -> references -> figures ->\n  IMRaD restructuring (v0.3) -> release package + reproduction check -> PDF -> final ledger re-check. Mirror completed at 02:35 local by\n  staging results/validity L2/L4, aradice_scores_*, stage A/B reports, audit files and early-stage scripts from the Mac.\n- 02:45 local — Claims ledger built (docs/CLAIMS_LEDGER.csv, 104 rows; scripts/build_ledger.py + scripts/check_ledger.py → docs/LEDGER_CHECK.md;\n  95 recomputed rows PASS, 9 report-sourced). The audit found these v0.2 inconsistencies, corrected in v0.3: ΔAUROC MAG/SYR range −0.03 to −0.06\n  (not −0.07); IFM filter: 935 = resource-wide flagged rows, 387 on test keys (v0.2 said \"dropping the 935 rows\"); residual-gap range −0.01 to\n  −0.34 (not −0.04); L1 largest endpoint change 1.45 pp (ALLaM–SYR ΔP1), not ≤1.1 pp — this also corrects VALIDITY_SUMMARY.md; P2 Δcov MAG\n  Fanar −10 (not −11); S2 pooled Gemma 0.65 (not 0.66); S4 Δanswered Qwen3–UAE −0.05 (not −0.06); G1 generated-vs-logit accuracy within 0.014\n  over all cells (0.012 held for Gemma only); Δrisk CIs now from the frozen Addendum 10 run (S101) instead of the post-hoc CONFIRM_SUMMARY\n  bootstrap (ALLaM–MAG [+3.1,+10.1], Qwen3–MAG [+0.3,+7.0]); R1/R2 sentences used model order ALLaM/Qwen3/Fanar/Gemma — standardised.\n  Ceiling framing for D4 (review #12): dialect cells with realised risk above 0.20 — 18/20 under τ_MSA, 7/20 under τ_v (point estimates).\n- P2 at α=0.10: one of 20 Δcov intervals excludes 0 (v0.2 said all include 0); largest |Δcov| 1.7 pp — corrected in v0.3.\n- 03:00 local — References verified one by one (paper/references.bib, 29 entries; docs/REFERENCES_CHECK.md). Two substantive corrections for the\n  manuscript: (i) DialectalArabicMMLU is Altakrori et al. (LREC 2026; arXiv 2510.27543), not \"Robinson et al. 2025\", and it extends\n  MMLU-Redux, not ArabicMMLU; its MAG label is the Moroccan dialect (v0.3: \"Moroccan (MAG)\"); QC = translator/reviewer/adjudicator per dialect,\n  32-item Likert check per dialect with \"about 5%\" inaccuracies, second review round for UAE and SYR. (ii) Fanar-1-9B (Fanar Prime) is a\n  continual pre-training of Gemma-2-9B (Fanar paper §architecture) — the four checkpoints come from three base families; stated in v0.3\n  Methods and Limitations. Added El-Yaniv & Wiener 2010, Vovk 2012 (conditional validity), Kamath et al. 2020, Zheng et al. 2023 (LLM-judge\n  biases), Robinson et al. 2023 (letter scoring), Gema et al. 2025 (MMLU-Redux). IFM dataset card could not be re-fetched from the workspace;\n  to re-check before submission.\n- 03:05 local — Figures drawn from the frozen result files only (scripts/make_figures.py sha256 4ce6f7ba26b30fd5…; figures/ PNG 600 dpi + PDF):\n  fig1 S4 operating points (4 models; MSA hollow, dialects, ENG; fixed-calibration intervals; 0.20 line), fig2 D4 arrows from tau_MSA to\n  tau_v, fig3 P2 coverage loss and set-size ratio with fixed (thick) and double-resampled (thin) intervals, figP1 matched-risk differences,\n  figA risk–coverage curves with S4 points and the P1 reference, figB per-rotation ΔP1, figC interval-width ratios. Colours from a\n  CVD-validated categorical palette; identity also carried by marker shape and direct labels. In-figure titles carry no claims\n  (captions in the manuscript).\n- 03:15 local — Manuscript v0.3 written in MDPI IMRaD structure (paper/manuscript_v0.3.md, 6.2k words body; abstract 202 words; keywords;\n  Featured Application; Table 1 = three-tier specification timing + withdrawn claim; §3.7 GenAI disclosure split into measurement vs\n  preparation; ceiling framing of D4; standard model order everywhere; Moroccan (MAG); Fanar/Gemma shared base disclosed; Discussion 5.1 in\n  three bounded statements; no \"withdrawn claims\" section; appendices A–F listed; back matter with placeholders for the author).\n  Text-level audit (scripts/audit_text_numbers.py): every number in the body is covered by the ledger. Review copy published as a Claude Doc\n  (J5MaopHbuxk9gsJhoFbHDd) with author–date citations; LaTeX numbered version to follow.\n- 03:25 local — Release package assembled (scripts/build_release.py → release/, 185+ files, ≈35 MB; README, RELEASE_NOTES, FROZEN_SCRIPTS.md,\n  SHA256SUMS; no dataset texts). Clean-folder reproduction (run_repro: confirm → validity → diag → robust → sens → supp → indep → figures →\n  ledger; 3 min, python3 -I): 51/57 files identical or numerically equal; L2 terciles, AraDiCE ΔP1 and one R2 rotation move by tie-order\n  effects (≤0.013 / ≤0.003 / ≤0.006), no reported number changes, ledger passes inside the reproduction (docs/REPRO_CHECK.md).\n  LaTeX: paper/latex/main.tex built from the markdown by scripts/build_latex.py with the MDPI class (Sept 2024, rticles distribution); compiles\n  to a 15-page PDF (soul.sty stand-in and placeholder logo PDFs in this environment only; the journal's class and logos replace them).",
+      "sha256": "09d3257ede1320e554847e4962fe0384dbe6e0abca9f37cd96b599a03f2fe44a"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 289,
+      "last_line": 306,
+      "classification": "correction",
+      "assessment": "v0.4 prose/reference corrections, removal of unsupported literature statements and duplicate Proceedings wording; Related Work / References.",
+      "excerpt": "### 2026-11-08 (08:20–08:25 local) — manuscript v0.4: natural voice, expanded related work, reference verification\n- `paper/manuscript_v0.4.md` replaces v0.3 as the master. Changes: bold run-in labels removed from the body; formulaic\n  framing sentences removed; Related Work rewritten as five paragraphs (selective classification; conformal prediction\n  under shift; self-knowledge and abstention in LMs; dialect robustness and Arabic resources; measurement weaknesses);\n  Discussion restructured into 5.1 findings vs prior work, 5.2 implications, 5.3 limitations (prose), 5.4 future work.\n  Abstract 204 words. No number changed; audit_text_numbers: 559 numbers, all covered by the ledger (the audit now also\n  tokenises interval bounds written as \"−.091\", strips headings, and lists 281 — DIALECTBENCH's variety count — as a\n  quoted literature fact).\n- 39 references added (68 in total). Each verified on its ACL Anthology / PMLR / NeurIPS / arXiv / journal page; table in\n  docs/REFERENCES_CHECK.md. Four sentences were adjusted to match the sources: Ahuja et al. 2022 (miscalibration under\n  zero-shot transfer on low-resource / typologically distant languages; a few target-language examples reduce it);\n  Kantharuban et al. 2023 (economic, social and linguistic correlates); DIALECTBENCH (\"Arabic among them\" removed — not\n  stated on the paper's page); Shah et al. 2022 is selective *regression*. AceGPT is NAACL 2024, not EMNLP.\n- Cite-key check: 68 cited, 68 in references.bib, none missing, none unused.\n- scripts/build_latex.py now reads v0.4 and strips the leading \"Proceedings of the \" from booktitles in the LaTeX copy of the\n  bib (mdpi.bst adds \"In Proceedings of the\" itself, which had produced \"In Proceedings of the Proceedings of the …\" in the\n  v0.3 PDF). PDF: 19 pages, 68 numbered references, no undefined citations, one 14.7 pt overfull line in §2.\n- Release rebuilt with v0.4 included next to v0.3 (build_release.py).",
+      "sha256": "b84fd15ace0c3406878537f6e629deb8fea7f044a10257bb46d13336fe9bfac0"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 308,
+      "last_line": 324,
+      "classification": "correction",
+      "assessment": "Fixes table double numbering, figure titles/captions and dense presentation; current generated tables/figures.",
+      "excerpt": "### 2026-11-08 (09:00–09:40 local) — v0.4: number density, page layout, appendix tables\n- Dense per-model series moved out of the body into six appendix tables (A1 P1; A2 P2 at α=0.30; A3 S2 for MAG; A4 accuracy/AUROC;\n  A5 order-sensitivity; A6 order-averaged gaps). The tables are generated from the result files by scripts/make_appendix_tables.py\n  and written into the manuscript between marker comments; no appendix number is typed by hand, and audit_text_numbers skips the\n  generated blocks and now audits figure captions (previously it dropped them with the figure include). The body keeps the range\n  and direction (e.g. \"0.23–0.32 across the four models\") with a pointer to the table; every range endpoint is a ledger value.\n- Table 1 re-cut into shorter rows (the tall \"Addenda\" row could not break across pages and left a third of a page empty).\n- Appendix figures added to the appendix itself: Figure A1 (P1 differences), A2 (risk–coverage curves), A3 (rotations),\n  A4 (interval-width ratios); text references renumbered accordingly (old A2→A3, A3→A4). make_figures.py: the risk–coverage panel\n  titles were overflowing into the neighbouring panel (now two lines); the in-figure title of the P1 figure removed for\n  consistency with Figures 1–3. Only figP1_matched_risk and figA_risk_coverage changed.\n- LaTeX build: tables are now floating `table` environments in \\footnotesize built from pandoc's longtables (the earlier\n  caption-in-a-separate-table trick counted every table twice: Table 2 printed as \"Table 3\", Table 3 as \"Table 5\"); figures float\n  [tbp] with relaxed float parameters; appendices are real \\section s (the class prints \"Appendix A\" etc.); one \\FloatBarrier before\n  the references. Result: 22 pages, no half-empty pages, one 14.7 pt overfull line in §2.\n- Audits after the change: 528 numbers in the body and captions, all covered; ledger PASS 95; cite keys 68/68.\n- Review doc (Claude Docs, \"Manuscript v0.4 — review draft\") updated in place: Table 1, the six edited sentences, the appendices.",
+      "sha256": "0f3502e3367629471cfc9325513176d8ce36cb46f62f0ca06588747985512fff"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 326,
+      "last_line": 329,
+      "classification": "status",
+      "assessment": "Local staging/verification event; does not independently certify chronology.",
+      "excerpt": "### 2026-11-08 (09:10 local) — commit to the Mac\n- commit_2026-11-08_v04.zip (sha256 5e68ae89…9de92) staged under _staged/ and unpacked into the project: 58 files verified against\n  _staged/MANIFEST_commit_2026-11-08_v04.txt (PILOT_NOTES.md and results/audit/AUDIT_RESULTS.md written in place, since the bridge forbids deletion;\n  the latter is the 2026-11-07 wording revision that had not reached the Mac). Frozen analysis scripts untouched (hashes identical on both sides).",
+      "sha256": "2ee530e7f2171f88ce70066c0bf97cc38ec85d036162edb0ebd830c198ef089b"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 331,
+      "last_line": 338,
+      "classification": "status",
+      "assessment": "Historical repository/author-block publication event, not a new R2 release.",
+      "excerpt": "### 2026-11-08 (09:50–10:05 local) — public repository, author block\n- Public repository created and pushed: https://github.com/FahadGhamdi/arabic-dialect-abstention, commit 90a717c (191 files = the release\n  package without paper/; MIT for scripts/, CC BY 4.0 for the rest; CITATION.cff with ORCID). The manuscript folder is held back until\n  the arXiv decision. The Claude GitHub app was installed for this one repository only. Next: tag + Zenodo DOI at submission.\n- Author block entered (F. AlGhamdi, Computer Science Department, Al-Baha University, Albaha 65779; fghamdi@bu.edu.sa; ORCID\n  0000-0002-4161-2658); Funding \"no external funding\"; Author Contributions omitted (single author, as in the author's Electronics\n  paper); Data Availability and Supplementary Materials point to the repository with the commit pinned and an \"accessed on\" date.\n  PDF 22 pages; Overleaf zip refreshed; review doc updated.",
+      "sha256": "e33b89e4370e35b460514d9acc79798acf9bedddb2d956532534d2f14d4dc7a8"
+    },
+    {
+      "file": "PILOT_NOTES.md",
+      "first_line": 340,
+      "last_line": 363,
+      "classification": "correction",
+      "assessment": "Six displayed P1 values and sample-versus-bootstrap centres corrected; seeds, precision, tie-sort, freeze timing, screen meaning and clock clarified; official geometry retained; Methods 3.3–3.7 / Appendix C.",
+      "excerpt": "### 2026-11-08 (10:20–11:30 local) — external review of v0.4 (Codex session; package \"v0.5/v0.6\") checked and applied → manuscript v0.5\nChecked against the frozen scripts and result files before anything was taken over:\n- CONFIRMED and applied: the d_answerable / d_answered / d_cov columns written by confirm_analyze.py are means of the bootstrap replicates\n  (np.mean(da) etc.), not sample differences. S4 and P2 agree to 3 dp either way (max |Δ| 0.0006 / 0.0005); P1 differs by up to 0.014\n  (Gemma–UAE −0.064 sample vs −0.078 bootstrap mean). The reviewer's 28 sample points equal my recomputation exactly. From v0.5 the\n  point estimates are the sample differences: ledger rows P1-03/05/06, S4-03, P2-01/02/03, L2-01 re-expressed with a plug() helper in\n  check_ledger.py; rows P1-08, COR-01..03 added; make_appendix_tables.py and make_figures.py (Figure 3, Figure A1) switched; six P1\n  values change at 2 dp; intervals, counts and conclusions unchanged. No result file touched. Ledger: PASS 99.\n- CONFIRMED and applied: development seed is 0 (scripts/s3_score.py SEED=0); 20261104 and 20261106 are the screen's sample seeds;\n  three demonstration keys explain 3,135 − 500 − 3 = 2,632; scoring details (letter-ID aggregation, bf16/MPS, left padding, 2,048 max\n  length, prompts sorted by length, no pinned revisions) now stated in §3.3; the screen's 0.37 is the composite basic flag (Q1 or Q2 = no),\n  Q2 \"unsure\" on 29%; L4 size ratios have no intervals; confirm_analyze sorts with the default (unstable) sort — RELEASE_NOTES §3 corrected,\n  §12 added; the timing record now says \"before the confirmatory analysis\", with plan v1/code v1 at ≈21:30 after scoring began at 20:57\n  (Table 1 wording, §3.5, Appendix A Table A7); \"our shift is milder than Kamath's\" removed (no common scale); DAMM entry gets its DOI.\n- RESOLVED differently from the reviewer: the Addendum 4 header time (≈23:50) is a clock error — the log places the writing at 03:00–03:30\n  on 7 Nov and the execution note at 05:45; stated so in Appendix A and in an erratum appended to ANALYSIS_PLAN.md (header left as written).\n- NOT adopted: the reviewer's prose (hedge-heavy, defensive) — substance taken, text kept in the manuscript's own voice; the compact\n  16 mm-margin layout over the MDPI class (journal geometry must not be altered; our build already fills pages with floating tables and\n  figures); the external \"reporting amendment\" layer (the correction lives in the pipeline: ledger, generators, notes); the title\n  \"Risk and Coverage across Arabic Dialects in Selective Question Answering\" left for the author to decide (the reviewer says the author\n  chose it); the 21 extra appendix tables — useful, to be generated from the result files by make_appendix_tables.py in the next pass\n  rather than copied.\n- Disclosure (§3.7) now names Claude Fable 5.1 (claude-fable-5-1) via Claude Code for 4–8 Nov sessions, GPT-6 Astra for review sessions\n  (version per session not recorded) and the Codex-run review that found the estimator issue.",
+      "sha256": "5f99931c9696343e593b9166a8acb1cb14bc6c82fd05d76bcdd9cbe58f22a531"
+    }
+  ]
+}

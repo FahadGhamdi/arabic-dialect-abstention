@@ -1,0 +1,36 @@
+{
+  "jobs": [
+    {
+      "stage": "core",
+      "returncode": 0,
+      "seconds": 10.080203124787658,
+      "log": "results/round2c/core.log"
+    },
+    {
+      "stage": "router",
+      "returncode": 0,
+      "seconds": 6.056542292237282,
+      "log": "results/round2c/router.log"
+    },
+    {
+      "stage": "revision",
+      "returncode": 0,
+      "seconds": 24.156265208031982,
+      "log": "results/round2c/revision.log"
+    },
+    {
+      "stage": "validity",
+      "returncode": 0,
+      "seconds": 2.049326792359352,
+      "log": "results/round2c/validity.log"
+    },
+    {
+      "stage": "verify",
+      "returncode": 0,
+      "seconds": 12.097500666044652,
+      "log": "results/round2c/verify.log"
+    }
+  ],
+  "complete": true,
+  "new_model_inference": false
+}

@@ -1,0 +1,15 @@
+ROUND-TWO REVISION RECORD — 9 December 2026
+
+These are reviewer-requested reporting and archived-input checks after results were known, not pre-registration or new confirmatory evidence.
+
+1. Preserve original scores, split keys, historical plans, scripts and result files.
+2. Decompose the first screening session's composite flag into mutually exclusive Q1=no only, Q2=no only, and both, by development/test source and version. Preserve unsure as its original category. Report counts and denominators; do not treat model ratings as human labels, verified errors or a test-set prevalence estimate.
+3. Verify 1,420-key operating points directly from rounded stored scores, using archived thresholds and original quantile ranks. Check boundary displays against unrounded archived result values. Retain existing original interval endpoints.
+4. Retain the original separate 40-test multiplicity family and 28-cell conditional binomial diagnostic. Explain the paired binary endpoints and conditional assumptions. Move selective-risk contrasts to an explicitly exploratory section, with no family-wide significance claim. Display conditional probabilities in bands without implying that coarser display fixes independence or exchangeability assumptions. No new bootstrap hypothesis test is substituted post hoc.
+5. Index correction passages in the two identified original logs with excerpts and hashes; hashes prove identity, not historical timing. Preserve unresolved chronology.
+6. Complete reference metadata only from primary records. Keep publisher-assigned publication fields unassigned until supplied by the journal.
+7. Update table/figure metadata and regenerate displays from the archived result files. Check content/response consistency, source compilation and PDF layout before delivery.
+
+No new human ratings, model calls, training, packages or source-dataset text are required. Final adoption also requires comparing the journal's current manuscript version with the last delivered R1c baseline. The journal version is not yet retrieved at the time this record is written.
+
+Official journal baseline verified: 180/180 source files and 475/475 supplementary files match R1c; extracted text of the 43-page journal PDF matches the submitted clean PDF.

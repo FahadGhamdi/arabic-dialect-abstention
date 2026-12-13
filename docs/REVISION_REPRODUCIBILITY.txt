@@ -1,0 +1,26 @@
+REVISION REPRODUCIBILITY — Applied Sciences applsci-4725951
+Revision: 4 December 2026. Original submission archive is preserved. No new inference or human ratings.
+
+Historical limits
+The archive does not establish immutable original model commits or a complete inference dependency lock. Current model-cache contents would not establish historical use. Stored letter log-probabilities have four decimals; derived probabilities have five. Missing precision cannot be recovered. Neither exact agreement on stored inputs nor source hashes authenticate historical inference. All claims are limited accordingly.
+The original public v1.0 release is identified by e2f66881827d2571843f02ead29f5958c774a146. Historical code/results and the original reports remain unchanged. docs/SUBMISSION_AUDIT.md and docs/STATISTICS_COMPARISON.json retain the earlier replay differences. Do not treat old release-status documents as an assertion that this revision has already been uploaded.
+
+Current revision
+Install requirements-revision.txt in a suitable environment. The recorded environment is docs/REVISION_ENVIRONMENT.json. Run from the archive root:
+  python tools/revision_analyze.py
+  python tools/revision_validate.py
+  python tools/revision_present.py manuscript
+  python manuscript/tools/make_appendix_tables.py --check
+Analysis inputs are stored scores and split keys; dataset text, models and paid services are not needed for these revision calculations. Text-based historical routing and generation mapping still require publisher datasets as documented in the original package. Inference itself requires models and is not reproduced by these commands.
+The new analysis writes results/revision separately. RUN_REPORT.json contains versions, hashes and primary-check outcomes. The exact selected indices and all draw-level budget outputs are retained. Float-level replay may depend on the recorded environment; original rounding limitations remain.
+
+Specification and implementation details
+REVISION_PROTOCOL_11.txt is the pre-computation local revision record. It is not public preregistration. Base seeds in that protocol are made explicit in the implementation: calibration draw i uses seed2026120402+i; discipline index j uses seed2026120403+j. This deterministic derivation is documented, not a new pre-data claim. The protocol file and hash are unchanged. The macro-budget table accompanies the Moroccan table; all three budgets and seven varieties are available in CSVs. Calibration-draw ranges are not confidence intervals for the test population.
+
+Presentation
+Original primary point values and archived interval endpoints are retained. Main plots, newly added tables and all archival appendix tables are generated from CSV/report inputs. The source package contains selected aggregate inputs and presentation tools, while this archive additionally contains full stored scores and the revision calculation tools. Publisher question texts are not redistributed. The official MDPI Definitions directory is unchanged from the submission baseline.
+
+Final audit R1b
+Run python tools/final_coverage_check.py to regenerate the 28-cell conditional diagnostic in results/final_audit. The final-audit protocol defines the working-model assumptions, family and limits. Render its table with python manuscript/tools/coverage_table.py after syncing the CSV to manuscript/results/final_audit.
+The 252-value reconstruction includes primary and exploratory operating-point quantities. The direct 9,408-value budget validation samples draws 0 and 999 across every model, budget, alpha, method and version; it is not an independent rerun of all 1,000 draws. All production draws are retained.
+ARCHIVED_PROVENANCE_AUDIT.txt records the located author erratum and the remaining lack of independent timing confirmation. RESPONSE_EVIDENCE_AUDIT.txt maps all response items to implemented changes and outstanding limitations.

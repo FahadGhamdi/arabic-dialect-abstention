@@ -1,0 +1,69 @@
+R2c CONFORMAL CORRECTION — REPRODUCIBILITY
+9 December 2026 — applsci-4725951
+
+The manuscript now uses results/round2c for conformal quantities. The original
+results/confirm, results/sens, results/revision and results/validity files are
+preserved historical outputs; they must not be mistaken for the corrected values.
+All unmodified non-conformal outputs keep their prior sources.
+
+Protocol: docs/CONFORMAL_CONSISTENCY_CORRECTION.txt
+Launcher: tools/run_conformal_correction.py
+Check: tools/conformal_verify.py
+Input manifest: results/round2c/INPUT_MANIFEST.json
+Per-stage provenance: results/round2c/run_reports/
+Verified outputs: results/round2c/VERIFIED_OUTPUTS.json
+Point/interval/draw checks: results/round2c/VERIFICATION_CHECKS.json
+Before/after values: results/round2c/P2_before_after.csv
+Original membership audit: results/round2c/membership_original_448.csv
+
+Reproduce from this companion root in the recorded environment:
+  PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python tools/run_conformal_correction.py --stage all
+On macOS the launcher requires AC, at least 8 GiB available RAM and 10 GiB disk.
+It respects STOP files and local locks, permits one worker, caps each stage at
+one hour and the full launch at two hours, and does not inhibit sleep.
+Stage selection permits core, router, revision, validity or verify for recovery.
+After any code/input change, rerun all affected stages before verification.
+
+The released router_assignments.csv permits S2 recomputation without publisher
+text. It records the unchanged auxiliary classifier's calibration/test output,
+not language-model responses. The original deterministic character classifier
+was replayed against an existing private snapshot and matched every archived S2
+coverage, size and routing-accuracy aggregate before corrected quantiles were
+applied. Replaying that feature/classifier step from scratch requires the
+original text snapshot: add --text-input /path/to/damm.csv after removing only
+the generated cache in a disposable copy. The text itself is not redistributed.
+The recorded input hash and method are in ROUTER_PROVENANCE.json.
+
+Original CSV d_cov fields sometimes contain bootstrap-mean contrasts. The
+before/after ledger derives the old observed-sample contrast from archived
+coverage values, retaining the archived bootstrap mean in its own column. This
+compares the same estimand used in R2b with the corrected observed-sample value.
+
+Fixed P2 resampling preserves the seed-0 stream including its S1 advancement;
+calibration/test resampling resets seed 1 for each checkpoint. Saved revision
+indices are reused. L1/L2/L4 retain the explicitly recorded original all-mode
+sequence (seed 0), and screen sensitivity resets seed 0 by case. Their actual
+current provenance is recorded; historical cross-environment interval identity
+is not claimed. Every affected interval was recomputed. The S1 inclusive
+0.65--0.75 band is evaluated using integer covered counts.
+
+Validation covers 1,792 P2 scalar point values and 992 fixed/double interval
+endpoints, all 98,000 S1 calibration draws, all 4,704,000 saved equal-budget
+coverage/size values, and all saved budget summaries. Independent budget
+quantile reconstruction is checked at draws 0 and 999 at every setting, not
+claimed for all draws. Holm families and conditional diagnostics are checked.
+The retained non-conformal fields and original input files are compared with
+the preceding archive. The normalisation representation itself is prescribed;
+independent accounting uses separate indexing, sorting and membership code.
+
+These checks concern stored-score computations. They do not recover original
+full-precision inference, verify the benchmark keys semantically, create human
+annotations, or establish editorial acceptance. No new language-model inference,
+new checkpoints or public repository release was made for R2c.
+
+Presentation:
+The manuscript/ copy is the same source as the standalone Overleaf package.
+Its tools/corrected_inputs.py refuses missing or changed verified conformal
+inputs. See manuscript/README.md and manuscript/docs/FILE_INDEX.md for table and
+figure regeneration. Large draw-level files are in this companion, while only
+required aggregates are duplicated in the Overleaf source.

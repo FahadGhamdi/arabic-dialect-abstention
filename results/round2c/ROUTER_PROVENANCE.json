@@ -1,0 +1,9 @@
+{
+  "input_sha256": "ca23417bf39974784ee6e723ab1bfdc8aa8c0da0c47a1da158c4a8aa4f1c948d",
+  "input_text_redistributed": false,
+  "router_training_keys": 404,
+  "router_training_rows": 2828,
+  "configuration": "Original CRC32 character 2/3-grams, 8192 bins, L2=1, 300 zero-initialised gradient steps, learning rate .5",
+  "purpose": "Replay existing auxiliary classifier; no new experiment, tuning or LLM inference",
+  "assignments_sha256": "f893d3234c986bbad91867f395ec4f7a741eb774d1cc330c209fb6ed65c85b7a"
+}

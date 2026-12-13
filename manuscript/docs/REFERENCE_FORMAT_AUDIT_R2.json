@@ -1,0 +1,815 @@
+[
+  {
+    "key": "elyaniv2010foundations",
+    "kind": "article",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://jmlr.org/papers/v11/el-yaniv10a.html"
+  },
+  {
+    "key": "geifman2017selective",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://papers.neurips.cc/paper_files/paper/2017/file/4a8423d5e91fda00bb7e46540e2b0cf1-Paper.pdf"
+  },
+  {
+    "key": "jones2021selective",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "https://openreview.net/forum?id=N0M_4BkQ05i"
+  },
+  {
+    "key": "kamath2020selective",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Online"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "kamath2020selective.bib",
+        "sha256": "384cc177b4cdc072f0786649839fbe2e30b0a1c7fe92f59d99ab2efc71791e86"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2020.acl-main.503"
+  },
+  {
+    "key": "traub2024overcoming",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "pages": "2323--2347",
+      "publisher": "Curran Associates, Inc.",
+      "volume": "37"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "traub2024overcoming.bib",
+        "sha256": "71bfd6df82ef64af42d6f97471a7fd58c75d9fa5db19c696ec391a4bf099388a"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.52202/079017-0076"
+  },
+  {
+    "key": "vovk2005algorithmic",
+    "kind": "book",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "10.1007/b106715"
+  },
+  {
+    "key": "vovk2012conditional",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://proceedings.mlr.press/v25/vovk12.html"
+  },
+  {
+    "key": "angelopoulos2023conformal",
+    "kind": "article",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "10.1561/2200000101"
+  },
+  {
+    "key": "guo2017calibration",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://proceedings.mlr.press/v70/guo17a.html"
+  },
+  {
+    "key": "zheng2024robust",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "pages": "19426--19454",
+      "volume": "2024"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "zheng2024robust.bib",
+        "sha256": "3de7942105c503640822cb9ec7b57d329d7b189ee06ff9e5db5efae350f4088e"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/54dd9e0cff6d9214e20d97eb2a3bae49-Abstract-Conference.html"
+  },
+  {
+    "key": "pezeshkpour2024sensitivity",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [
+      {
+        "file": "pezeshkpour2024sensitivity.bib",
+        "sha256": "8a514ed27afbbae5ef079a64aaf9302ae609214ae2cb22e30c7ed23ee6442ab8"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2024.findings-naacl.130"
+  },
+  {
+    "key": "wang2024myanswer",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [
+      {
+        "file": "wang2024myanswer.bib",
+        "sha256": "11038a696992979b8d68f1c05d85e0bb151699083784716ba64eee42cc6d4700"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2024.findings-acl.441"
+  },
+  {
+    "key": "robinson2023leveraging",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "https://iclr.cc/virtual/2023/poster/10737"
+  },
+  {
+    "key": "zheng2023judging",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "pages": "46595--46623",
+      "doi": "10.52202/075280-2020",
+      "publisher": "Curran Associates, Inc.",
+      "volume": "36"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "zheng2023judging.bib",
+        "sha256": "8b05d2ef89b97f2f91860de30dfbd46e4e6200b6baf2ebccfe4ec5dee6377fcf"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.52202/075280-2020"
+  },
+  {
+    "key": "altakrori2026dialectalarabicmmlu",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [
+      {
+        "file": "altakrori2026dialectalarabicmmlu.bib",
+        "sha256": "738afc7770edee8f06e2778a8755b181550cd6497b31b8d4788a291cd901f167"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.63317/3cy68duew55b"
+  },
+  {
+    "key": "mousi2025aradice",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [
+      {
+        "file": "mousi2025aradice.bib",
+        "sha256": "9e837d2aaf3eca4c426f55861b9fc27c8d469f6db4bc70778c1ff1ab0f11b923"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "https://aclanthology.org/2025.coling-main.283"
+  },
+  {
+    "key": "koto2024arabicmmlu",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [
+      {
+        "file": "koto2024arabicmmlu.bib",
+        "sha256": "92c4d3271cd26aa51c8175b7aea702e4105d94edb26218b45bbca80431508ccf"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2024.findings-acl.334"
+  },
+  {
+    "key": "gema2025mmluredux",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Albuquerque, New Mexico"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "gema2025mmluredux.bib",
+        "sha256": "96f142e1f169ca805275f9d1ed7e192bef9e384123295e7b51692f7f314499d2"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2025.naacl-long.262"
+  },
+  {
+    "key": "hendrycks2021mmlu",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "https://openreview.net/forum?id=d7KBjmI3GmQ"
+  },
+  {
+    "key": "allaith2025calibration",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [
+      {
+        "file": "allaith2025calibration.bib",
+        "sha256": "d8fe7611ddc961bd47bf99586c785b0b0cdfedb1ed683f0a7add4e4a142595ad"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "https://aclanthology.org/2025.wacl-1.8/"
+  },
+  {
+    "key": "ifm2026verified",
+    "kind": "misc",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": ""
+  },
+  {
+    "key": "bari2025allam",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/54c15a3033686e7999aecd2740c5a7c4-Abstract-Conference.html"
+  },
+  {
+    "key": "fanar2025",
+    "kind": "misc",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "2501.13944"
+  },
+  {
+    "key": "qwen3",
+    "kind": "misc",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "2505.09388"
+  },
+  {
+    "key": "gemma2",
+    "kind": "misc",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "2408.00118"
+  },
+  {
+    "key": "wang2024multilinguale5",
+    "kind": "techreport",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "https://www.microsoft.com/en-us/research/publication/multilingual-e5-text-embeddings-a-technical-report/"
+  },
+  {
+    "key": "nosek2018preregistration",
+    "kind": "article",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "10.1073/pnas.1708274114"
+  },
+  {
+    "key": "efron1993bootstrap",
+    "kind": "book",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": ""
+  },
+  {
+    "key": "cohen1960kappa",
+    "kind": "article",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "10.1177/001316446002000104"
+  },
+  {
+    "key": "ahuja2022calibration",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Abu Dhabi, United Arab Emirates"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "ahuja2022calibration.bib",
+        "sha256": "6bd7c63d0c7b4bb1b1639e691b822ad2416c4178cf008bee656041d458fd1e43"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2022.emnlp-main.290"
+  },
+  {
+    "key": "tibshirani2019conformal",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://papers.nips.cc/paper/8522-conformal-prediction-under-covariate-shift"
+  },
+  {
+    "key": "barber2023conformal",
+    "kind": "article",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "10.1214/23-AOS2276"
+  },
+  {
+    "key": "romano2020malice",
+    "kind": "article",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "10.1162/99608f92.03f00592"
+  },
+  {
+    "key": "kadavath2022language",
+    "kind": "misc",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "https://arxiv.org/abs/2207.05221"
+  },
+  {
+    "key": "xiong2024can",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "pages": "23650--23678",
+      "volume": "2024"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "xiong2024can.bib",
+        "sha256": "66dafd335460b76b170f86663f7184085e07bd17d20389232aac2605668b954d"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/6733cf15e10e2cd1d59af033c3bb8507-Abstract-Conference.html"
+  },
+  {
+    "key": "kuhn2023semantic",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "https://iclr.cc/virtual/2023/poster/11013"
+  },
+  {
+    "key": "varshney2022investigating",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Dublin, Ireland"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "varshney2022investigating.bib",
+        "sha256": "110ebe6a014ab16099f050a87c6729475557dc1a3d1ec456dcb8c460e7ed390a"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2022.findings-acl.158"
+  },
+  {
+    "key": "chen2023adaptation",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Singapore"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "chen2023adaptation.bib",
+        "sha256": "8b0a30ca89263b2077c6ece0ab270b31ffb324158d28391547f0231459b4d679"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2023.findings-emnlp.345"
+  },
+  {
+    "key": "wen2025know",
+    "kind": "article",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "10.1162/tacl_a_00754"
+  },
+  {
+    "key": "lee2021fair",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://proceedings.mlr.press/v139/lee21b.html"
+  },
+  {
+    "key": "shah2022selective",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://proceedings.mlr.press/v162/shah22a.html"
+  },
+  {
+    "key": "kumar2023conformal",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": false,
+    "identifier": "https://openreview.net/forum?id=0yN9RW1Vac"
+  },
+  {
+    "key": "ye2024benchmarking",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "pages": "15356--15385",
+      "doi": "10.52202/079017-0491",
+      "publisher": "Curran Associates, Inc.",
+      "volume": "37"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "ye2024benchmarking.bib",
+        "sha256": "7d92d1dd64912fd7b1b9b20de608651691126f67a3b47fed3215a3c3794991c9"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.52202/079017-0491"
+  },
+  {
+    "key": "quach2024conformal",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/31421b112e5f7faf4fc577b74e45dab2-Abstract-Conference.html"
+  },
+  {
+    "key": "mohri2024conformal",
+    "kind": "inproceedings",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://proceedings.mlr.press/v235/mohri24a.html"
+  },
+  {
+    "key": "su2024api",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Miami, Florida, USA"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "su2024api.bib",
+        "sha256": "76e78d56d56eaa486f7b45d1384d5373538002a2bf5deadb0c33a629fdc5f026"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2024.findings-emnlp.54"
+  },
+  {
+    "key": "campos2024conformal",
+    "kind": "article",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "10.1162/tacl_a_00715"
+  },
+  {
+    "key": "ziems2022value",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Dublin, Ireland"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "ziems2022value.bib",
+        "sha256": "e94b47d24619834414cb7f9fe6788ca6afe6451c2635da9c416601492daa23e8"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2022.acl-long.258"
+  },
+  {
+    "key": "ziems2023multivalue",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Toronto, Canada"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "ziems2023multivalue.bib",
+        "sha256": "56bbf37a367a363292adb5d93f5c1f249095fd6163d2391d677159b3c52d8b51"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2023.acl-long.44"
+  },
+  {
+    "key": "kantharuban2023quantifying",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Singapore"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "kantharuban2023quantifying.bib",
+        "sha256": "05330602b104dffa53e4957d59bcb5ccdd9aff873e22245e6e176a75dc8d266b"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2023.findings-emnlp.481"
+  },
+  {
+    "key": "faisal2024dialectbench",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Bangkok, Thailand"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "faisal2024dialectbench.bib",
+        "sha256": "1ffdb067442b9faef1720bb13e6a0616ad33cf71865a14283819ffbcda0cbe05"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2024.acl-long.777"
+  },
+  {
+    "key": "hofmann2024dialect",
+    "kind": "article",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "10.1038/s41586-024-07856-5"
+  },
+  {
+    "key": "bouamor2018madar",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "pages": "3387--3396"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "bouamor2018madar.bib",
+        "sha256": "680af5b0db27df17990314943d472a508f525fb78cff182290fd1d29e9d17ea6"
+      },
+      {
+        "source": "https://aclanthology.org/L18-1535.pdf",
+        "basis": "printed first and last page numbers"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "https://aclanthology.org/L18-1535/"
+  },
+  {
+    "key": "abdulmageed2021nadi",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Kyiv, Ukraine (Virtual)"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "abdulmageed2021nadi.bib",
+        "sha256": "29c063adc0f8539cb5d646c363e120afda9675855671fdd9c1bb5a0c6b04cfbb"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "https://aclanthology.org/2021.wanlp-1.28"
+  },
+  {
+    "key": "keleg2023aldi",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Singapore"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "keleg2023aldi.bib",
+        "sha256": "910f0d60cfa518dc4491c2c93df768b8663cda46acad76baf028cebbc13de5e1"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2023.emnlp-main.655"
+  },
+  {
+    "key": "huang2024acegpt",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Mexico City, Mexico"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "huang2024acegpt.bib",
+        "sha256": "96711041a992b889105773de395533d0d96a3a5276974d5c783c2f840bc5eb6e"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2024.naacl-long.450"
+  },
+  {
+    "key": "abdelali2024larabench",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "St. Julian{'}s, Malta"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "abdelali2024larabench.bib",
+        "sha256": "34feaa4a5e3b238e962eb0006cc07b9d415353807a139840afa5c7ec4dd41921"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2024.eacl-long.30"
+  },
+  {
+    "key": "robinson2025alqasida",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Vienna, Austria"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "robinson2025alqasida.bib",
+        "sha256": "f3658fecfaa26b1dc22fb85c816b55015a181f1edf62d1fc2840e72871858ddf"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2025.findings-acl.1137"
+  },
+  {
+    "key": "holtzman2021surface",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Online and Punta Cana, Dominican Republic"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "holtzman2021surface.bib",
+        "sha256": "20837c5893555ade2a1b758e57d7e55c74fbf7faa399a73de00960aa3a430202"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2021.emnlp-main.564"
+  },
+  {
+    "key": "alzahrani2024benchmarks",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Bangkok, Thailand"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "alzahrani2024benchmarks.bib",
+        "sha256": "2759a163501536b3716eb0f6374e86d4ad134d1010fc1b45bf2e1c7c7ebf9b8e"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2024.acl-long.744"
+  },
+  {
+    "key": "lyu2024beyond",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Bangkok, Thailand"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "lyu2024beyond.bib",
+        "sha256": "3bae80f985a22d91130e28726bb8f59c88c36532368eea079575c3cdda949ef8"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2024.knowllm-1.10"
+  },
+  {
+    "key": "balepur2024artifacts",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Bangkok, Thailand"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "balepur2024artifacts.bib",
+        "sha256": "e0524ccecff94f1dbcc10e57759b67ef20a5dc1ad7347de4f9ac3347a9e2b442"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2024.acl-long.555"
+  },
+  {
+    "key": "artetxe2020translation",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Online"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "artetxe2020translation.bib",
+        "sha256": "0cdac994cd44405724a19eb1c3b548ef07c23c654b47e3a12b8584089b07bf9c"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2020.emnlp-main.618"
+  },
+  {
+    "key": "singh2024global",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Vienna, Austria"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "singh2024global.bib",
+        "sha256": "beda5d093eda5ca1ffc5ab872e0592362ce79ea8fa2b264bcabdcfec6584bcb8"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2025.acl-long.919"
+  },
+  {
+    "key": "chiang2023can",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Toronto, Canada"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "chiang2023can.bib",
+        "sha256": "71361ff6a90af7604f3298492ee43707211ae2121bc8ad4637d274ca6ff502e7"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2023.acl-long.870"
+  },
+  {
+    "key": "koehn2004statistical",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Barcelona, Spain"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "koehn2004statistical.bib",
+        "sha256": "351f7eaf6ef9152f523427a74906b91a043be5cc820b83a9067b83d10aaa6836"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "https://aclanthology.org/W04-3250/"
+  },
+  {
+    "key": "dror2018hitchhiker",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Melbourne, Australia"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "dror2018hitchhiker.bib",
+        "sha256": "f9006208a4c6dbd6b66bb6a08cb6c2fe08d94f354e038f6c92980f72c317360c"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/P18-1128"
+  },
+  {
+    "key": "vanmiltenburg2021preregistering",
+    "kind": "inproceedings",
+    "updated_fields": {
+      "address": "Online"
+    },
+    "primary_metadata_evidence": [
+      {
+        "file": "vanmiltenburg2021preregistering.bib",
+        "sha256": "74a5c15a26a3e715d43df1b4ed4dcc55e0ce0570fb79d3c7a4800b0df683108b"
+      }
+    ],
+    "has_pages": true,
+    "identifier": "10.18653/v1/2021.naacl-main.51"
+  },
+  {
+    "key": "holm1979simple",
+    "kind": "article",
+    "updated_fields": {},
+    "primary_metadata_evidence": [],
+    "has_pages": true,
+    "identifier": "https://www.jstor.org/stable/4615733"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "direct_operating_checks.csv": "ad7329eb8277a2fa79e0ab6c22d7ddd1fea7029d54d5264f7c0769e1253a491d",
+    "precision_comparisons.csv": "370a3cbc82ea2f9ed142becb7350b2479b31ec74d702f27608491f326c0e75d1",
+    "screen_decomposition.csv": "a0b17cc7aeee726ef9733ba511953d6cdff9ae9f0f0b075b3c944cdfc9e6e732"
+  },
+  "outputs": {
+    "round2_screen": "cc69763c5ad7b813aa0e5a38056d3a6061b51009c627829a9f6527ff24d5683c",
+    "indep": "936bdb21836a9741d382c597b5ef9acd568d27133889eb506ee7d59652668f73",
+    "round2_environment": "da0a526e92b428d3fce893a2cfdb0e186e11f809bf99fe3184376c957954e1fe"
+  }
+}

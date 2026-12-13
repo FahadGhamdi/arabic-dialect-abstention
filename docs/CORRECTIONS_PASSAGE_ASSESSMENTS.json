@@ -1,0 +1,398 @@
+{
+  "ANALYSIS_PLAN.md": {
+    "1": {
+      "classification": "context",
+      "assessment": "Original header; timing is qualified in Addendum 1 and the later erratum."
+    },
+    "3": {
+      "classification": "context",
+      "assessment": "Original working title and prospective status; subsequent scope revisions are indexed below."
+    },
+    "7": {
+      "classification": "specification",
+      "assessment": "Original splits; no correction in this passage."
+    },
+    "16": {
+      "classification": "specification",
+      "assessment": "Original scoring protocol."
+    },
+    "23": {
+      "classification": "specification",
+      "assessment": "Original endpoint definitions; P1 and P3 interpretation subsequently revised."
+    },
+    "34": {
+      "classification": "specification",
+      "assessment": "Original secondary endpoints."
+    },
+    "47": {
+      "classification": "specification",
+      "assessment": "Original statistical reporting rules; later scope qualifications indexed separately."
+    },
+    "59": {
+      "classification": "context",
+      "assessment": "Original binary decision gate, expressly superseded at lines 94–99."
+    },
+    "66": {
+      "classification": "context",
+      "assessment": "Original prospective human audit; expansion at 111 and identity correction at 167/182."
+    },
+    "72": {
+      "classification": "context",
+      "assessment": "Original freeze record; retain alongside conflicting header."
+    },
+    "78": {
+      "classification": "status",
+      "assessment": "Execution note, not an independent timestamp."
+    },
+    "82": {
+      "classification": "correction",
+      "assessment": "Corrects before-scoring wording to specification during collection, before recorded analysis; Methods 3.5 and Appendix A."
+    },
+    "85": {
+      "classification": "correction",
+      "assessment": "Clarifies freeze chronology and code versions; no independent timestamp established; Methods 3.5 / Appendix A."
+    },
+    "94": {
+      "classification": "correction",
+      "assessment": "Removes the 3-of-4 binary gate; all effect sizes and uncertainty retained; Methods 3.5."
+    },
+    "101": {
+      "classification": "correction",
+      "assessment": "P1 is descriptive; S4 introduced as operational evidence; P2 nominal and fixed-calibration limitations; Methods 3.6."
+    },
+    "111": {
+      "classification": "amendment",
+      "assessment": "Expands audit from 50 to 80 keys and defines flags/sensitivity. The bound proposed here is superseded at 140; audit becomes model-assisted at 182; Appendix E."
+    },
+    "120": {
+      "classification": "correction",
+      "assessment": "Narrows the beta/order-statistic interpretation and repeated-subsample claims; Methods 3.6 and Appendix F."
+    },
+    "127": {
+      "classification": "context",
+      "assessment": "Date/status of Addendum 2; post-results timing preserved."
+    },
+    "130": {
+      "classification": "correction",
+      "assessment": "Discloses earlier overwritten versions and preserved chat copies; hashes do not prove time; Appendix A."
+    },
+    "140": {
+      "classification": "correction",
+      "assessment": "Replaces an invalid universal f bound with scoped mean/rate bounds and scenario reanalysis; Appendix E retains limitations."
+    },
+    "157": {
+      "classification": "correction",
+      "assessment": "P1 sample difference versus bootstrap mean, P2 nominal target, correlated repeated samples, and post-hoc risk contrasts; Methods 3.5 and Appendix C."
+    },
+    "167": {
+      "classification": "correction",
+      "assessment": "Records received ratings and corrects their identity to LLM-produced rather than human; Methods 3.7, Section 4.2 and Appendix E."
+    },
+    "179": {
+      "classification": "amendment",
+      "assessment": "Replaces proposed human validation with automatic layers; conflicting clock time retained and corrected at 433; Section 4.2 and Appendix A."
+    },
+    "182": {
+      "classification": "correction",
+      "assessment": "Renames returned audit as model-assisted screen and agreement as within-model consistency; Section 4.2 / Appendix E."
+    },
+    "185": {
+      "classification": "specification",
+      "assessment": "New post-results external-filter analysis, not new human evidence."
+    },
+    "193": {
+      "classification": "specification",
+      "assessment": "New embedding analysis; stronger causal readings later limited at 218/230."
+    },
+    "201": {
+      "classification": "specification",
+      "assessment": "New cross-resource design; provenance and interpretation later qualified at 230."
+    },
+    "208": {
+      "classification": "context",
+      "assessment": "Earlier cross-model association interpretation; current Appendix E states its wide uncertainty."
+    },
+    "211": {
+      "classification": "correction",
+      "assessment": "Requires explicit lack of human calibration of automated judgments and remaining validity limits; Section 4.2 / 5.3."
+    },
+    "215": {
+      "classification": "status",
+      "assessment": "Claimed local freeze; retain conflicting timing without independent certification."
+    },
+    "218": {
+      "classification": "correction",
+      "assessment": "Execution reports embedding similarity confounded with dialect distance; limits diagnostic interpretation; Section 4.2."
+    },
+    "230": {
+      "classification": "correction",
+      "assessment": "Revises automatic-validity claims, interval/reporting language, P1/P3 scope and AraDiCE machine-translation plus human-post-editing provenance; Sections 3.1, 4.2, 4.4, 5.3."
+    },
+    "244": {
+      "classification": "context",
+      "assessment": "Date/status of new exploratory diagnostic."
+    },
+    "247": {
+      "classification": "correction",
+      "assessment": "Explicitly prevents post-results freeze being treated as unseen-data confirmation; Methods 3.5 and Appendix G."
+    },
+    "251": {
+      "classification": "correction",
+      "assessment": "Restricts decomposition to non-additive descriptive views rather than causal partition; Section 4.3."
+    },
+    "257": {
+      "classification": "specification",
+      "assessment": "Diagnostic inputs and calibration/test separation."
+    },
+    "262": {
+      "classification": "specification",
+      "assessment": "Diagnostic definitions D1–D5; later reading rules qualified at 391."
+    },
+    "277": {
+      "classification": "context",
+      "assessment": "Earlier diagnostic reading rules, including upper-bound language later withdrawn at 391."
+    },
+    "288": {
+      "classification": "context",
+      "assessment": "New robustness addendum, not equivalence validation."
+    },
+    "291": {
+      "classification": "specification",
+      "assessment": "Measurement robustness question."
+    },
+    "295": {
+      "classification": "amendment",
+      "assessment": "Adds rotation/generation design and clarifies that G2 changes both prompt and extraction; Section 4.4 / Appendix D."
+    },
+    "313": {
+      "classification": "specification",
+      "assessment": "New robustness quantities; P3 interpretation later withdrawn."
+    },
+    "325": {
+      "classification": "specification",
+      "assessment": "Prospective reporting rules for robustness."
+    },
+    "330": {
+      "classification": "status",
+      "assessment": "Diagnostic code hash and claimed freeze."
+    },
+    "332": {
+      "classification": "correction",
+      "assessment": "Records pre-launch correction of G2 wording; no pure decoding isolation; Section 4.4."
+    },
+    "338": {
+      "classification": "context",
+      "assessment": "Date/status of sensitivity addendum."
+    },
+    "341": {
+      "classification": "correction",
+      "assessment": "Explicit exploratory status and requirement to retain original intervals beside new intervals; Methods 3.5."
+    },
+    "344": {
+      "classification": "specification",
+      "assessment": "New calibration/test resampling protocol, supplementary to original intervals."
+    },
+    "357": {
+      "classification": "specification",
+      "assessment": "New re-scoring diagnostic; original inference precision remains unavailable."
+    },
+    "364": {
+      "classification": "specification",
+      "assessment": "New paired rotation comparison; interpretation described as comparison perturbation."
+    },
+    "370": {
+      "classification": "amendment",
+      "assessment": "Explicitly labels distance-to-target summary as already computed post hoc; observed range is not a guarantee; Section 4.3."
+    },
+    "375": {
+      "classification": "amendment",
+      "assessment": "Defines separate computational check and distinguishes it from a human audit; Appendix C."
+    },
+    "383": {
+      "classification": "status",
+      "assessment": "Code location and freeze claim."
+    },
+    "387": {
+      "classification": "status",
+      "assessment": "Recorded execution order and connection interruption."
+    },
+    "391": {
+      "classification": "correction",
+      "assessment": "Withdraws guarantee-restoration, equal-achieved-risk and AUROC upper-bound/no-threshold claims; narrows rotations, calibration explanation and independence wording; Sections 3.6, 4.3–4.4, 5–6."
+    },
+    "414": {
+      "classification": "context",
+      "assessment": "Later Addendum 10 status."
+    },
+    "417": {
+      "classification": "amendment",
+      "assessment": "Separates higher-than-MSA risk from target exceedance; comparisons remain exploratory; Section 4.3 and Table A8."
+    },
+    "425": {
+      "classification": "specification",
+      "assessment": "Generated-answer selective-risk supplement; aggregate equality is not per-item identity; Section 4.4."
+    },
+    "433": {
+      "classification": "correction",
+      "assessment": "Corrects Addendum 4 clock and bootstrap-mean centres; current Methods 3.5 / Appendices A and C retain original history."
+    }
+  },
+  "PILOT_NOTES.md": {
+    "1": {
+      "classification": "context",
+      "assessment": "Log title."
+    },
+    "3": {
+      "classification": "context",
+      "assessment": "Original exploratory purpose, not current causal claim."
+    },
+    "7": {
+      "classification": "specification",
+      "assessment": "Development resource/sampling description."
+    },
+    "12": {
+      "classification": "specification",
+      "assessment": "Development scoring description."
+    },
+    "17": {
+      "classification": "context",
+      "assessment": "Early hypotheses; negative evidence and later scope changes retained."
+    },
+    "22": {
+      "classification": "status",
+      "assessment": "Initial ALLaM outcomes, including unsupported hypotheses."
+    },
+    "30": {
+      "classification": "status",
+      "assessment": "Continuation marker."
+    },
+    "32": {
+      "classification": "status",
+      "assessment": "Initial Fanar observations."
+    },
+    "38": {
+      "classification": "correction",
+      "assessment": "Narrows conformal-break hypothesis to studied regime; early relative-overconfidence conclusion further revised at 49; Appendix F."
+    },
+    "44": {
+      "classification": "status",
+      "assessment": "Initial Qwen3 outcomes."
+    },
+    "49": {
+      "classification": "correction",
+      "assessment": "Changes overconfidence interpretation to model-specific, not Arabic-centric versus multilingual; current checkpoint comparison remains bounded, Sections 3.2 / 5.3."
+    },
+    "55": {
+      "classification": "amendment",
+      "assessment": "Rejects knows-but-fails interpretation and refocuses development intervention; logit-lens implementation later corrected at 82; Appendix F."
+    },
+    "62": {
+      "classification": "status",
+      "assessment": "Development probe observations."
+    },
+    "66": {
+      "classification": "status",
+      "assessment": "First intervention negative result."
+    },
+    "69": {
+      "classification": "context",
+      "assessment": "Early positive self-routing claim superseded by implementation and comparison corrections at 82/99/104/107."
+    },
+    "74": {
+      "classification": "correction",
+      "assessment": "Closes mean-direction intervention as unsupported and retains negative evidence; Appendix F."
+    },
+    "78": {
+      "classification": "amendment",
+      "assessment": "Development decision revises candidate claims; not a confirmatory decision rule or current causal conclusion."
+    },
+    "82": {
+      "classification": "correction",
+      "assessment": "Fixes double RMSNorm, churn definition, self-router calibration leakage/mismatch and Brier calculation; development only; Appendix F."
+    },
+    "89": {
+      "classification": "status",
+      "assessment": "Corrected Stage A results; cheap-fix interpretation narrowed at 114."
+    },
+    "99": {
+      "classification": "correction",
+      "assessment": "Equal-budget development comparison finds no internal-router advantage; Appendix F."
+    },
+    "104": {
+      "classification": "correction",
+      "assessment": "Drops internal self-routing, mending and knows-but-fails as contributions; later cheap-fix/instability readings also narrowed; Appendix F."
+    },
+    "107": {
+      "classification": "correction",
+      "assessment": "Extends no-internal-router-advantage result across tested development checkpoints; limits claim to evaluated variants; Appendix F."
+    },
+    "114": {
+      "classification": "correction",
+      "assessment": "Narrows removes-gap/50-items-suffice/any-predictor claims, fixes grouped splits and distinguishes row budget; Methods 3.6 / Appendix F."
+    },
+    "121": {
+      "classification": "correction",
+      "assessment": "Rebuilds rating templates, denominators and uncertainty counting; corrects freeze wording and adds S4; screen identity later corrected in plan; Methods 3.5 / Appendix E."
+    },
+    "126": {
+      "classification": "correction",
+      "assessment": "Contains review-6 interpretation limits, plug-in P1 changes and sensitivity-bound repair alongside primary results; Methods 3.5 / Appendix C."
+    },
+    "139": {
+      "classification": "context",
+      "assessment": "Historical human-audit heading is superseded by plan 167/182; source intervals superseded by seed-0 reconstruction; Section 4.2 / Appendix E."
+    },
+    "146": {
+      "classification": "correction",
+      "assessment": "Limits embedding-fidelity interpretation and judges equivalence unresolved; Section 4.2 / 5.3."
+    },
+    "151": {
+      "classification": "correction",
+      "assessment": "Corrects AraDiCE provenance to machine translation plus human post-editing and applies wording limits; Section 3.1."
+    },
+    "153": {
+      "classification": "correction",
+      "assessment": "Corrects numerical-immunity, equal-budget, additive-decomposition and position/generation interpretations; documents restored stale plan; Methods 3.5–3.6 and Sections 4.3–4.4."
+    },
+    "174": {
+      "classification": "correction",
+      "assessment": "Interim robustness prompts withdrawal of standalone P3 instability claim; final whole-model results take precedence; Section 4.4."
+    },
+    "188": {
+      "classification": "correction",
+      "assessment": "Withdraws guarantee/AUROC/calibration-cause claims; fixes MAG 3-of-4 to 2-of-4, retracts no-number-changed assertion; reports precision discrepancies and final P3 evidence; Sections 4.3–4.4 / Appendix C."
+    },
+    "215": {
+      "classification": "status",
+      "assessment": "Completion record with final generation outcomes, not new interpretation."
+    },
+    "222": {
+      "classification": "correction",
+      "assessment": "Separates risk comparison from exceedance, removes policy-promise language and limits generation claim; aggregate/per-item qualification retained, Sections 4.3–4.4."
+    },
+    "238": {
+      "classification": "correction",
+      "assessment": "Submission preparation contains multiple numeric, provenance, family-count, timing, D4-ceiling and reproducibility corrections; current results, Methods 3.1–3.5, Appendices A–D and References."
+    },
+    "289": {
+      "classification": "correction",
+      "assessment": "v0.4 prose/reference corrections, removal of unsupported literature statements and duplicate Proceedings wording; Related Work / References."
+    },
+    "308": {
+      "classification": "correction",
+      "assessment": "Fixes table double numbering, figure titles/captions and dense presentation; current generated tables/figures."
+    },
+    "326": {
+      "classification": "status",
+      "assessment": "Local staging/verification event; does not independently certify chronology."
+    },
+    "331": {
+      "classification": "status",
+      "assessment": "Historical repository/author-block publication event, not a new R2 release."
+    },
+    "340": {
+      "classification": "correction",
+      "assessment": "Six displayed P1 values and sample-versus-bootstrap centres corrected; seeds, precision, tie-sort, freeze timing, screen meaning and clock clarified; official geometry retained; Methods 3.3–3.7 / Appendix C."
+    }
+  }
+}

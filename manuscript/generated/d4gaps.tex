@@ -4,7 +4,7 @@
 \setlength{\LTleft}{0pt plus 1fill}\setlength{\LTright}{0pt plus 1fill}\setlength{\LTcapwidth}{\linewidth}
 \setlength{\LTpre}{8pt}\setlength{\LTpost}{8pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.1176488\linewidth-1.6666667\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.0808792\linewidth-1.6666667\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2720573\linewidth-1.6666667\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.1029390\linewidth-1.6666667\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2132379\linewidth-1.6666667\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2132379\linewidth-1.6666667\tabcolsep\relax}@{}}
-\caption{D4 change in answered fraction after adaptation and residual difference from MSA at the same nominal target. The change column includes its fixed interval; residual intervals are shown both ways. The full double-resampled adapted-risk intervals are in \texttt{S91\_calibration\_sensitivity.csv}.}\label{tab:d4gaps}\\
+\caption{Exploratory analysis. D4 change in answered fraction after adaptation and residual difference from MSA at the same nominal target. The change column includes its fixed interval; residual intervals are shown both ways. The full double-resampled adapted-risk intervals are in \texttt{S91\_calibration\_sensitivity.csv}. 1,420 test keys and 808 calibration keys per version. Fixed: pointwise 95\% paired test-key bootstrap (2,000 replicates); double: independent calibration/test-key resampling (1,000 replicates). No multiplicity adjustment to intervals.}\label{tab:d4gaps}\\
 \toprule
 Model & Var. & Change [fixed CI] & Residual & Fixed CI & Double CI \\
 \midrule
@@ -31,10 +31,10 @@ Qwen3 & SYR & $-0.075\;[-0.089,\,-0.061]$ & $-0.196$ & $[-0.223,\,-0.169]$ & $[-
 Qwen3 & EGY & $-0.110\;[-0.127,\,-0.094]$ & $-0.170$ & $[-0.194,\,-0.146]$ & $[-0.254,\,-0.066]$ \\
 Qwen3 & KSA & $-0.008\;[-0.013,\,-0.004]$ & $-0.075$ & $[-0.098,\,-0.054]$ & $[-0.154,\,0.012]$ \\
 Qwen3 & UAE & $-0.032\;[-0.042,\,-0.023]$ & $-0.087$ & $[-0.109,\,-0.064]$ & $[-0.168,\,0.024]$ \\
-Gemma & MAG & $-0.008\;[-0.013,\,-0.004]$ & $-0.190$ & $[-0.214,\,-0.168]$ & $[-0.258,\,-0.154]$ \\
-Gemma & SYR & $-0.079\;[-0.093,\,-0.065]$ & $-0.202$ & $[-0.227,\,-0.180]$ & $[-0.279,\,-0.111]$ \\
-Gemma & EGY & $-0.009\;[-0.014,\,-0.004]$ & $-0.079$ & $[-0.100,\,-0.058]$ & $[-0.139,\,0.006]$ \\
-Gemma & KSA & $0.002\;[0.000,\,0.005]$ & $-0.072$ & $[-0.092,\,-0.051]$ & $[-0.143,\,-0.020]$ \\*
-Gemma & UAE & $0.024\;[0.016,\,0.032]$ & $-0.010$ & $[-0.031,\,0.011]$ & $[-0.092,\,0.049]$ \\
+Gemma-2-9B & MAG & $-0.008\;[-0.013,\,-0.004]$ & $-0.190$ & $[-0.214,\,-0.168]$ & $[-0.258,\,-0.154]$ \\
+Gemma-2-9B & SYR & $-0.079\;[-0.093,\,-0.065]$ & $-0.202$ & $[-0.227,\,-0.180]$ & $[-0.279,\,-0.111]$ \\
+Gemma-2-9B & EGY & $-0.009\;[-0.014,\,-0.004]$ & $-0.079$ & $[-0.100,\,-0.058]$ & $[-0.139,\,0.006]$ \\
+Gemma-2-9B & KSA & $0.002\;[0.000,\,0.005]$ & $-0.072$ & $[-0.092,\,-0.051]$ & $[-0.143,\,-0.020]$ \\*
+Gemma-2-9B & UAE & $0.024\;[0.016,\,0.032]$ & $-0.010$ & $[-0.031,\,0.011]$ & $[-0.092,\,0.049]$ \\
 \end{longtable}
 \endgroup

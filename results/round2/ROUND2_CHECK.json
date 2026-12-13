@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "direct_operating_values": 252,
+  "max_absolute_difference": 5.551115123125783e-17,
+  "screen_rows": 400,
+  "screen_keys": 80,
+  "screen_decomposition": [
+    {
+      "source": "development",
+      "version": "all",
+      "keys": 50,
+      "pairs": 250,
+      "meaning_only": 65,
+      "answer_only": 0,
+      "both": 16,
+      "composite": 81,
+      "composite_rate": 0.324,
+      "answer_no": 16,
+      "answer_unsure": 73
+    },
+    {
+      "source": "test",
+      "version": "all",
+      "keys": 30,
+      "pairs": 150,
+      "meaning_only": 51,
+      "answer_only": 6,
+      "both": 10,
+      "composite": 67,
+      "composite_rate": 0.44666666666666666,
+      "answer_no": 16,
+      "answer_unsure": 43
+    },
+    {
+      "source": "all",
+      "version": "all",
+      "keys": 80,
+      "pairs": 400,
+      "meaning_only": 116,
+      "answer_only": 6,
+      "both": 26,
+      "composite": 148,
+      "composite_rate": 0.37,
+      "answer_no": 32,
+      "answer_unsure": 116
+    }
+  ],
+  "Gemma_SYR_double_interval": [
+    -0.00021615807678973688,
+    0.08412034657557177
+  ],
+  "Qwen3_KSA_risk": 0.20027063599458728,
+  "new_model_calls": 0,
+  "new_human_ratings": 0,
+  "scope": "Checks stored inputs and arithmetic, not original inference or semantic equivalence."
+}

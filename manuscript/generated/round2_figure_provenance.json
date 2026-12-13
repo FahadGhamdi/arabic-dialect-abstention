@@ -1,0 +1,12 @@
+{
+  "purpose": "Regenerate the interval-width figure from corrected outputs, and P1 and risk curves from their preserved inputs",
+  "inputs": {
+    "scripts/make_figures.py": "09cd071dc30e1e1cfd89dcf2a4f91d9cd6088a828389360d6f4bb96ac3f12b26",
+    "results/round2c/sens/S91_calibration_sensitivity.csv": "0b51d82cded55ae47c8a1b6e8627e6a492f7074d9ece28e83ab359b534f1f047"
+  },
+  "outputs": {
+    "figC_interval_widths.pdf": "2483af11abfff83ce2d40b4cc39a6382c7b3026b37f7302b6a397bee865a0a49",
+    "figP1_matched_risk.pdf": "a16a736831e6870b83a3b8440bd69d7bd8ceb9c073e0a51d991c1485840ccad8",
+    "figA_risk_coverage.pdf": "7019681c3ac73e5e57155711a236bbfb489001590232c9dee46bd966637c1cd6"
+  }
+}

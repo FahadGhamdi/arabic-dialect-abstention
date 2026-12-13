@@ -1,0 +1,15 @@
+{
+  "stage": "router",
+  "seconds": 4.182434250134975,
+  "membership_indicators_checked": 795200,
+  "input_manifest_sha256": "fb99188cada10aea5d6be67dbf969973d25995afc84421d664e4a9ae5c858816",
+  "peak_rss_bytes": 830144512,
+  "python": "3.11.16 (main, Sep  1 2026, 14:08:22) [Clang 22.1.3 ]",
+  "numpy": "2.4.6",
+  "pandas": "3.1.0",
+  "new_model_inference": false,
+  "new_human_ratings": false,
+  "rows": 280,
+  "historical_replay_checks": 280,
+  "max_historical_difference": 0.0
+}

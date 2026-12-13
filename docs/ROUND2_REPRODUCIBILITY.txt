@@ -1,0 +1,31 @@
+ROUND-TWO REPRODUCIBILITY — 9 December 2026
+
+Scope: archived-input recalculation and presentation changes only. No human ratings, model calls, new weights or source-dataset text were added. The original scores, splits, historical analysis scripts, plan and log remain unchanged.
+
+The preceding Revision Protocol 11 results remain available, including the complete calibration-draw grid. The fresh revision_validate.py check reconstructs 252 recorded operating-point values and independently checks 9,408 budget values across draws 0 and 999. The complete equal-budget analysis contains 1,000 draws; the spot check does not imply that all draws were independently reimplemented.
+
+Round-two commands from this companion root:
+  python tools/round2_check.py
+  python tools/round2_precision.py
+  python tools/round2_errata.py
+  python tools/revision_validate.py
+
+To recheck the screen without overwriting historical outputs, copy ratings_session1_400.csv, ratings_session2_150.csv and adjudication_150.csv from results/audit_recomputed into a separate directory, then run:
+  python tools/audit_screen.py --ratings-dir <that-directory> --seed 0 --replicates 2000
+The delivered separate run is results/round2/screen_recheck. It reproduces all four kappa estimates, source counts, flag rates and seeded intervals. It does not create new screening judgements.
+
+Round-two precision summaries compare archived aggregate files and the preserved historical cross-environment comparison record. They quantify observed discrepancies over those grids, not errors against missing full-precision scores. Tables A12 and A32 distinguish the two comparison types; the full 94-row per-metric summary is supplied.
+
+For source presentation regeneration, copy results/round2 into manuscript/results/round2, then follow manuscript/README.md. Regenerate the three updated appendix figures with:
+  python tools/round2_figures.py --manuscript manuscript
+The wrapper uses unchanged original plotting functions and data, with display-name/size/label changes. Other table/figure generators are supplied under manuscript/tools.
+
+Environment: the existing revision environment and original inference limitations are separately documented. No packages were installed for this revision. requirements-revision.txt describes the numerical analysis environment; a TeX installation is additionally required for the manuscript and rotation-figure build.
+
+The journal source and supplementary inputs match the preceding R1c file sets. The current manuscript is manuscript/main.tex. Old root figures and historical reports remain historical; use the manuscript figures and the round-two file index for this submission. Public GitHub v1.0 continues to identify the original release; no round-two publication is asserted.
+
+R2b review correction (9 December): tools/round2_ties.py performs a descriptive complete 112-cell check using the ORIGINAL D4 thresholds. It reproduces their test fractions and risks, compares the archived revision reconstruction, and evaluates a separate complete-block rule. Three original/revision thresholds differ; five original calibration acceptances exceed the target, versus four revision cases. The block rule changes five original thresholds, none MSA. Full CSVs and hashes are in results/round2b. This post-hoc sensitivity adds no confidence intervals or guarantees. It does not alter original primary estimates.
+
+The correction index generator now uses a curated assessment of all 98 nonempty passages (698 nonblank lines) in the two preserved logs, including 47 correction/amendment passages. It checks complete passage coverage and retains verbatim excerpts and hashes. Classification is interpretive; this is not proof of historical chronology or completeness outside those two files.
+
+After recalculation, copy results/round2b to manuscript/results/round2b, run manuscript/tools/round2_tie_tables.py after the other table generators, and rebuild the manuscript and file index.

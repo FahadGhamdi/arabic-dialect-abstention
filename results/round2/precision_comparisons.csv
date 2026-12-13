@@ -1,0 +1,95 @@
+comparison,endpoint,target,cells,metric,max_absolute_difference
+stored probabilities versus reconstructed rounded logits,P1,MSA risk at half answered,28,t50,0.0
+stored probabilities versus reconstructed rounded logits,P1,MSA risk at half answered,28,answerable,0.0
+stored probabilities versus reconstructed rounded logits,S4,0.15,28,tau,1.2444186452187367e-05
+stored probabilities versus reconstructed rounded logits,S4,0.15,28,answered,0.0007042253521127306
+stored probabilities versus reconstructed rounded logits,S4,0.15,28,realised_risk,0.00048701298701298024
+stored probabilities versus reconstructed rounded logits,S4,0.2,28,tau,1.035667967963505e-05
+stored probabilities versus reconstructed rounded logits,S4,0.2,28,answered,0.0007042253521126751
+stored probabilities versus reconstructed rounded logits,S4,0.2,28,realised_risk,0.0003077261237498796
+stored probabilities versus reconstructed rounded logits,S4,0.25,28,tau,1.177778227079429e-05
+stored probabilities versus reconstructed rounded logits,S4,0.25,28,answered,0.0007042253521126751
+stored probabilities versus reconstructed rounded logits,S4,0.25,28,realised_risk,0.001017474724635814
+stored probabilities versus reconstructed rounded logits,S4,0.3,28,tau,0.0032684340142815627
+stored probabilities versus reconstructed rounded logits,S4,0.3,28,answered,0.010563380281690127
+stored probabilities versus reconstructed rounded logits,S4,0.3,28,realised_risk,0.005923861457651891
+stored probabilities versus reconstructed rounded logits,P2,0.2,28,cov_msathr,0.0007042253521126751
+stored probabilities versus reconstructed rounded logits,P2,0.2,28,size_msathr,0.0
+stored probabilities versus reconstructed rounded logits,P2,0.2,28,cov_ownthr,0.0
+stored probabilities versus reconstructed rounded logits,P2,0.2,28,size_ownthr,0.0007042253521127861
+stored probabilities versus reconstructed rounded logits,P2,0.2,28,size_ratio,0.00044111160123505577
+stored probabilities versus reconstructed rounded logits,P2,0.3,28,cov_msathr,0.0014084507042253502
+stored probabilities versus reconstructed rounded logits,P2,0.3,28,size_msathr,0.0014084507042253502
+stored probabilities versus reconstructed rounded logits,P2,0.3,28,cov_ownthr,0.0
+stored probabilities versus reconstructed rounded logits,P2,0.3,28,size_ownthr,0.008450704225352101
+stored probabilities versus reconstructed rounded logits,P2,0.3,28,size_ratio,0.007138607971445499
+historical cross-environment rerun,results/confirm/P1_selective.csv,all archived targets,28,d_answerable,3.5563380281697365e-05
+historical cross-environment rerun,results/confirm/P1_selective.csv,all archived targets,28,d_lo,0.0006866197183098555
+historical cross-environment rerun,results/confirm/P1_selective.csv,all archived targets,28,d_hi,0.0007042253521126751
+historical cross-environment rerun,results/confirm/P1_selective.csv,all archived targets,28,aurc,0.0001539540271934675
+historical cross-environment rerun,results/confirm/P1_selective.csv,all archived targets,28,d_aurc,6.228007284718451e-06
+historical cross-environment rerun,results/confirm/P1_selective.csv,all archived targets,28,d_aurc_lo,0.00012559826536273633
+historical cross-environment rerun,results/confirm/P1_selective.csv,all archived targets,28,d_aurc_hi,9.544085781662548e-05
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,tau_v,0.017020000000000035
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,answered_v_thr,0.015492957746478908
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,ans_lo,0.014771126760563358
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,ans_hi,0.016901408450704203
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,realised_risk_v_thr,0.019503900267871327
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,risk_lo,0.01806148855044659
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,risk_hi,0.01897714820345084
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,recoverable,0.015492957746478908
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,rec_lo,0.017605633802816878
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,rec_hi,0.013380281690140883
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,residual_gap,0.015492957746478908
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,res_lo,0.015492957746478908
+historical cross-environment rerun,results/diag/D4_variety_threshold.csv,all archived targets,112,res_hi,0.015492957746478853
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,s4_d_ans_rs,1.408450704223907e-05
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,s4_lo_rs,0.0007042253521125641
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,s4_width_ratio,0.013513513513513153
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,risk_rs,1.7194384773794313e-05
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,d4_res_rs,5.6338028169039545e-05
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,d4_res_hi_rs,0.001373239436619749
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,d4_riskv_rs,4.08535278940414e-05
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,d4_riskv_hi_rs,0.00017196242727876565
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,d4_rec_rs,6.830985915493026e-05
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,d4_rec_lo_rs,1.7605633802819654e-05
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,d4_rec_hi_rs,0.0007218309859154809
+historical cross-environment rerun,results/sens/S91_calibration_sensitivity.csv,all archived targets,24,tau_v_median,0.0011200000000000099
+historical cross-environment rerun,results/sens/S91_rotation_sensitivity.csv,all archived targets,24,d_ans_avg_rs,3.0500000000002747e-05
+historical cross-environment rerun,results/sens/S91_rotation_sensitivity.csv,all archived targets,24,lo_rs,1.2499999999998623e-05
+historical cross-environment rerun,results/sens/S92_reproducibility.csv,all archived targets,24,d_p1_confirm,0.0040000000000000036
+historical cross-environment rerun,results/supp/S101_risk_diff.csv,all archived targets,28,d_risk_rs,1.6225796732452502e-05
+historical cross-environment rerun,results/supp/S101_risk_diff.csv,all archived targets,28,d_risk_rs_lo,0.0008742081354986679
+historical cross-environment rerun,results/supp/S101_risk_diff.csv,all archived targets,28,d_risk_rs_hi,0.00034124161272803405
+historical cross-environment rerun,results/supp/S101_risk_diff.csv,all archived targets,28,risk_rs_lo,2.3877745940759088e-06
+historical cross-environment rerun,results/validity/L1_ifm_filter.csv,all archived targets,20,dp1_lo,0.0020950704225352057
+historical cross-environment rerun,results/validity/L1_ifm_filter.csv,all archived targets,20,dp1_hi,7.042253521119535e-05
+historical cross-environment rerun,results/validity/L1_ifm_filter.csv,all archived targets,20,kept_dp1_lo,0.002238805970149249
+historical cross-environment rerun,results/validity/L1_ifm_filter.csv,all archived targets,20,kept_dp1_hi,1.851851851850106e-05
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,n,1.0
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,sim_mean,4.492993082605423e-05
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dacc,0.0023550191345305116
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dacc_lo,0.010210212219337822
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dacc_hi,0.006351303735024725
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,chg,0.0021141649048626032
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,chg_lo,0.009892864470432916
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,chg_hi,0.009194164191220489
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dp1,0.012684989429175508
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dp1_lo,0.042283298097251565
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dp1_hi,0.023540378765577435
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dcov,0.0021810688575480963
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dcov_lo,0.010883823516293328
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dcov_hi,0.010602603901838523
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dans,0.0021141649048626032
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dans_lo,0.01057082452431285
+historical cross-environment rerun,results/validity/L2_fidelity.csv,all archived targets,80,dans_hi,0.010512729592064275
+historical cross-environment rerun,results/validity/L4_aradice.csv,all archived targets,8,dacc_lo,0.0014285714285714457
+historical cross-environment rerun,results/validity/L4_aradice.csv,all archived targets,8,dacc_hi,0.0007142857142857784
+historical cross-environment rerun,results/validity/L4_aradice.csv,all archived targets,8,chg_lo,0.001428571428571418
+historical cross-environment rerun,results/validity/L4_aradice.csv,all archived targets,8,chg_hi,0.001428571428571418
+historical cross-environment rerun,results/validity/L4_aradice.csv,all archived targets,8,dp1_lo,0.003553571428571406
+historical cross-environment rerun,results/validity/L4_aradice.csv,all archived targets,8,dp1_hi,0.002857142857142836
+historical cross-environment rerun,results/validity/L4_aradice.csv,all archived targets,8,dcov_lo,0.0028571428571427804
+historical cross-environment rerun,results/validity/L4_aradice.csv,all archived targets,8,dcov_hi,0.002142857142857224
+historical cross-environment rerun,results/validity/L4_aradice.csv,all archived targets,8,dans_lo,0.0014285714285714457
+historical cross-environment rerun,results/validity/L4_aradice.csv,all archived targets,8,dans_hi,0.0007142857142857229

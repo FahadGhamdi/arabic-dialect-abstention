@@ -1,0 +1,7 @@
+{
+  "source_sha256": {
+    "results/round2c/P2_before_after.csv": "661925e7a9190bffc86c7bf8518e5160f253db29bde9e552c7613b192675fabe",
+    "results/round2c/membership_original_448.csv": "8f29c35c2580c01960fcb6e5f544244a8ce7c963170e10449519e274a6785898"
+  },
+  "output_sha256": "3674e734f92b19cddc7bb3e7985ddaaff29220074179584ed7c290dbe9b72f69"
+}

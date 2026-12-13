@@ -1,83 +1,33 @@
-# Risk and Coverage across Arabic Dialects in Selective Question Answering
+# Risk and Coverage in Selective Question Answering across Published Arabic Benchmark Versions
 
-Submission companion v1.0 (Git tag `v1.0`, 9 November 2026), prepared from the public repository at commit
-`8e103a0dacb7762e2f4f3ba47ad48a81eb602102`. This archive includes corrections
-and additions made during the submission audit; the cited historical GitHub
-commit does not contain those additions. See `docs/SUBMISSION_AUDIT.md`.
+Fahad AlGhamdi · R3 · 13 December 2026
 
-## Contents
+[Revision archive v2.0](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0) · [Original submission v1.0](https://github.com/FahadGhamdi/arabic-dialect-abstention/tree/v1.0)
 
-- `manuscript/`: complete Overleaf source, official supplied MDPI class,
-  generated appendix tables, seven figure PDFs, bibliography and table-to-source index.
-- `results/`: original individual model outputs and historical analysis results.
-- `results/audit_recomputed/`: text-free ratings from 400 first-session pairs,
-  150 second-session pairs and 150 adjudications; recomputed agreement, screen
-  rates, associations and sensitivity results. These are LLM screening judgments.
-- `scripts/`: archived scoring and analysis programs. `scripts/audit_analyze.py`
-  is a new entry point for the reconstructed screen analysis; it was not the
-  code used in the original interactive session.
-- `tools/`: submission audit, screen reconstruction, data preparation and isolated replay.
-- `verification_outputs/`: numerical outputs from the current replay, kept separate
-  from historical results because some tie-sensitive statistics differ.
-- `docs/`: claim ledger, checks, environment, file index and audit reports.
-- `ANALYSIS_PLAN.md`, `versions/`, `PILOT_NOTES.md`: unchanged historical record.
-  Original claims and obsolete paths in those records are historical, not current instructions.
-- `SHA256SUMS.txt`: checksums of the current archive, excluding this manifest itself.
+For the journal deposit, download **Supplementary_Reproducibility_R3.zip** from the release. Compare its SHA-256 with the adjacent checksum and unpack it. The current typesetting source is in [manuscript](manuscript/README.md). The [file index](manuscript/docs/FILE_INDEX.md) identifies the inputs for each table and figure.
 
-## Reproduce the submission without model inference
+## Verification
 
-Use Python 3.11 with the existing dependencies recorded in
-`requirements-analysis.txt`. No model weights are needed for these calculations.
-Run from this archive's root. The commands write only the explicitly chosen
-private or replay directories and generated screening outputs.
+From the unpacked archive root, run the read-only integrity and numerical checks before regenerating any files.
 
 ```sh
-python tools/check_score_integrity.py --repository . --output score_check.json
-python tools/check_independent_cells.py --repository . --output independent_cells.json
-python tools/audit_screen.py --ratings-dir results/audit_recomputed
-python tools/audit_sensitivity.py --repository . --ratings-dir results/audit_recomputed
-python tools/update_submission_ledger.py --repository .
-python scripts/check_ledger.py
-python manuscript/tools/make_appendix_tables.py --check
+python3 -B tools/verify_revision.py
 ```
 
-Two analyses, the S2 text router and G2 option-string extraction, require publisher
-texts. Rebuild the private input from the pinned publisher snapshot; the script
-verifies its checksum and all 21,945 identity/label rows against `data/damm_keys.csv`.
-Neither this input nor the original screening workbook is redistributed.
+The full stored-score replay uses Python 3.11.16 with the packages in requirements-revision.txt on a POSIX system. The reference machine ran macOS with AC power and at least 8 GiB of available RAM and 10 GiB of free disk. Use the recorded environment for strict comparisons. In that environment run
 
 ```sh
-python tools/prepare_damm_texts.py --skeleton data/damm_keys.csv --output-dir ../private_damm
-python tools/reproduce_submission.py --repository . --work-dir ../fresh_replay --text-input ../private_damm/damm.csv
+python3 -B tools/replay_revision.py
+python3 -B tools/check_r2d_points.py
 ```
 
-The replay directory must not already exist. It retains the historical analysis
-code in this archive unchanged, records report/path adaptations in a diff and
-recomputes all confirmatory, diagnostic, rotation/generation, calibration
-sensitivity, validity and screening statistics. Inspect the file comparisons;
-exact byte identity across software environments is not claimed. The current
-audit ran this sequence without generating any new model judgments or inference.
+The first command runs the five correction stages in a temporary directory, retaining the released text-router assignments, and compares the 19 CSV payloads, decompressing gzip files before comparison. The second compares the archived point estimates with a separate supplied point table. See [R3 verification](docs/R3_VERIFICATION.md) for the scope and the small difference in the separate comparison. Instructions for regenerating the tables and figures are in [manuscript/README.md](manuscript/README.md).
 
-For the historical Matplotlib figures, an environment with the additional
-dependencies in `requirements-plots.txt` can run the replay with `--plots`.
-That optional plotting path was not newly executed in the submission audit.
-Figure A3's revised layout is independently generated from archived numbers by
-`manuscript/tools/make_rotation_figure.py` using pdfLaTeX/PGFPlots.
-All figure PDFs needed to compile the manuscript are included. In the replay,
-`scripts/make_figures.py` regenerates historical layouts; use the manuscript
-generator for the final A3 layout.
+## Evidence and limits
 
-## Limits of reproduction
-
-The scores and identifiers permit reanalysis, and the principal reported results
-were checked. Rounded probabilities and unspecified historical tie order lead to
-documented differences in some bootstrap intervals and secondary operating points.
-Original immutable weight revisions and the complete inference environment were
-not recorded. The current dependency record is for the submission audit, not a
-retroactive record of model inference. Stored-score consistency does not prove
-the provenance of a historical model run. See the detailed audit for exact scope.
-
-The source datasets remain available from their publishers under their own terms.
-Code is licensed under MIT; result tables and documentation follow `LICENSE-DATA.md`. The supplied MDPI template retains its own copyright and licence notices.
-No DOI is asserted for this prepared archive. Journal-assigned identifiers in the
-official submission template are placeholders until assigned by the publisher.
+- Current conformal estimates, intervals, draw files and verification reports are under results/round2c/. The source folders from earlier stages are retained to reproduce the historical comparisons and unchanged endpoints. The correction and the historical formula are described in [the correction protocol](docs/CONFORMAL_CONSISTENCY_CORRECTION.txt).
+- Original scores, split keys, analysis plans, scripts and dated records are preserved. The original figures at repository root and the v1.0 PDF under historical_submission/ are historical. Use manuscript/figures/ for R3.
+- The [analysis plan](ANALYSIS_PLAN.md), [pilot notes](PILOT_NOTES.md) and dated protocols support Table A1. Earlier documents describe their own stage and may use older terminology, paths and numerical conventions. This release supersedes their reproduction instructions for the corrected conformal outputs.
+- The screen records are model judgments. The release contains no new human ratings. The data support comparisons among published benchmark versions under the evaluated prompts. They cannot establish a causal effect of dialect.
+- Source question texts and model weights are excluded. The archived router assignments support downstream calculations. Rebuilding the text router or mapping generated letters from text requires the original text inputs. Repeating inference also requires the models. Exact historical weight revisions and the complete original inference environment are unavailable. See [the original submission audit](docs/SUBMISSION_AUDIT.md) and [the revision environment](docs/REVISION_ENVIRONMENT.json).
+- See LICENSE and LICENSE-DATA.md for reuse terms. Publisher template files and external resources retain their own terms.

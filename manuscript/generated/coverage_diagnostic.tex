@@ -1,0 +1,37 @@
+\begingroup\small\setstretch{1}\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}llrrrrr@{}}
+\caption{Exploratory conditional coverage diagnostic added in the final revision audit. Corrected own-variety quantiles at nominal coverage 0.70; 1,420 test keys per row. Exact intervals are pointwise. One-sided deficit tests fix calibration and assume independent Bernoulli outcomes with a common coverage probability; Holm adjustment covers all 28 cells. Probability bands reduce display precision only; they do not repair the working-model assumptions. These are not tests of the marginal conformal guarantee.}\label{tab:coverage_diagnostic}\\
+\toprule Model & Version & Covered & Coverage & 95\% interval & $p$ & Holm $p$ \\
+\midrule\endfirsthead
+\multicolumn{7}{l}{\small\itshape Table~\thetable\ (continued)}\\
+\toprule Model & Version & Covered & Coverage & 95\% interval & $p$ & Holm $p$ \\
+\midrule\endhead\midrule\endfoot\bottomrule\endlastfoot
+ALLaM & MSA & 968 & 0.682 & [0.657, 0.706] & $\geq0.05$ & $\geq0.05$ \\
+ALLaM & EGY & 973 & 0.685 & [0.660, 0.709] & $\geq0.05$ & $\geq0.05$ \\
+ALLaM & KSA & 961 & 0.677 & [0.652, 0.701] & $[0.01,0.05)$ & $\geq0.05$ \\
+ALLaM & MAG & 933 & 0.657 & [0.632, 0.682] & $<0.01$ & $<0.01$ \\
+ALLaM & SYR & 982 & 0.692 & [0.667, 0.716] & $\geq0.05$ & $\geq0.05$ \\
+ALLaM & UAE & 946 & 0.666 & [0.641, 0.691] & $<0.01$ & $\geq0.05$ \\
+ALLaM & ENG & 979 & 0.689 & [0.665, 0.713] & $\geq0.05$ & $\geq0.05$ \\
+Fanar & MSA & 985 & 0.694 & [0.669, 0.718] & $\geq0.05$ & $\geq0.05$ \\
+Fanar & EGY & 990 & 0.697 & [0.673, 0.721] & $\geq0.05$ & $\geq0.05$ \\
+Fanar & KSA & 1002 & 0.706 & [0.681, 0.729] & $\geq0.05$ & $\geq0.05$ \\
+Fanar & MAG & 982 & 0.692 & [0.667, 0.716] & $\geq0.05$ & $\geq0.05$ \\
+Fanar & SYR & 960 & 0.676 & [0.651, 0.700] & $[0.01,0.05)$ & $\geq0.05$ \\
+Fanar & UAE & 995 & 0.701 & [0.676, 0.724] & $\geq0.05$ & $\geq0.05$ \\
+Fanar & ENG & 980 & 0.690 & [0.665, 0.714] & $\geq0.05$ & $\geq0.05$ \\
+Qwen3 & MSA & 994 & 0.700 & [0.675, 0.724] & $\geq0.05$ & $\geq0.05$ \\
+Qwen3 & EGY & 1024 & 0.721 & [0.697, 0.744] & $\geq0.05$ & $\geq0.05$ \\
+Qwen3 & KSA & 1027 & 0.723 & [0.699, 0.746] & $\geq0.05$ & $\geq0.05$ \\
+Qwen3 & MAG & 974 & 0.686 & [0.661, 0.710] & $\geq0.05$ & $\geq0.05$ \\
+Qwen3 & SYR & 1015 & 0.715 & [0.691, 0.738] & $\geq0.05$ & $\geq0.05$ \\
+Qwen3 & UAE & 993 & 0.699 & [0.675, 0.723] & $\geq0.05$ & $\geq0.05$ \\
+Qwen3 & ENG & 1000 & 0.704 & [0.680, 0.728] & $\geq0.05$ & $\geq0.05$ \\
+Gemma-2-9B & MSA & 1001 & 0.705 & [0.680, 0.729] & $\geq0.05$ & $\geq0.05$ \\
+Gemma-2-9B & EGY & 995 & 0.701 & [0.676, 0.724] & $\geq0.05$ & $\geq0.05$ \\
+Gemma-2-9B & KSA & 992 & 0.699 & [0.674, 0.722] & $\geq0.05$ & $\geq0.05$ \\
+Gemma-2-9B & MAG & 983 & 0.692 & [0.668, 0.716] & $\geq0.05$ & $\geq0.05$ \\
+Gemma-2-9B & SYR & 997 & 0.702 & [0.678, 0.726] & $\geq0.05$ & $\geq0.05$ \\
+Gemma-2-9B & UAE & 1004 & 0.707 & [0.683, 0.731] & $\geq0.05$ & $\geq0.05$ \\
+Gemma-2-9B & ENG & 995 & 0.701 & [0.676, 0.724] & $\geq0.05$ & $\geq0.05$ \\
+\end{longtable}\endgroup

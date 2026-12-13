@@ -4,7 +4,7 @@
 \setlength{\LTleft}{0pt plus 1fill}\setlength{\LTright}{0pt plus 1fill}\setlength{\LTcapwidth}{\linewidth}
 \setlength{\LTpre}{0pt}\setlength{\LTpost}{8pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{\dimexpr 0.1338613\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.0866109\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.2913429\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.1102411\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.1259813\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.1259813\linewidth-1.7142857\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.1259813\linewidth-1.7142857\tabcolsep\relax}@{}}
-\caption{G1 on 500 keys per variety. Agreement excludes unextractable answers (Unext.). Acceptance uses original-order re-scoring and the original MSA threshold.}\label{tab:g1}\\
+\caption{Exploratory analysis. G1 on 500 keys per variety. Agreement excludes unextractable answers (Unext.). Acceptance uses original-order re-scoring and the original MSA threshold. 500 test keys per version; agreement uses the extractable subset and selective risk the accepted subset. Agreement intervals are pointwise 95\% paired key-bootstrap intervals (2,000 replicates), without multiplicity adjustment. Selective risks are point estimates.}\label{tab:g1}\\
 \toprule
 Model & Var. & Agreement [CI] & Unext. & Accepted fraction & Logit risk & Gen. risk \\
 \midrule
@@ -37,12 +37,12 @@ Qwen3 & EGY & $0.948\;[0.928,\,0.966]$ & $0.000$ & $0.516$ & $0.194$ & $0.194$ \
 Qwen3 & KSA & $0.962\;[0.944,\,0.978]$ & $0.000$ & $0.528$ & $0.170$ & $0.170$ \\
 Qwen3 & UAE & $0.942\;[0.920,\,0.962]$ & $0.000$ & $0.536$ & $0.179$ & $0.179$ \\
 Qwen3 & ENG & $0.960\;[0.942,\,0.976]$ & $0.000$ & $0.748$ & $0.088$ & $0.088$ \\
-Gemma & MSA & $0.918\;[0.892,\,0.942]$ & $0.000$ & $0.454$ & $0.150$ & $0.150$ \\
-Gemma & MAG & $0.902\;[0.876,\,0.926]$ & $0.000$ & $0.282$ & $0.191$ & $0.191$ \\
-Gemma & SYR & $0.918\;[0.894,\,0.940]$ & $0.000$ & $0.332$ & $0.199$ & $0.199$ \\
-Gemma & EGY & $0.950\;[0.930,\,0.968]$ & $0.000$ & $0.428$ & $0.234$ & $0.234$ \\
-Gemma & KSA & $0.926\;[0.902,\,0.948]$ & $0.000$ & $0.398$ & $0.201$ & $0.201$ \\
-Gemma & UAE & $0.950\;[0.930,\,0.968]$ & $0.000$ & $0.428$ & $0.178$ & $0.178$ \\*
-Gemma & ENG & $0.968\;[0.952,\,0.982]$ & $0.000$ & $0.710$ & $0.135$ & $0.135$ \\
+Gemma-2-9B & MSA & $0.918\;[0.892,\,0.942]$ & $0.000$ & $0.454$ & $0.150$ & $0.150$ \\
+Gemma-2-9B & MAG & $0.902\;[0.876,\,0.926]$ & $0.000$ & $0.282$ & $0.191$ & $0.191$ \\
+Gemma-2-9B & SYR & $0.918\;[0.894,\,0.940]$ & $0.000$ & $0.332$ & $0.199$ & $0.199$ \\
+Gemma-2-9B & EGY & $0.950\;[0.930,\,0.968]$ & $0.000$ & $0.428$ & $0.234$ & $0.234$ \\
+Gemma-2-9B & KSA & $0.926\;[0.902,\,0.948]$ & $0.000$ & $0.398$ & $0.201$ & $0.201$ \\
+Gemma-2-9B & UAE & $0.950\;[0.930,\,0.968]$ & $0.000$ & $0.428$ & $0.178$ & $0.178$ \\*
+Gemma-2-9B & ENG & $0.968\;[0.952,\,0.982]$ & $0.000$ & $0.710$ & $0.135$ & $0.135$ \\
 \end{longtable}
 \endgroup

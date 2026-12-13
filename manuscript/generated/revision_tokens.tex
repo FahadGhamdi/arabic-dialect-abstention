@@ -1,0 +1,11 @@
+\begin{table}[!htbp]\footnotesize\setlength{\tabcolsep}{2.8pt}\renewcommand{\arraystretch}{1.14}
+\caption{Recorded token accounting, added in revision. Input counts exclude padding and follow truncation; output counts use the stored non-pad counter and exclude EOS when it shares the pad identifier. These are not billed-token totals. Row counts identify the retained scoring/generation records for each run. Descriptive accounting totals, not confidence intervals or hypothesis tests.}\label{tab:revision_tokens}
+\centering\begin{tabular}{lrrrrr}
+\toprule Model & Main input & Rotation input & AraDiCE input & Raw output & Chat output \\ \midrule
+ALLaM & 7,776,820 & 5,928,976 & 1,252,881 & 7,636 & 7,226 \\
+Fanar & 9,905,267 & 7,554,568 & 1,431,632 & 28,000 & -- \\
+Qwen3 & 10,690,542 & 8,154,036 & 1,538,538 & 28,000 & -- \\
+Gemma-2-9B & 9,894,398 & 7,546,232 & 1,431,586 & 28,000 & -- \\
+\bottomrule\end{tabular}
+\par\smallskip\raggedright Per model: 18,424 main scoring records, 14,000 rotation scoring records, 6,000 AraDiCE scoring records, and 3,500 raw-prompt generations. Chat generation has 3,500 records for ALLaM only. Historical development counts are supplied in the CSV.
+\end{table}

@@ -1,0 +1,11 @@
+{
+  "generator": "tools/round2_tie_tables.py",
+  "inputs": {
+    "results/round2b/threshold_reconciliation.csv": "ffac85b9b0ea2c8cef545a65f3a9772f1f66fd8049a828752e6935710a8d465e",
+    "results/round2b/tie_block_sensitivity.csv": "25d83dd8b66a47628b716f7142a91972b4993a4661c50d5fb50698c0d1bc3dc1"
+  },
+  "outputs": {
+    "tie_reconciliation.tex": "93956d387e61d5592cb685b2a98d2a94aac9ab0e86e762144d5933aac1e1f449",
+    "tie_sensitivity.tex": "f8e250c5aa030015869639482c6d13e34546138afe37c5b66bddbbcd003a74ef"
+  }
+}

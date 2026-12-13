@@ -1,0 +1,76 @@
+REFERENCE FORMATTING REVIEW — 9 December 2026
+All 69 entries were inspected for bibliographic type, available proceedings metadata, pagination and identifier presentation. Bibliographic identity checks from the December 4 audit are retained; this pass completes missing fields from saved official metadata and newly retrieved official proceedings exports. No preprint is relabelled as a reviewed publication.
+DOI fields use bare identifiers consistently; the official MDPI bibliography style renders the hyperlinks. Sources without DOI retain their stable publication URL. Electronic proceedings without verified pagination retain their conference and URL rather than an invented page range.
+Primary metadata retrieved this round: https://proceedings.neurips.cc/paper_files/paper/25902-/bibtex ; https://proceedings.neurips.cc/paper_files/paper/19631-/bibtex ; https://papers.neurips.cc/paper_files/paper/26805-/bibtex ; https://proceedings.iclr.cc/paper_files/paper/4246-/bibtex ; https://proceedings.iclr.cc/paper_files/paper/5531-/bibtex ; https://aclanthology.org/L18-1535.pdf
+Journal formatting source: https://www.mdpi.com/journal/applsci/instructions (accessed 9 December 2026).
+elyaniv2010foundations: no field completion required or no further verified field available
+geifman2017selective: no field completion required or no further verified field available
+jones2021selective: no field completion required or no further verified field available
+kamath2020selective: completed address
+traub2024overcoming: completed pages, publisher, volume
+vovk2005algorithmic: no field completion required or no further verified field available
+vovk2012conditional: no field completion required or no further verified field available
+angelopoulos2023conformal: no field completion required or no further verified field available
+guo2017calibration: no field completion required or no further verified field available
+zheng2024robust: completed pages, volume
+pezeshkpour2024sensitivity: no field completion required or no further verified field available
+wang2024myanswer: no field completion required or no further verified field available
+robinson2023leveraging: no field completion required or no further verified field available
+zheng2023judging: completed pages, doi, publisher, volume
+altakrori2026dialectalarabicmmlu: no field completion required or no further verified field available
+mousi2025aradice: no field completion required or no further verified field available
+koto2024arabicmmlu: no field completion required or no further verified field available
+gema2025mmluredux: completed address
+hendrycks2021mmlu: no field completion required or no further verified field available
+allaith2025calibration: no field completion required or no further verified field available
+ifm2026verified: no field completion required or no further verified field available
+bari2025allam: no field completion required or no further verified field available
+fanar2025: no field completion required or no further verified field available
+qwen3: no field completion required or no further verified field available
+gemma2: no field completion required or no further verified field available
+wang2024multilinguale5: no field completion required or no further verified field available
+nosek2018preregistration: no field completion required or no further verified field available
+efron1993bootstrap: no field completion required or no further verified field available
+cohen1960kappa: no field completion required or no further verified field available
+ahuja2022calibration: completed address
+tibshirani2019conformal: no field completion required or no further verified field available
+barber2023conformal: no field completion required or no further verified field available
+romano2020malice: no field completion required or no further verified field available
+kadavath2022language: no field completion required or no further verified field available
+xiong2024can: completed pages, volume
+kuhn2023semantic: no field completion required or no further verified field available
+varshney2022investigating: completed address
+chen2023adaptation: completed address
+wen2025know: no field completion required or no further verified field available
+lee2021fair: no field completion required or no further verified field available
+shah2022selective: no field completion required or no further verified field available
+kumar2023conformal: no field completion required or no further verified field available
+ye2024benchmarking: completed pages, doi, publisher, volume
+quach2024conformal: no field completion required or no further verified field available
+mohri2024conformal: no field completion required or no further verified field available
+su2024api: completed address
+campos2024conformal: no field completion required or no further verified field available
+ziems2022value: completed address
+ziems2023multivalue: completed address
+kantharuban2023quantifying: completed address
+faisal2024dialectbench: completed address
+hofmann2024dialect: no field completion required or no further verified field available
+bouamor2018madar: completed pages
+abdulmageed2021nadi: completed address
+keleg2023aldi: completed address
+huang2024acegpt: completed address
+abdelali2024larabench: completed address
+robinson2025alqasida: completed address
+holtzman2021surface: completed address
+alzahrani2024benchmarks: completed address
+lyu2024beyond: completed address
+balepur2024artifacts: completed address
+artetxe2020translation: completed address
+singh2024global: completed address
+chiang2023can: completed address
+koehn2004statistical: completed address
+dror2018hitchhiker: completed address
+vanmiltenburg2021preregistering: completed address
+holm1979simple: no field completion required or no further verified field available
+
+Five electronic ICLR/workshop entries without verified proceedings pagination also include their stable publication URLs in a rendered note, because the official style omits an inproceedings URL field. No page range or DOI was invented. Current OpenReview access checks encountered a verification/403 barrier; the retained identity audit and official ICLR listings support the publication identities.
