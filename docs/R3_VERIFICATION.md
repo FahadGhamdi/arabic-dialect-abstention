@@ -16,6 +16,10 @@ The reference for current conformal results is results/round2c/. At calibration 
 
 The [numbering map](TABLE_MAP.md) follows the five main tables and 35 former appendix tables into their current locations. The separate PDF uses the same six generated table fragments as the earlier manuscript. The source is manuscript/supplementary_tables.tex. The check in tools/verify_supplement.py reads the archived CSVs and tests 924 displayed decimal entries, 40 discipline row sizes and the statements about the direction of the contrasts. Table identifiers S1–S6 are distinct from analysis labels in the study plan.
 
+## Risk intervals at the decision boundary
+
+The lower endpoint for Qwen3 on the Moroccan version is 0.200764 in Figure 1 and 0.199247 in Addendum 10. Both use a risk of 0.235622 and 2,000 paired test-key bootstrap draws at the same fixed threshold. The primary script advances a single random stream across checkpoints. The later script restarts the stream at each checkpoint. This is the only one of 20 comparisons for which the two lower limits fall on opposite sides of 0.20. The number of absolute-risk intervals wholly above 0.20 is six in Figure 1 and five in Addendum 10. The exploratory summary uses Addendum 10. Both give 18 observed risks above the target. The paired differences in Table A8 address a separate comparison with MSA. The program tools/verify_risk_boundary.py checks both endpoints of all 40 fixed-calibration intervals from the archived predictions. No values have been replaced.
+
 ## Scope
 
 A separate supplied comparison across 224 P2 rows agrees on coverage. For Qwen3–UAE at error level 0.30 the own-quantile mean size differs by one option across 1,420 keys, with a corresponding difference in the derived ratio. The comparison code supplied here checks the two point tables. The external implementation and per-item trace were unavailable, so the cause is unresolved. See [the comparison](independent_review_20261210/POINT_COMPARISON.json). The archived corrected calculations define the reference throughout.
