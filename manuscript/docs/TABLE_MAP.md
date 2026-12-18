@@ -1,8 +1,8 @@
-# Table locations for R3
+# Table locations for R4
 
-The first column follows the manuscript dated 10 December 2026. The updated page column gives the first typeset page. S denotes the separate supplementary PDF. All 40 tables are accounted for.
+The first column follows the manuscript dated 10 December 2026. The identifiers in the second column have been in use since 13 December. The page column gives the first typeset page in the 18 December revision. S denotes the separate supplementary PDF. All 40 tables are accounted for.
 
-| Previous table | R3 table | R3 page | Subject |
+| Previous table | R4 table | R4 page | Subject |
 |---|---|---|---|
 | 1 | 1 | 6 | Timing of analyses |
 | 2 | 2 | 8 | Token counts |
@@ -20,7 +20,7 @@ The first column follows the manuscript dated 10 December 2026. The updated page
 | A9 | A9 | 29 | Threshold adaptation |
 | A10 | A10 | 29 | Residual gaps |
 | A11 | A11 | 30 | AraDiCE |
-| A12 | A12 | 31 | Independent numerical comparison |
+| A12 | A12 | 30 | Independent numerical comparison |
 | A13 | S1 | S1 | Order sensitivity |
 | A14 | S2 | S1 | Rotation averages |
 | A15 | A13 | 32 | Paired answer changes |

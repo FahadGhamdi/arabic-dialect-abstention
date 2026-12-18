@@ -1,10 +1,10 @@
 # Risk and Coverage in Selective Question Answering across Published Arabic Benchmark Versions
 
-R3 · 13 December 2026 · Applied Sciences · applsci-4725951
+R4 · 18 December 2026 · Applied Sciences · applsci-4725951
 
 Open main.tex with pdfLaTeX. The local build sequence is pdfLaTeX, BibTeX, pdfLaTeX, pdfLaTeX. The supplied MDPI class and bibliography style are unchanged. The source includes the preconverted publisher logo, nine figure PDFs and all typeset tables. The class supplies draft publication fields.
 
-The journal source dated 10 December is the comparison baseline. R3 contains five main tables and 29 appendix tables. Compile supplementary_tables.tex with pdfLaTeX until references resolve to produce Supplementary_Tables_R3.pdf, containing Tables S1–S6. Both documents use the same generated table fragments. The [numbering map](docs/TABLE_MAP.md) lists every location in both versions. For the current mapping use [the file index](docs/FILE_INDEX.md). The historical inventory under supplementary/ is superseded. Verified aggregates in results/round2c/ take precedence for all conformal analyses. See the [versioned companion](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.3) for draw files and the full verification workflow.
+The journal source dated 13 December is the comparison baseline. R4 contains five main tables and 29 appendix tables. Compile supplementary_tables.tex with pdfLaTeX until references resolve to produce Supplementary_Tables_R4.pdf, containing Tables S1–S6. Both documents use the same generated table fragments. The [numbering map](docs/TABLE_MAP.md) lists every location in both versions. For the current mapping use [the file index](docs/FILE_INDEX.md). The historical inventory under supplementary/ is superseded. Verified aggregates in results/round2c/ take precedence for all conformal analyses. See the [versioned companion](https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.4) for draw files and the full verification workflow.
 
 ## Optional regeneration
 

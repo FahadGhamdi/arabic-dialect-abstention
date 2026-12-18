@@ -1,4 +1,6 @@
-# R3 verification record · 13 December 2026
+# R4 verification record · 18 December 2026
+
+The 18 December revision retains the numerical results of v2.0.3. Section 4.5.4 uses the probability band in Table A24. Seven appendix tables give the checkpoint column more space to keep Gemma-2-9B on one line. The table identifiers and analysis inputs are unchanged.
 
 The reference for current conformal results is results/round2c/. At calibration and test time, the corrected calculation reconstructs the four option probabilities jointly from the stored log scores. The key probability comes from that vector. Coverage and size then use a single Boolean membership mask with the prespecified boundary convention. The earlier workflow used a separately rounded key probability for calibration and coverage. A fixed-original-quantile check found discrepancies in 23 of 448 configurations, including nine at the principal error level. The largest discrepancy within a configuration was two of 1,420 test keys. After reselection of quantiles, absolute changes reached 0.141 percentage points in transferred coverage and 0.008451 options in mean own-quantile size across the full grid. The S1 inclusive band is evaluated using integer counts.
 
@@ -10,7 +12,7 @@ The reference for current conformal results is results/round2c/. At calibration 
 - Across the eight Moroccan and Syrian comparisons, mean set sizes increased by 16.93–32.84% at the same nominal target and achieved coverage ranged from 65.70% to 71.48%. Six estimates fell below 70%. The four Egyptian ratios range from 1.1064 to 1.1826. The ALLaM Moroccan result is 933 of 1,420.
 - The final source was checked by regenerating 37 table fragments and nine figures. Table fragments matched as text and the figures matched when rendered at 180 dpi. In both typeset manuscripts the positions of 40 points and 160 interval endpoints in Figure 2 agreed with the corrected files within 0.001 PDF point. The 260 numeric entries in Tables A3 and A4 are checked at their displayed precision by tools/verify_revision.py.
 - The correction also feeds S1, S2, calibration sensitivity, validity checks, version comparisons, equal-budget analyses, multiplicity and the coverage diagnostic. See the [table and figure map](../manuscript/docs/FILE_INDEX.md). Table 5 and Tables A12 and A26 describe historical numerical checks. Table A29 compares original accounting with the correction. Earlier comparisons do not supply current conformal estimates.
-- The historical 252-point check, the decomposition of the 400 screening pairs, and the 112-selection tie audit were repeated on copies of the archived inputs. The corresponding seven CSV files in results/round2 and results/round2b matched. Table A22 now displays four decimal places to distinguish risks just below and above a threshold. Table A23 retains a single description of its adjustment.
+- In the preceding verification, the historical 252-point check, the decomposition of the 400 screening pairs, and the 112-selection tie audit were repeated on copies of the archived inputs. The corresponding seven CSV files in results/round2 and results/round2b matched. Table A22 now displays four decimal places to distinguish risks just below and above a threshold. Table A23 retains a single description of its adjustment.
 
 ## Supplementary tables
 

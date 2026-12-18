@@ -1,6 +1,6 @@
 # Historical input inventory
 
-For current sources, use [the R3 file index](../docs/FILE_INDEX.md). The earlier inventory below describes the retained aggregates only. Corrected conformal outputs take precedence throughout R3.
+For current sources, use [the R4 file index](../docs/FILE_INDEX.md). The earlier inventory below describes the retained aggregates only. Corrected conformal outputs take precedence throughout R4.
 
 # Appendix file index — manuscript v1.0
 

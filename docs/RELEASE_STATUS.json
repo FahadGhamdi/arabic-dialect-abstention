@@ -1,13 +1,13 @@
 {
   "title": "Risk and Coverage in Selective Question Answering across Published Arabic Benchmark Versions",
-  "release_tag": "v2.0.3",
-  "release_url": "https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.3",
-  "revision": "R3",
-  "supplementary_tables": "Supplementary_Tables_R3.pdf",
+  "release_tag": "v2.0.4",
+  "release_url": "https://github.com/FahadGhamdi/arabic-dialect-abstention/releases/tag/v2.0.4",
+  "revision": "R4",
+  "supplementary_tables": "Supplementary_Tables_R4.pdf",
   "table_map": "docs/TABLE_MAP.md",
-  "date": "2026-12-13",
+  "date": "2026-12-18",
   "original_tag": "v1.0",
   "original_commit": "e2f66881827d2571843f02ead29f5958c774a146",
   "corrected_outputs": "results/round2c",
-  "archive": "Supplementary_Materials_R3.zip"
+  "archive": "Supplementary_Materials_R4.zip"
 }

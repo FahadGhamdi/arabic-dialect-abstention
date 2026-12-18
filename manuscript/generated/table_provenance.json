@@ -20,7 +20,7 @@
         "results/round2c/confirm/P2_conformal.csv",
         "results/round2c/sens/S91_calibration_sensitivity.csv"
       ],
-      "generated_sha256": "76c42a0373b0e3d6688bd2d82a9a909689981684a65e8b00cb87ef7520ff80c2"
+      "generated_sha256": "064cb62808ac39aaab4248cd8b03de7af7aa9c22c5f9f93cb2e3bdd7dc510059"
     },
     "p2size": {
       "rows": 20,
@@ -44,7 +44,7 @@
         "supplementary/frozen/results/confirm/S4_operational_selective.csv",
         "results/round2c/sens/S91_calibration_sensitivity.csv"
       ],
-      "generated_sha256": "f99ecef44d89071a79e6a9d5b0274c9a557dae35d20c1e05744e7dae2cae0453"
+      "generated_sha256": "2b219b9d5f069759500029e635c422b2a438214a43f2e96b2806a98bbf62ea45"
     },
     "s4risk": {
       "rows": 20,
@@ -54,7 +54,7 @@
       "resolved_source_files": [
         "supplementary/frozen/results/supp/S101_risk_diff.csv"
       ],
-      "generated_sha256": "84e1d580e65533e68f6e67a2d56453a9e5875c96b5efe51bfbcf925bc6aadd9a"
+      "generated_sha256": "6012a04ebdebce884dac50a5715315ca1fcd1f6a2c34a6ef07bb3e0607e6457f"
     },
     "d4points": {
       "rows": 20,
@@ -64,7 +64,7 @@
       "resolved_source_files": [
         "supplementary/frozen/results/diag/D4_variety_threshold.csv"
       ],
-      "generated_sha256": "ba777f3b1c625056ca3d002e3df6e496628daa0f61bda7affe7e7bc7cdf3c1c0"
+      "generated_sha256": "97ba3b731cda59559c1ef7aa621b267d9633d0ae96236f9ac27e01c12051177e"
     },
     "d4gaps": {
       "rows": 20,
@@ -76,7 +76,7 @@
         "supplementary/frozen/results/diag/D4_variety_threshold.csv",
         "results/round2c/sens/S91_calibration_sensitivity.csv"
       ],
-      "generated_sha256": "a05806376f8406c97b90b291d6debb1754ae30b28c30857c33099042bd65fba0"
+      "generated_sha256": "d1cf44e33937289de8d9608e0794bd472e5a8e03a8a2d1beaf1bcb904c7c31f2"
     },
     "aradice": {
       "rows": 8,
@@ -86,7 +86,7 @@
       "resolved_source_files": [
         "results/round2c/validity/L4_aradice.csv"
       ],
-      "generated_sha256": "c44a205c91e0f9afabcbbbb439827eacabf86b7e17b82945cce809c947e94286"
+      "generated_sha256": "f52f177e2a1c2984f5bba3f73eabb31b84944abe31e3b58f871fd91fbcfcacbf"
     },
     "paired": {
       "rows": 20,
@@ -96,7 +96,7 @@
       "resolved_source_files": [
         "supplementary/frozen/results/sens/S93_R4_paired.csv"
       ],
-      "generated_sha256": "6e1f54f872a2f6ddcee4bc9a4d2d613e59188b059e0e7fe78b333644b71acfae"
+      "generated_sha256": "c956c46fd60bd64bc8fee751ac3eac31c1c75eae3d6f3f7cd4da0ca5a3124026"
     },
     "g1": {
       "rows": 28,

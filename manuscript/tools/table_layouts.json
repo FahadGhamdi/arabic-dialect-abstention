@@ -15,13 +15,13 @@
     "label": "tab:p2coverage",
     "caption": "Primary endpoint specified locally before analysis; calibration-resampling intervals are an exploratory sensitivity check. P2 at nominal coverage 0.70: sample transferred-coverage difference $\\Delta C$; fixed and double intervals; achieved own-quantile coverage $C_{\\rm own}$; own-quantile set-size ratio to MSA. Values are proportions, except the ratio. 1,420 test keys and 808 calibration keys per version. Fixed: pointwise 95\\% paired test-key bootstrap (2,000 replicates); double: independent calibration/test-key resampling (1,000 replicates). No multiplicity adjustment to intervals.",
     "weights": [
-      0.12857,
-      0.08571,
-      0.1,
-      0.22857,
-      0.22857,
-      0.11429,
-      0.11429
+      0.156,
+      0.072,
+      0.083,
+      0.228,
+      0.228,
+      0.11,
+      0.123
     ],
     "head": "Model & Var. & $\\Delta C$ & Fixed CI & Double CI & $C_{\\rm own}$ & Size ratio"
   },
@@ -66,12 +66,12 @@
     "label": "tab:s4answers",
     "caption": "Primary endpoint specified locally before analysis; calibration-resampling intervals are an exploratory sensitivity check. S4 answered fraction under the transferred MSA threshold at target 0.20. $A_v$ is the dialect fraction and $\\Delta A=A_v-A_{\\rm MSA}$. 1,420 test keys and 808 calibration keys per version. Fixed: pointwise 95\\% paired test-key bootstrap (2,000 replicates); double: independent calibration/test-key resampling (1,000 replicates). No multiplicity adjustment to intervals.",
     "weights": [
-      0.14173,
-      0.09449,
-      0.11811,
-      0.12598,
-      0.25984,
-      0.25984
+      0.156,
+      0.087,
+      0.111,
+      0.12,
+      0.263,
+      0.263
     ],
     "head": "Model & Var. & $A_v$ & $\\Delta A$ & Fixed CI & Double CI"
   },
@@ -79,12 +79,12 @@
     "label": "tab:s4risk",
     "caption": "Exploratory analysis. S4 risk and paired risk difference from MSA. Intervals concern $\\Delta R$, not exceedance of the 0.20 target. Absolute-risk intervals and both exceedance indicators are in \\texttt{S101\\_risk\\_diff.csv}. Four decimals retain the Qwen3--KSA threshold crossing and the negative Gemma-2-9B--SYR double-resampling lower endpoint. 1,420 test keys and 808 calibration keys per version. Fixed: pointwise 95\\% paired test-key bootstrap (2,000 replicates); double: independent calibration/test-key resampling (1,000 replicates). No multiplicity adjustment to intervals.",
     "weights": [
-      0.14173,
-      0.09449,
-      0.11811,
-      0.12598,
-      0.25984,
-      0.25984
+      0.156,
+      0.074,
+      0.101,
+      0.11,
+      0.2795,
+      0.2795
     ],
     "head": "Model & Var. & $R_v$ & $\\Delta R$ & Fixed CI & Double CI"
   },
@@ -92,13 +92,13 @@
     "label": "tab:d4points",
     "caption": "Exploratory analysis. D4 at target 0.20: answered fractions and risks before (MSA threshold) and after (own threshold) adaptation. The final interval is fixed-calibration uncertainty for adapted risk. 1,420 test keys per version; pointwise 95\\% paired key-bootstrap intervals (2,000 replicates), calibration fixed; no multiplicity adjustment.",
     "weights": [
-      0.13934,
-      0.09016,
-      0.13115,
-      0.13115,
-      0.13115,
-      0.13115,
-      0.2459
+      0.156,
+      0.085,
+      0.132,
+      0.124,
+      0.132,
+      0.124,
+      0.247
     ],
     "head": "Model & Var. & $A_{\\rm before}$ & $A_{\\rm after}$ & $R_{\\rm before}$ & $R_{\\rm after}$ & After-risk CI"
   },
@@ -106,12 +106,12 @@
     "label": "tab:d4gaps",
     "caption": "Exploratory analysis. D4 change in answered fraction after adaptation and residual difference from MSA at the same nominal target. The change column includes its fixed interval; residual intervals are shown both ways. The full double-resampled adapted-risk intervals are in \\texttt{S91\\_calibration\\_sensitivity.csv}. 1,420 test keys and 808 calibration keys per version. Fixed: pointwise 95\\% paired test-key bootstrap (2,000 replicates); double: independent calibration/test-key resampling (1,000 replicates). No multiplicity adjustment to intervals.",
     "weights": [
-      0.11765,
-      0.08088,
-      0.27206,
-      0.10294,
-      0.21324,
-      0.21324
+      0.156,
+      0.07,
+      0.264,
+      0.106,
+      0.202,
+      0.202
     ],
     "head": "Model & Var. & Change [fixed CI] & Residual & Fixed CI & Double CI"
   },
@@ -119,12 +119,12 @@
     "label": "tab:aradice",
     "caption": "Exploratory analysis. AraDiCE: 1,400 test keys; paired differences from MSA in accuracy, P1 and coverage under the MSA quantile ($\\alpha=0.30$), with fixed-calibration intervals. Own-quantile size ratios are point estimates. 600 calibration and 1,400 test keys per version; pointwise 95\\% paired test-key bootstrap intervals (2,000 replicates); no multiplicity adjustment.",
     "weights": [
-      0.11189,
-      0.07692,
-      0.23776,
-      0.23776,
-      0.23776,
-      0.0979
+      0.156,
+      0.072,
+      0.224,
+      0.224,
+      0.224,
+      0.1
     ],
     "head": "Model & Var. & $\\Delta$ accuracy & $\\Delta$ P1 & $\\Delta$ coverage & Size ratio"
   },
@@ -166,12 +166,12 @@
     "label": "tab:paired",
     "caption": "Exploratory analysis. Paired rotation comparison. $D$ is cross-version answer-change indicator minus within-variety one-rotation change; $D^\\prime$ uses MSA one-rotation change as the comparator. 500 paired test keys per comparison; pointwise 95\\% key-bootstrap intervals (2,000 replicates), no multiplicity adjustment.",
     "weights": [
-      0.12308,
-      0.09231,
-      0.10769,
-      0.10769,
-      0.28462,
-      0.28462
+      0.156,
+      0.083,
+      0.091,
+      0.1,
+      0.285,
+      0.285
     ],
     "head": "Model & Var. & P3 & Within & $D$ [CI] & $D^\\prime$ [CI]"
   },
